@@ -2,6 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
+<meta name="color-scheme" content="dark">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- 允许被别的站点用 iframe 嵌入；同时把本页高度报给父页面，方便自适应 -->
 <meta http-equiv="Content-Security-Policy" content="frame-ancestors *">
@@ -9,9 +10,20 @@
 <meta name="description" content="用概率模型、蒙特卡洛模拟与多层感知机（MLP）拆解原神角色池的抽卡机制，并可视化 MLP 的权重与偏置。">
 <link rel="stylesheet" href="css/style.css">
 <style>
+  /* 从首页搬来的「反思与总结」板块沿用的排版类 */
+  #reflection .prose { font-size: 15.5px; line-height: 1.95; color: var(--ink-2); }
+  #reflection .prose p { margin: 0 0 18px; max-width: 44em; }
+  #reflection .prose strong { color: #f2fbff; font-weight: 700; }
+  #reflection .about { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 26px; }
+  #reflection .info { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; }
+  #reflection .info h4 { margin: 0 0 6px; font-size: 13px; letter-spacing: .06em; color: var(--blue); font-weight: 600; text-shadow: 0 0 10px rgba(63,224,255,.35); }
+  #reflection .info p { margin: 0; font-size: 14px; color: var(--ink-2); line-height: 1.7; }
+  @media (max-width: 760px) { #reflection .about { grid-template-columns: 1fr; } }
+</style>
+<style>
   /* 站点导航条（仅本页顶部） */
   .sitenav{
-    background:#fbf9f4;border-bottom:1px solid #e6e0d4;
+    background:rgba(8,8,13,.82);backdrop-filter:blur(10px);border-bottom:1px solid rgba(120,200,255,.15);
     font-family:"Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;
   }
   .sitenav .in{
@@ -19,11 +31,11 @@
     display:flex;align-items:center;justify-content:space-between;gap:16px;
     font-size:13.5px;
   }
-  .sitenav a{text-decoration:none;color:#7d766b}
-  .sitenav a:hover{color:#1b1a17}
-  .sitenav .home{display:flex;align-items:center;gap:8px;font-weight:600;color:#1b1a17}
-  .sitenav .home i{width:8px;height:8px;border-radius:50%;background:#2f5fd0;display:block}
-  .sitenav .back{color:#2f5fd0}
+  .sitenav a{text-decoration:none;color:#78839c}
+  .sitenav a:hover{color:#3fe0ff}
+  .sitenav .home{display:flex;align-items:center;gap:8px;font-weight:600;color:#3fe0ff;text-shadow:0 0 1px currentColor,0 0 12px rgba(63,224,255,.5)}
+  .sitenav .home i{width:8px;height:8px;border-radius:50%;background:#3fe0ff;display:block;box-shadow:0 0 10px #3fe0ff}
+  .sitenav .back{color:#3fe0ff}
   .sitenav .back:hover{text-decoration:underline}
   @media(max-width:640px){.sitenav .in{padding:0 16px;height:44px;font-size:12.5px}}
 </style>
@@ -64,6 +76,7 @@
       <a href="#toy">参数几何</a>
       <a href="#experiments">对照实验</a>
       <a href="#conclusion">结论</a>
+      <a href="#reflection">反思</a>
     </nav>
   </div>
 </div>
@@ -718,6 +731,40 @@
         <li>50/50 与大保底的独立性按官方规则处理，未考虑跨池共享保底等细节。</li>
       </ul>
     </div>
+  </div>
+</section>
+
+<!-- ================= 08 反思与总结 ================= -->
+<section id="reflection" class="sec">
+  <div class="sec-head">
+    <span class="no">08</span>
+    <h2>做人工智能概论两次作业的反思与总结</h2>
+  </div>
+
+  <div class="prose" style="max-width:44em">
+    <p>
+      首先，完成第一次作业时，我贪图省力与便捷，用凡科建站的免费版随便搭建了一个网站，把文案写了上传就完事了。
+      但是，这样做出来的作业的效果显然不是很好。
+    </p>
+
+    <p>
+      这一次作业，老师让我们展示 MLP 学习参数的实现与可视化。虽然我是人工智能专业的，
+      但目前大一阶段，我对人工智能的运行原理还是一知半解的，独立完成这个作业对我来说有比较大的挑战性。
+      于是，我使用 AI 工具 WorkBuddy 帮助我共同完成了此次作业：<strong>网站整体的排版、作业的主题，
+      以及内容的呈现形式由我负责，而 MLP 的过程呈现则由 WorkBuddy 负责。</strong>
+    </p>
+
+    <p>
+      在完成了网站的制作后，我也对其中的内容进行了检查与修改，对 MLP 的运行原理进行了追问。
+      虽然此次作业确实不是由我独立完成，但是借助 Agent 之手，我更加熟悉了网站的搭建流程，
+      也对 MLP 确实有了更加深入的了解。希望在未来的学习生活中，我也能在使用 Agent 的过程中实现自我提升。
+    </p>
+  </div>
+
+  <div class="about">
+    <div class="info"><h4>课程</h4><p>人工智能概论</p></div>
+    <div class="info"><h4>本次作业</h4><p>第二篇 · 第 15 节<br>MLP 学习参数的实现与可视化</p></div>
+    <div class="info"><h4>作者</h4><p>陈徐</p></div>
   </div>
 </section>
 

@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>人工智能 · 陈徐</title>
 <meta name="description" content="人工智能概论课程学习笔记与实验记录：从 AI 工具的实际使用，到多层感知机的参数学习过程与可视化。">
+<meta name="color-scheme" content="dark">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
@@ -15,7 +16,8 @@
     <nav class="nav">
       <a href="index.html#notes">使用与见解</a>
       <a href="index.html#mlp">MLP 过程呈现</a>
-      <a href="index.html#about">反思与总结</a>
+      <a href="index.html#translate">机器翻译</a>
+      <a href="mlp.html#reflection">反思与总结</a>
     </nav>
   </div>
 </div>
@@ -33,10 +35,10 @@
 
   <!-- 01 文章 -->
   <section id="notes">
-    <div class="sec-head"><span class="no">01</span><h2>人工智能的使用与见解</h2></div>
+    <div class="sec-head"><span class="no">01</span><h2>第一次作业：人工智能的使用与见解</h2></div>
     <div class="posts">
 
-      <a class="post" href="posts/ai-agents.html">
+      <a class="post" href="ai-agents.html">
         <span class="date">2026-10-18</span>
         <span class="mid">
           <span class="t">agent的使用与见解</span>
@@ -50,12 +52,12 @@
 
   <!-- 02 作业 -->
   <section id="mlp" style="padding-top:8px">
-    <div class="sec-head"><span class="no">02</span><h2>作业展示</h2></div>
+    <div class="sec-head"><span class="no">02</span><h2>第二次作业——MLP 的实现和可视化</h2></div>
 
     <a class="feature" href="mlp.html">
       <div class="body">
         <span class="badge">第二篇 · 第 15 节</span>
-        <h3>MLP过程呈现<span class="zh">多层感知机的参数学习过程与可视化</span></h3>
+        <h3>MLP 过程呈现<span class="zh">多层感知机的参数学习过程与可视化</span></h3>
         <p>
           以原神抽卡概率为案例：先建概率模型算出 1.605% 的综合概率，再用一个纯手写的 MLP
           从抽样数据里反推概率曲线。页面把前向传播、损失、反向传播、参数更新拆成逐帧动画，
@@ -71,7 +73,7 @@
       </div>
       <div class="thumb">
         <svg viewBox="0 0 260 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <g stroke="#2f5fd0" stroke-opacity=".28" stroke-width="1">
+          <g stroke="#3fe0ff" stroke-opacity=".26" stroke-width="1">
             <path d="M28 95 L92 44"/><path d="M28 95 L92 78"/><path d="M28 95 L92 112"/><path d="M28 95 L92 146"/>
             <path d="M92 44 L158 58"/><path d="M92 44 L158 96"/><path d="M92 44 L158 134"/>
             <path d="M92 78 L158 58"/><path d="M92 78 L158 96"/><path d="M92 78 L158 134"/>
@@ -80,50 +82,76 @@
             <path d="M158 58 L224 82"/><path d="M158 96 L224 82"/><path d="M158 134 L224 82"/>
             <path d="M158 58 L224 118"/><path d="M158 96 L224 118"/><path d="M158 134 L224 118"/>
           </g>
-          <g fill="#fffdf8" stroke="#2f5fd0" stroke-width="1.6">
+          <g fill="#0d1018" stroke="#3fe0ff" stroke-width="1.6">
             <circle cx="28" cy="95" r="9"/>
             <circle cx="92" cy="44" r="7"/><circle cx="92" cy="78" r="7"/><circle cx="92" cy="112" r="7"/><circle cx="92" cy="146" r="7"/>
             <circle cx="158" cy="58" r="7"/><circle cx="158" cy="96" r="7"/><circle cx="158" cy="134" r="7"/>
             <circle cx="224" cy="82" r="8"/><circle cx="224" cy="118" r="8"/>
           </g>
-          <g fill="#2f5fd0"><circle cx="28" cy="95" r="3.4"/><circle cx="224" cy="82" r="3.4"/></g>
-          <g fill="#c0842a"><circle cx="224" cy="118" r="3.4"/></g>
-          <text x="130" y="178" font-size="9" fill="#8b8478" font-family="monospace" text-anchor="middle">1 → 16 → 16 → 2</text>
+          <g fill="#3fe0ff"><circle cx="28" cy="95" r="3.4"/><circle cx="224" cy="82" r="3.4"/></g>
+          <g fill="#ff5cc8"><circle cx="224" cy="118" r="3.4"/></g>
+          <text x="130" y="178" font-size="9" fill="#7f93ae" font-family="monospace" text-anchor="middle">1 → 16 → 16 → 2</text>
         </svg>
         <span class="cap">p̂(n) 随训练被改写</span>
       </div>
     </a>
   </section>
 
-  <!-- 03 反思与总结 -->
-  <section id="about" style="padding-top:8px">
-    <div class="sec-head"><span class="no">03</span><h2>做人工智能概论两次作业的反思与总结</h2></div>
+  <!-- 03 机器翻译 -->
+  <section id="translate" style="padding-top:8px">
+    <div class="sec-head"><span class="no">03</span><h2>第三次作业：机器翻译</h2></div>
+    <p class="sec-lead">
+      对应第三篇第 31 节。这一节用一万个词、二十维向量搭了一个真的会算的微型翻译模型：
+      词级替换、双向覆盖、拒答阈值三处机制，一千八百一十六句记忆，三份测试集（40 句泛化 / 60 句自建 / 25 句盲测）全部 100%——
+      连上一版唯一没救回来的「把」字句也补上了规则，剩下的边界照样写在页面上。
+    </p>
 
-    <div class="prose" style="max-width:44em">
-      <p>
-        首先，完成第一次作业时，我贪图省力与便捷，用凡科建站的免费版随便搭建了一个网站，把文案写了上传就完事了。
-        但是，这样做出来的作业的效果显然不是很好。
-      </p>
-
-      <p>
-        这一次作业，老师让我们展示 MLP 学习参数的实现与可视化。虽然我是人工智能专业的，
-        但目前大一阶段，我对人工智能的运行原理还是一知半解的，独立完成这个作业对我来说有比较大的挑战性。
-        于是，我使用 AI 工具 WorkBuddy 帮助我共同完成了此次作业：<strong>网站整体的排版、作业的主题，
-        以及内容的呈现形式由我负责，而 MLP 的过程呈现则由 WorkBuddy 负责。</strong>
-      </p>
-
-      <p>
-        在完成了网站的制作后，我也对其中的内容进行了检查与修改，对 MLP 的运行原理进行了追问。
-        虽然此次作业确实不是由我独立完成，但是借助 Agent 之手，我更加熟悉了网站的搭建流程，
-        也对 MLP 确实有了更加深入的了解。希望在未来的学习生活中，我也能在使用 Agent 的过程中实现自我提升。
-      </p>
-    </div>
-
-    <div class="about">
-      <div class="info"><h4>课程</h4><p>人工智能概论</p></div>
-      <div class="info"><h4>本次作业</h4><p>第二篇 · 第 15 节<br>MLP 学习参数的实现与可视化</p></div>
-      <div class="info"><h4>作者</h4><p>陈徐</p></div>
-    </div>
+    <a class="feature" href="translate.html">
+      <div class="body">
+        <span class="badge">第三篇 · 第 31 节</span>
+        <h3>机器翻译<span class="zh">用向量造一个会翻译的模型</span></h3>
+        <p>
+          从「苹果」的二十维坐标讲起：词向量、余弦相似度、自注意力，再到编码器—解码器逐词生成。
+          页面里嵌了一个可交互的微型翻译模型（10003 词 / 1816 句记忆 / 200060 个参数），每一步的向量、每一分的来源、每次词替换都能看见；
+          三套测试全部 100%，与 GPT-4 在 WMT24 英译中上的 89.6 分同框对比，
+          再拆解六类误差来源，最后走到同声翻译的质量—延迟权衡。
+        </p>
+        <div class="tags">
+          <span class="tag">词向量 / 余弦相似度</span>
+          <span class="tag">注意力可视化</span>
+          <span class="tag">可交互模型</span>
+          <span class="tag">准确率实测</span>
+          <span class="tag">同声翻译</span>
+        </div>
+        <span class="cta">打开演示 →</span>
+      </div>
+      <div class="thumb">
+        <svg viewBox="0 0 260 190" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <marker id="tg-ah" markerWidth="7" markerHeight="7" refX="5.5" refY="2.4" orient="auto">
+              <path d="M0,0 L5.5,2.4 L0,4.8" fill="#ff5cc8"/>
+            </marker>
+          </defs>
+          <g opacity=".45" stroke="#3fe0ff" stroke-width="1">
+            <path d="M18 150 H242"/>
+            <path d="M18 150 V26"/>
+          </g>
+          <g fill="#3fe0ff">
+            <circle cx="52" cy="128" r="4"/><circle cx="86" cy="112" r="4"/><circle cx="120" cy="118" r="4"/>
+            <circle cx="154" cy="96" r="4"/><circle cx="188" cy="78" r="4"/><circle cx="222" cy="62" r="4"/>
+          </g>
+          <g fill="#ff5cc8">
+            <circle cx="66" cy="122" r="3.2"/><circle cx="100" cy="106" r="3.2"/><circle cx="134" cy="112" r="3.2"/>
+            <circle cx="168" cy="90" r="3.2"/><circle cx="202" cy="72" r="3.2"/>
+          </g>
+          <path d="M120 118 Q150 74 188 78" fill="none" stroke="#3fe0ff" stroke-opacity=".35" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <path d="M134 112 L166 88" stroke="#ff5cc8" stroke-width="1.4" marker-end="url(#tg-ah)"/>
+          <text x="24" y="40" font-size="9" fill="#7f93ae" font-family="monospace">语义空间</text>
+          <text x="150" y="176" font-size="9" fill="#7f93ae" font-family="monospace" text-anchor="middle">苹果 ↔ apple ≈ 同一点</text>
+        </svg>
+        <span class="cap">10003 词 · 1816 句 · 200060 参数</span>
+      </div>
+    </a>
   </section>
 
 </main>
@@ -131,7 +159,7 @@
 <footer>
   <div class="wrap">
     <span>© 2026 人工智能 · 陈徐</span>
-    <span><a href="posts/ai-agents.html">使用与见解</a>　·　<a href="mlp.html">MLP 演示</a></span>
+    <span><a href="ai-agents.html">使用与见解</a>　·　<a href="mlp.html">MLP 演示</a>　·　<a href="translate.html">机器翻译</a></span>
   </div>
 </footer>
 
