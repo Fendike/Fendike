@@ -171,6 +171,18 @@ footer a:hover{color:var(--blue);text-shadow:var(--glow)}
 .art-foot{margin-top:52px;padding-top:26px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:13.5px}
 .art-foot a{color:var(--blue);text-decoration:none;transition:.16s}
 .art-foot a:hover{text-shadow:var(--glow)}
+/* 底部「返回首页」按钮：实心青底，指向站点根目录 */
+.art-foot .back-home{
+  display:inline-flex;align-items:center;gap:7px;
+  color:#04121a;background:var(--blue);
+  padding:9px 18px;border-radius:6px;font-weight:600;
+  box-shadow:0 0 0 1px rgba(63,224,255,.45),0 10px 26px -16px rgba(63,224,255,.8);
+  transition:.18s;
+}
+.art-foot .back-home:hover{
+  background:var(--blue-d);text-shadow:none;
+  box-shadow:0 0 0 1px rgba(63,224,255,.9),0 0 26px rgba(63,224,255,.6);
+}
 
 /* ===========================================================
    MLP 演示页外框
