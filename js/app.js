@@ -26,9 +26,9 @@
     const ns = [], ps = [];
     for (let n = 1; n <= 90; n++) { ns.push(n); ps.push(G.p5(n)); }
     C.plot($('heroCurve'), [
-      { type: 'area', x: ns, y: ps, color: 'rgba(47,95,208,0.10)' },
+      { type: 'area', x: ns, y: ps, color: 'rgba(63,224,255,0.10)' },
       { type: 'line', x: ns, y: ps, color: C.P.blue, width: 1.8 },
-      { type: 'vline', x: 74, color: 'rgba(201,138,30,0.7)', dash: [3, 3], label: '74' }
+      { type: 'vline', x: 74, color: 'rgba(255,92,200,0.7)', dash: [3, 3], label: '74' }
     ], {
       box: { l: 34, r: 6, t: 10, b: 20 },
       xDomain: [0, 91], yDomain: [0, 1],
@@ -54,9 +54,9 @@
     for (let n = 1; n <= 90; n++) { ns.push(n); ps.push(pOf(n, soft, hard)); }
 
     C.plot($('curveP5'), [
-      { type: 'area', x: ns, y: ps, color: 'rgba(47,95,208,0.09)' },
+      { type: 'area', x: ns, y: ps, color: 'rgba(63,224,255,0.09)' },
       { type: 'line', x: ns, y: ps, color: C.P.blue, width: 2 },
-      soft ? { type: 'vline', x: 74, color: 'rgba(201,138,30,0.75)', dash: [3, 3], label: '74 抽' } : null
+      soft ? { type: 'vline', x: 74, color: 'rgba(255,92,200,0.75)', dash: [3, 3], label: '74 抽' } : null
     ].filter(Boolean), {
       box: { l: 44, r: 10, t: 14, b: 30 },
       xDomain: [0, 91], yDomain: [0, 1],
@@ -123,7 +123,7 @@
     const ty = dist.filter(d => d.n <= maxN).map(d => d.pmf);
 
     C.plot($('histChart'), [
-      { type: 'bars', x0, x1, y, color: 'rgba(47,95,208,0.42)' },
+      { type: 'bars', x0, x1, y, color: 'rgba(63,224,255,0.45)' },
       { type: 'line', x: tx, y: ty, color: C.P.gold, width: 1.6, dash: [4, 3] }
     ], {
       box: { l: 46, r: 12, t: 12, b: 30 },
@@ -149,8 +149,8 @@
     C.plot($('cdfChart'), [
       { type: 'line', x: cx, y: cy, color: C.P.blue, width: 2 },
       { type: 'line', x: tcx, y: tcy, color: C.P.gold, width: 1.4, dash: [4, 3] },
-      { type: 'hline', y: 0.5, color: 'rgba(28,26,23,0.22)', dash: [2, 3] },
-      { type: 'hline', y: 0.9, color: 'rgba(28,26,23,0.22)', dash: [2, 3] }
+      { type: 'hline', y: 0.5, color: 'rgba(210,235,255,0.28)', dash: [2, 3] },
+      { type: 'hline', y: 0.9, color: 'rgba(210,235,255,0.28)', dash: [2, 3] }
     ], {
       box: { l: 44, r: 12, t: 12, b: 28 },
       xDomain: [0, maxN + 1], yDomain: [0, 1],
@@ -195,7 +195,7 @@
     const x0 = [], x1 = [], y = [];
     for (let i = 0; i < 20; i++) { x0.push(i * 10); x1.push(i * 10 + 10); y.push(bins[i] / xs.length); }
     C.plot($('upHist'), [
-      { type: 'bars', x0, x1, y, color: 'rgba(201,138,30,0.45)' },
+      { type: 'bars', x0, x1, y, color: 'rgba(255,92,200,0.45)' },
       { type: 'vline', x: 93.5, color: C.P.blue, dash: [4, 3], label: '期望 93.5' }
     ], {
       box: { l: 46, r: 12, t: 14, b: 30 },
@@ -299,10 +299,10 @@
       pred.push(out[1]);
     }
     C.plot($('fitChart'), [
-      { type: 'points', x: ns, y: mlp.freq, color: 'rgba(28,26,23,0.42)', r: 2.4 },
-      { type: 'line', x: ns, y: truth, color: 'rgba(201,138,30,0.85)', width: 1.4, dash: [5, 3] },
+      { type: 'points', x: ns, y: mlp.freq, color: 'rgba(200,230,250,0.45)', r: 2.4 },
+      { type: 'line', x: ns, y: truth, color: 'rgba(255,92,200,0.85)', width: 1.4, dash: [5, 3] },
       { type: 'line', x: ns, y: pred, color: C.P.blue, width: 2 },
-      { type: 'vline', x: 74, color: 'rgba(28,26,23,0.14)', dash: [2, 3] }
+      { type: 'vline', x: 74, color: 'rgba(120,200,255,0.16)', dash: [2, 3] }
     ], {
       box: { l: 46, r: 12, t: 12, b: 30 },
       xDomain: [0, 91], yDomain: [0, 1.04],
@@ -315,7 +315,7 @@
     const lx = mlp.hist.map(h => h.e), ly = mlp.hist.map(h => h.loss);
     C.plot($('lossChart'), [
       { type: 'line', x: lx, y: ly, color: C.P.blue, width: 1.6 },
-      { type: 'area', x: lx, y: ly, color: 'rgba(47,95,208,0.07)' }
+      { type: 'area', x: lx, y: ly, color: 'rgba(63,224,255,0.07)' }
     ], {
       box: { l: 44, r: 12, t: 10, b: 26 },
       xDomain: [0, TOTAL_EPOCHS],
@@ -400,20 +400,20 @@
     const rowH = h / rows;
     const midX = 66;
     const scale = (w - midX - 58) / maxAbs;
-    ctx.strokeStyle = 'rgba(28,26,23,0.2)';
+    ctx.strokeStyle = 'rgba(120,200,255,0.2)';
     ctx.beginPath(); ctx.moveTo(midX, 2); ctx.lineTo(midX, h - 2); ctx.stroke();
     ctx.font = '9px "Cascadia Mono", Consolas, monospace';
 
     const drawRow = (label, v, cy, isBias) => {
       const len = v * scale;
-      ctx.fillStyle = isBias ? 'rgba(28,26,23,0.6)'
-        : (v >= 0 ? 'rgba(47,95,208,0.75)' : 'rgba(201,138,30,0.75)');
+      ctx.fillStyle = isBias ? 'rgba(210,235,255,0.7)'
+        : (v >= 0 ? 'rgba(63,224,255,0.8)' : 'rgba(255,92,200,0.8)');
       const barH = Math.max(1.5, rowH * 0.55);
       ctx.fillRect(len >= 0 ? midX : midX + len, cy - barH / 2, Math.abs(len), barH);
-      ctx.fillStyle = 'rgba(125,118,107,0.95)';
+      ctx.fillStyle = 'rgba(143,163,189,0.95)';
       ctx.textAlign = 'right';
       ctx.fillText(label, midX - 6, cy);
-      ctx.fillStyle = 'rgba(28,26,23,0.75)';
+      ctx.fillStyle = 'rgba(225,240,255,0.8)';
       ctx.textAlign = 'left';
       ctx.fillText((v >= 0 ? '+' : '') + v.toFixed(2), midX + 5, cy);
     };
@@ -577,10 +577,10 @@
     $('dynFitTag').textContent = '更新 ' + st.iter + ' 次';
 
     C.plot($('dynFit'), [
-      { type: 'points', x: ns, y: dynData.freq, color: 'rgba(28,26,23,0.32)', r: 2.1 },
-      { type: 'line', x: ns, y: truth, color: 'rgba(201,138,30,0.8)', width: 1.3, dash: [5, 3] },
+      { type: 'points', x: ns, y: dynData.freq, color: 'rgba(200,230,250,0.35)', r: 2.1 },
+      { type: 'line', x: ns, y: truth, color: 'rgba(255,92,200,0.8)', width: 1.3, dash: [5, 3] },
       { type: 'line', x: ns, y: pred, color: C.P.blue, width: 1.9 },
-      { type: 'vline', x: st.n, color: 'rgba(192,57,43,0.35)', dash: [2, 4] },
+      { type: 'vline', x: st.n, color: 'rgba(255,77,109,0.45)', dash: [2, 4] },
       { type: 'points', x: [st.n], y: [pred[st.n - 1]], color: C.P.red, r: 3.8 }
     ], {
       box: { l: 46, r: 12, t: 10, b: 26 },

@@ -6,18 +6,18 @@
   'use strict';
 
   const P = {
-    ink: '#1c1a17',
-    muted: '#8a8378',
-    grid: '#e6e2da',
-    axis: '#d6d0c6',
-    paper: '#fffdf9',
-    blue: '#2f5fd0',
-    blueSoft: 'rgba(47,95,208,0.12)',
-    gold: '#c98a1e',
-    goldSoft: 'rgba(201,138,30,0.16)',
-    green: '#2e8b6e',
-    red: '#c0392b',
-    purple: '#7d54b4'
+    ink: '#eaf4ff',
+    muted: '#8fa3bd',
+    grid: 'rgba(120,200,255,0.11)',
+    axis: 'rgba(120,200,255,0.26)',
+    paper: '#0c0d15',
+    blue: '#3fe0ff',
+    blueSoft: 'rgba(63,224,255,0.12)',
+    gold: '#ff5cc8',
+    goldSoft: 'rgba(255,92,200,0.16)',
+    green: '#4dffb0',
+    red: '#ff4d6d',
+    purple: '#b48cff'
   };
 
   const FONT = '"Segoe UI", "Microsoft YaHei", system-ui, sans-serif';
@@ -241,7 +241,7 @@
         ctx.fillStyle = diverging(v, maxAbs);
         ctx.fillRect(pad + c * cw, pad + r * ch, Math.ceil(cw) - 0.5, Math.ceil(ch) - 0.5);
         if (opts.showValues && cw > 26 && ch > 13) {
-          ctx.fillStyle = Math.abs(v / maxAbs) > 0.62 ? '#fff' : 'rgba(28,26,23,0.62)';
+          ctx.fillStyle = Math.abs(v / maxAbs) > 0.62 ? '#03131c' : 'rgba(6,10,16,0.78)';
           ctx.font = '9px ' + MONO;
           ctx.textAlign = 'center';
           ctx.fillText(v.toFixed(2), pad + c * cw + cw / 2, pad + r * ch + ch / 2);
@@ -303,13 +303,13 @@
     ctx.drawImage(off, 0, 0, w, h);
 
     // 坐标轴
-    ctx.strokeStyle = 'rgba(28,26,23,0.16)';
+    ctx.strokeStyle = 'rgba(120,200,255,0.14)';
     ctx.lineWidth = 1;
     ctx.beginPath();
     ctx.moveTo(0, h / 2); ctx.lineTo(w, h / 2);
     ctx.moveTo(w / 2, 0); ctx.lineTo(w / 2, h);
     ctx.stroke();
-    ctx.strokeStyle = 'rgba(28,26,23,0.22)';
+    ctx.strokeStyle = 'rgba(120,200,255,0.24)';
     ctx.strokeRect(0.5, 0.5, w - 1, h - 1);
 
     // 散点
@@ -320,7 +320,7 @@
       ctx.arc(px, py, opts.dotR || 3.1, 0, Math.PI * 2);
       ctx.fillStyle = classColor(ds.y[i]);
       ctx.fill();
-      ctx.strokeStyle = 'rgba(28,26,23,0.45)';
+      ctx.strokeStyle = 'rgba(200,235,255,0.5)';
       ctx.lineWidth = 1;
       ctx.stroke();
     }
@@ -355,8 +355,8 @@
           const v = model.W[l][j * nIn + i];
           const a = 0.03 + 0.42 * Math.min(1, Math.abs(v) / maxAbs);
           ctx.strokeStyle = v >= 0
-            ? `rgba(47,95,208,${a.toFixed(3)})`
-            : `rgba(201,138,30,${a.toFixed(3)})`;
+            ? `rgba(63,224,255,${a.toFixed(3)})`
+            : `rgba(255,92,200,${a.toFixed(3)})`;
           ctx.lineWidth = 0.4 + 1.1 * Math.min(1, Math.abs(v) / maxAbs);
           ctx.beginPath();
           ctx.moveTo(colX(l), pos[l][i]);
@@ -373,14 +373,14 @@
       for (const v of m) { mn = Math.min(mn, v); mx = Math.max(mx, v); }
       for (let j = 0; j < model.sizes[l]; j++) {
         const t = mx - mn < 1e-9 ? 0.4 : (m[j] - mn) / (mx - mn);
-        const c = 244 - 100 * t;
+        const c = 28 + 26 * t;
         ctx.beginPath();
         ctx.arc(colX(l), pos[l][j], nodeR, 0, Math.PI * 2);
         ctx.fillStyle = l === L
-          ? `rgba(47,95,208,${(0.18 + 0.7 * t).toFixed(2)})`
+          ? `rgba(63,224,255,${(0.22 + 0.68 * t).toFixed(2)})`
           : `rgba(${Math.round(c)},${Math.round(c + 2)},${Math.round(c + 8)},1)`;
         ctx.fill();
-        ctx.strokeStyle = 'rgba(28,26,23,0.28)';
+        ctx.strokeStyle = 'rgba(150,215,255,0.42)';
         ctx.lineWidth = 1;
         ctx.stroke();
       }
@@ -408,7 +408,7 @@
     for (let j = 0; j < n; j++) {
       const cx = (j % cols) * cw, cy = Math.floor(j / cols) * ch;
       const isSel = j === sel;
-      ctx.fillStyle = isSel ? 'rgba(47,95,208,0.08)' : 'rgba(0,0,0,0.015)';
+      ctx.fillStyle = isSel ? 'rgba(63,224,255,0.10)' : 'rgba(255,255,255,0.018)';
       ctx.fillRect(cx + 1, cy + 1, cw - 2, ch - 2);
       if (isSel) {
         ctx.strokeStyle = P.blue;
@@ -435,7 +435,7 @@
       const px = i => cx + 4 + (i - 1) / 89 * (cw - 8);
       const py = v => cy + ch - 5 - (v - mn) / (mx - mn) * (ch - 10);
       // 74 抽参考线
-      ctx.strokeStyle = 'rgba(201,138,30,0.4)';
+      ctx.strokeStyle = 'rgba(255,92,200,0.42)';
       ctx.setLineDash([2, 2]);
       ctx.beginPath(); ctx.moveTo(px(74), cy + 3); ctx.lineTo(px(74), cy + ch - 3); ctx.stroke();
       ctx.setLineDash([]);
@@ -445,7 +445,7 @@
         const X = px(i), Y = py(out[i - 1]);
         if (i === 1) ctx.moveTo(X, Y); else ctx.lineTo(X, Y);
       }
-      ctx.strokeStyle = isSel ? P.blue : 'rgba(28,26,23,0.55)';
+      ctx.strokeStyle = isSel ? P.blue : 'rgba(180,220,245,0.5)';
       ctx.lineWidth = isSel ? 1.6 : 1;
       ctx.stroke();
 
@@ -470,7 +470,7 @@
 
     const midX = w * 0.42;
     const scale = (w * 0.5) / maxAbs;
-    ctx.strokeStyle = 'rgba(28,26,23,0.25)';
+    ctx.strokeStyle = 'rgba(120,200,255,0.24)';
     ctx.beginPath(); ctx.moveTo(midX, 0); ctx.lineTo(midX, h); ctx.stroke();
 
     for (let j = 0; j < rows; j++) {
@@ -481,14 +481,14 @@
         const bh = Math.max(1.6, (rowH - 3) / (nIn + 1));
         const y = cy - (nIn * bh) / 2 + i * bh;
         const len = v * scale;
-        ctx.fillStyle = v >= 0 ? 'rgba(47,95,208,0.78)' : 'rgba(201,138,30,0.78)';
+        ctx.fillStyle = v >= 0 ? 'rgba(63,224,255,0.82)' : 'rgba(255,92,200,0.82)';
         ctx.fillRect(len >= 0 ? midX : midX + len, y, Math.abs(len), bh - 0.8);
       }
       // 偏置：小方块
       const bv = model.b[layer][j];
       ctx.beginPath();
       ctx.arc(midX + bv * scale, cy, Math.min(3.2, rowH * 0.28), 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(28,26,23,0.55)';
+      ctx.fillStyle = 'rgba(210,235,255,0.62)';
       ctx.fill();
       if (opts.label !== false && rowH > 11) {
         ctx.fillStyle = P.muted;

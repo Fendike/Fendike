@@ -24,11 +24,11 @@
   ];
 
   const COL = {
-    blue: [47, 95, 208],
-    gold: [201, 138, 30],
-    red: [192, 57, 43],
-    green: [46, 139, 110],
-    ink: [28, 26, 23]
+    blue: [63, 224, 255],
+    gold: [255, 92, 200],
+    red: [255, 77, 109],
+    green: [77, 255, 176],
+    ink: [225, 240, 255]
   };
   const rgba = (c, a) => 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',' + Math.max(0, Math.min(1, a)).toFixed(3) + ')';
   const clamp = (v, a, b) => (v < a ? a : v > b ? b : v);
@@ -297,7 +297,7 @@
         // 底
         ctx.beginPath();
         ctx.arc(x, y, r, 0, Math.PI * 2);
-        ctx.fillStyle = isOut ? rgba(COL.blue, 0.1 + 0.75 * glow) : rgba([247, 244, 236], 1);
+        ctx.fillStyle = isOut ? rgba(COL.blue, 0.1 + 0.75 * glow) : rgba([13, 15, 24], 1);
         ctx.fill();
         // 激活染色
         if (!isOut) {
