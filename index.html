@@ -7,18 +7,6 @@
 <meta name="description" content="人工智能概论课程学习笔记与实验记录：从 AI 工具的实际使用，到多层感知机的参数学习过程与可视化。">
 <meta name="color-scheme" content="dark">
 <link rel="stylesheet" href="css/site.css">
-<style>
-/* 兜底：site.css 万一没加载上，至少保持深色背景 */
-:root{--bg:#08080d;--ink:#eaf4ff;--muted:#78839c;--line:rgba(120,200,255,.15);--blue:#3fe0ff;--gold:#ff5cc8}
-html{color-scheme:dark}
-body{margin:0;color:var(--ink);background-color:var(--bg);
-  background-image:
-    radial-gradient(900px 520px at 12% -8%, rgba(63,224,255,.10), transparent 65%),
-    radial-gradient(760px 480px at 88% 6%, rgba(255,92,200,.09), transparent 65%),
-    radial-gradient(1000px 700px at 50% 110%, rgba(140,92,255,.09), transparent 65%);
-  font-family:"Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;
-  font-size:16px;line-height:1.8}
-</style>
 </head>
 <body>
 
@@ -124,7 +112,7 @@ body{margin:0;color:var(--ink);background-color:var(--bg);
         <h3>机器翻译<span class="zh">用向量造一个会翻译的模型</span></h3>
         <p>
           从「苹果」的二十维坐标讲起：词向量、余弦相似度、自注意力，再到编码器—解码器逐词生成。
-          页面里嵌了一个可交互的微型翻译模型（10003 词 / 1816 句记忆 / 200060 个参数），每一步的向量、每一分的来源、每次词替换都能看见；
+          页面里嵌了一个可交互的微型翻译模型（10009 词 / 1816 句记忆 / 200180 个参数），每一步的向量、每一分的来源、每次词替换都能看见；
           三套测试全部 100%，与 GPT-4 在 WMT24 英译中上的 89.6 分同框对比，
           再拆解六类误差来源，最后走到同声翻译的质量—延迟权衡。
         </p>
@@ -161,7 +149,7 @@ body{margin:0;color:var(--ink);background-color:var(--bg);
           <text x="24" y="40" font-size="9" fill="#7f93ae" font-family="monospace">语义空间</text>
           <text x="150" y="176" font-size="9" fill="#7f93ae" font-family="monospace" text-anchor="middle">苹果 ↔ apple ≈ 同一点</text>
         </svg>
-        <span class="cap">10003 词 · 1816 句 · 200060 参数</span>
+        <span class="cap">10009 词 · 1816 句 · 200180 参数</span>
       </div>
     </a>
   </section>

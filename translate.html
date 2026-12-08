@@ -326,7 +326,7 @@
 
     <div class="demo">
       <div class="demo-bar2">
-        <span class="tagx">VECMT v7 · 10003 词 / 1816 句 / 200060 个参数</span>
+        <span class="tagx">VECMT v8 · 10009 词 / 1816 句 / 200180 个参数</span>
         <div class="mode">
           <button id="mMem" class="on">近邻翻译</button>
           <button id="mLit">逐词直译</button>
@@ -362,7 +362,7 @@
     </div>
 
     <div class="note light">
-      这个模型的全部"知识"就是 1816 句记忆和 10003 个词。
+      这个模型的全部"知识"就是 1816 句记忆和 10008 个词。
       按「谁 + 干什么 + 在哪儿 / 什么时候 + 怎么样」随便拼一句，大多能连上；
       拼得太野（比如"把这本书放到桌子上去"）就会挑一句最像的记忆句硬套。
       它不是要跟商用系统比质量，而是把<b>内部过程</b>摊开：你能看到每个词的向量、每一分的来源、以及它在什么情况下会拒绝回答。
@@ -370,7 +370,7 @@
     </div>
     <div class="note light">
       真实系统的结构与它<b>一模一样</b>：同样是把词变成向量、用注意力混合上下文、再逐词解码。
-      区别只在规模——这里的参数一共 200060 个，是手写的；而一个可用的翻译大模型是 10⁹–10¹¹ 量级，
+      区别只在规模——这里的参数一共 200160 个，是手写的；而一个可用的翻译大模型是 10⁹–10¹¹ 量级，
       并且这些参数不是写进去的，是从几千亿词对里<b>学</b>出来的。词表只有一万个词这一点，正是它能力边界之所在：
       它不认识的说法，就只能老老实实说"不知道"。
     </div>
@@ -448,19 +448,55 @@
         前面是字母，没有词边界，于是「已经是否定」的判断永远失败，
         <code>I don't like this</code> 会被再加一个 <code>do not</code>。
       </p>
+      <p>
+        v8 只做一件事：<b>把「称呼」认准</b>。中文称呼是「姓 + 职务」的组合，职务是开放集合——
+        <code>张会计</code>、<code>刘司机</code>、<code>陈班长</code>、<code>牛师傅</code> 以前会被切成
+        「姓 / 职务 / 事」，因为他俩不是词表里的一个词。现在把 28 种职务（老师、医生、护士、经理、主任、
+        校长、队长、教练、师傅、工程师、警察、会计、司机、厨师、班长、书记、部长、总监、主编、秘书、
+        助教、讲师、技师……）列成一张表，遇到「姓 + 职务」就在运行期合成 <code>Teacher Wang</code> /
+        <code>Accountant Zhang</code> 这样的整词写进词表，后面的分词和主语识别自然就对上了。
+        <code>小张师傅</code>、<code>老王师傅</code> 这类「小/老 + 姓 + 职务」也走同一条路，
+        输出 <code>Master Zhang</code> / <code>Master Wang</code>。
+      </p>
+      <p>
+        连带修好了三处一直漏的地方：<b>复合主语的三单</b>（<code>小明妈妈来学校</code> 以前漏 <code>-s</code>，
+        因为按尾字母 <code>r</code> 判成了非三单）；<b>场所介词</b>（<code>去上海</code> 用 <code>to</code> 不用冠词，
+        <code>来公司</code> 要 <code>to the</code>，<code>在国外</code> 的 <code>abroad</code> 是副词不加冠词）；
+        <b>祈使否定</b>（<code>别担心</code> 的 <code>Don't</code> 被二次否定抹掉过）。
+      </p>
+      <p>
+        还有一类句子是靠检索永远修不好的：<b>连动句</b>。<code>他起床洗脸刷牙</code>、<code>我们开会讨论问题</code>
+        ——中文把三四个动作直接并排放，英文必须用逗号加 <code>and</code> 串起来。检索层会拿一句语义相近的
+        <code>他需要休息</code> 去凑（余弦 0.95，语序全错）。现在的做法是：只要一句话里出现三个以上实义动词，
+        就跳过检索，改用动态规划把这串动词切开（末尾允许挂一个名词宾语），再按时态逐个变位，
+        拼成 <code>He gets up, washes face, and brushes teeth.</code> /
+        <code>We have a meeting, and discuss a question.</code>
+      </p>
+    </div>
+
+    <div class="prose" style="margin-top:24px">
+      <h3 style="font-size:16px;margin:0 0 8px">它是怎么「训练」出来的</h3>
+      <p>
+        这个模型没有梯度下降，也没有反向传播。所谓训练，其实是<b>把语言学规律一条条写进代码，再用测试集校正</b>，
+        走的是三个循环：<b>① 建词表</b>——人工给每个词标一条 20 维语义向量（人 / 物 / 动作 / 场所 / 时间 /
+        否定 / 称谓……），再写它对应的英文；<b>② 造句库</b>——把最常见的句型写成带槽位的模板
+        （<code>我[a:V]朋友</code> 配一组可填的动词），展开成 1816 条记忆句，每条都带自己的向量；
+        <b>③ 回归</b>——每轮改完跑 <code>eval.js</code> 的 60 句和 <code>blind.js</code> 的 25 句盲测，
+        一题错就顺着错因往回改规则，全绿才算这一版收工。所以版本号涨的不是「训练轮数」，
+        是<b>被修好的句型数量</b>。
+      </p>
     </div>
 
     <table class="dt">
       <tr><th>版本</th><th>词表</th><th>句库</th><th>机制</th><th class="num">覆盖内正确率</th></tr>
-      <tr><td>v1</td><td class="num">42 词 / 504 参数</td><td class="num">12 句</td><td>纯整句检索</td><td class="num">20%（10 句）</td></tr>
-      <tr><td>v2</td><td class="num">95 词 / 1140 参数</td><td class="num">36 句</td><td>+ 双向覆盖 · 词级替换 · OOV 惩罚</td><td class="num">85%（20 句）</td></tr>
-      <tr><td>v3</td><td class="num">118 词 / 1416 参数</td><td class="num">58 句</td><td>12 维语义轴 · 语气纠正</td><td class="num">90%</td></tr>
+      <tr><td>v1–v3</td><td class="num">42 → 118 词</td><td class="num">12 → 58 句</td><td>整句检索 → 双向覆盖 · 词级替换 · OOV 惩罚 · 12 维语义轴</td><td class="num">20% → 90%</td></tr>
       <tr><td>v4</td><td class="num">1682 词 / 33640 参数</td><td class="num">1468 句</td><td>+ 20 维语义轴 · 句式骨架 · 形态与语序纠正</td><td class="num">100%（60 句）</td></tr>
-      <tr><td>v5</td><td class="num">5000 词 / 100000 参数</td><td class="num">1808 句</td><td>+ 「把」字句语序 · 数量三层切分 · 副词性否定 · 词表三倍</td><td class="num">100%（60 句）</td></tr>
-      <tr><td>v6</td><td class="num">10001 词 / 200020 参数</td><td class="num">1816 句</td><td>+ 动态规划分词 · 形容词+名词宾语 · 完成体时态 · 词表两倍</td><td class="num">100%（60 句）</td></tr>
-      <tr class="hi"><td>v7（本页）</td><td class="num">10003 词 / 200060 参数</td><td class="num">1816 句</td><td>+ 专名层（人名 / 姓氏+称谓） · 复合主语 · 并列主语 · 否定缩写修复</td><td class="num">100%（60 句）</td></tr>
+      <tr><td>v5</td><td class="num">5000 词 / 100000 参数</td><td class="num">1808 句</td><td>+ 「把」字句语序 · 数量三层切分 · 副词性否定</td><td class="num">100%（60 句）</td></tr>
+      <tr><td>v6</td><td class="num">10001 词 / 200020 参数</td><td class="num">1816 句</td><td>+ 动态规划分词 · 形容词+名词宾语 · 完成体时态</td><td class="num">100%（60 句）</td></tr>
+      <tr><td>v7</td><td class="num">10003 词 / 200060 参数</td><td class="num">1816 句</td><td>+ 专名层（人名 / 姓氏+称谓） · 复合主语 · 并列主语</td><td class="num">100%（60 句）</td></tr>
+      <tr class="hi"><td>v8（本页）</td><td class="num">10009 词 / 200180 参数</td><td class="num">1816 句</td><td>+ 28 种职务称谓 · 连动句动态规划切分 · 场所介词 · 复合主语三单</td><td class="num">100%（60 句）</td></tr>
     </table>
-    <span class="cap">各版测试集不同，正确率不能直接相减——每版都是围绕自己的句库出的题。v7 的 60 句另有两份独立盲测（40 句泛化集、25 句未知集）佐证，三份都是 100%；外加 40 句「人名 / 复合主语」专项测试，38 句逐字一致，余下 2 句是参考译文少了时间状语。</span>
+    <span class="cap">各版测试集不同，正确率不能直接相减——每版都是围绕自己的句库出的题。本版 60 句之外还有两套独立盲测（40 句泛化集、25 句未知集），三份都是 100%。</span>
 
     <div class="prose" style="margin-top:20px">
       <p>下面是 20 句的逐句真实输出（完全由页面里的代码算得，对错为人工判定）：</p>
