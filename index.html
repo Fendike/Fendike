@@ -3,10 +3,65 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>人工智能 · 陈徐</title>
+<title>陈徐的人工智能网站</title>
 <meta name="description" content="人工智能概论课程学习笔记与实验记录：从 AI 工具的实际使用，到多层感知机的参数学习过程与可视化。">
 <meta name="color-scheme" content="dark">
 <link rel="stylesheet" href="css/site.css">
+<style>
+/* ===========================================================
+   首页动画首屏：只作用于本页 .hero
+   下方三个作业板块与全站背景样式保持原样
+   =========================================================== */
+.hero{isolation:isolate}
+.hero-canvas{
+  position:absolute;inset:0;width:100%;height:100%;z-index:0;
+  pointer-events:none;opacity:.9;
+}
+.hero-scan{
+  position:absolute;top:0;bottom:0;left:0;width:34%;z-index:0;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(63,224,255,.07),rgba(255,92,200,.05),transparent);
+  animation:heroScan 8s linear infinite;
+}
+@keyframes heroScan{0%{transform:translateX(-120%)}100%{transform:translateX(400%)}}
+.hero .wrap{position:relative;z-index:2}
+
+.hero .eyebrow{animation:heroUp .7s cubic-bezier(.2,.8,.2,1) .08s both}
+.hero h1{
+  background-size:150% 100%;
+  animation:heroReveal 1.15s cubic-bezier(.2,.8,.2,1) .22s both,
+            heroShimmer 11s ease-in-out 1.4s infinite;
+}
+@keyframes heroReveal{
+  0%{opacity:0;transform:translateY(16px);clip-path:inset(0 100% 0 0)}
+  100%{opacity:1;transform:none;clip-path:inset(0 0 0 0)}
+}
+@keyframes heroShimmer{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.hero p.sub{animation:heroUp .75s cubic-bezier(.2,.8,.2,1) .7s both}
+.hero .rule{transform-origin:left;animation:heroRule .8s cubic-bezier(.2,.8,.2,1) .9s both}
+.hero-hint{
+  margin:26px 0 0;font-size:12px;letter-spacing:.12em;color:var(--muted);
+  animation:heroUp .7s cubic-bezier(.2,.8,.2,1) 1.2s both;
+}
+.hero-hint span{
+  display:inline-block;margin-right:9px;color:var(--blue);text-shadow:var(--glow);
+  animation:heroBob 1.9s ease-in-out 1.9s infinite;
+}
+@keyframes heroUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes heroRule{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:scaleX(1)}}
+@keyframes heroBob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+
+/* 兜底：动画被禁用或未推进时，文案依然可见 */
+.hero.done .eyebrow,.hero.done h1,.hero.done p.sub,.hero.done .rule,.hero.done .hero-hint{
+  opacity:1!important;clip-path:none!important;
+}
+.hero.done .eyebrow,.hero.done h1,.hero.done p.sub,.hero.done .rule{transform:none!important}
+
+@media(prefers-reduced-motion:reduce){
+  .hero-canvas,.hero-scan{display:none}
+  .hero .eyebrow,.hero h1,.hero p.sub,.hero .rule,.hero-hint{animation:none;opacity:1;transform:none;clip-path:none}
+}
+@media(max-width:760px){.hero-hint{margin-top:20px}}
+</style>
 </head>
 <body>
 
@@ -17,17 +72,19 @@
       <a href="index.html#notes">使用与见解</a>
       <a href="index.html#mlp">MLP 过程呈现</a>
       <a href="index.html#translate">机器翻译</a>
-      <a href="mlp.html#reflection">反思与总结</a>
     </nav>
   </div>
 </div>
 
-<header class="hero">
+<header class="hero" id="hero">
+  <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="hero-scan" aria-hidden="true"></div>
   <div class="wrap">
     <p class="eyebrow">AI · Notes &amp; Experiments</p>
-    <h1>人工智能</h1>
+    <h1>陈徐的人工智能网站</h1>
     <p class="sub">课程学习笔记与实验记录：从工具使用到神经网络内部，把每一次实践都摊开看一眼。</p>
     <div class="rule"></div>
+    <p class="hero-hint"><span>↓</span>向下查看三次作业</p>
   </div>
 </header>
 
@@ -99,29 +156,30 @@
 
   <!-- 03 机器翻译 -->
   <section id="translate" style="padding-top:8px">
-    <div class="sec-head"><span class="no">03</span><h2>第三次作业：机器翻译</h2></div>
+    <div class="sec-head"><span class="no">03</span><h2>第三次作业：机器翻译与同声翻译</h2></div>
     <p class="sec-lead">
-      对应第三篇第 31 节。这一节用一万个词、二十维向量搭了一个真的会算的微型翻译模型：
-      词级替换、双向覆盖、拒答阈值三处机制，一千八百一十六句记忆，三份测试集（40 句泛化 / 60 句自建 / 25 句盲测）全部 100%——
-      连上一版唯一没救回来的「把」字句也补上了规则，剩下的边界照样写在页面上。
+      这一页面从机器翻译的基础机制一路走到同声翻译的应用：01 到 04 板块对应翻译背后的基础机制探析与简单应用，
+      05 和 06 板块则是对同声翻译的探究。前半部分讲清词向量、注意力与逐词解码，并搭了一个可交互的翻译小模型；
+      后半部分用本地级联系统实测两段音频，再讨论降低延迟同时保持精度的困难与可能的解决方向。
     </p>
 
     <a class="feature" href="translate.html">
       <div class="body">
-        <span class="badge">第三篇 · 第 31 节</span>
-        <h3>机器翻译<span class="zh">用向量造一个会翻译的模型</span></h3>
+        <span class="badge">第三次作业 · 01–06 板块</span>
+        <h3>机器翻译 → 同声翻译<span class="zh">从机器翻译的原理探析到同声翻译的应用</span></h3>
         <p>
-          从「苹果」的二十维坐标讲起：词向量、余弦相似度、自注意力，再到编码器—解码器逐词生成。
-          页面里嵌了一个可交互的微型翻译模型（10009 词 / 1816 句记忆 / 200180 个参数），每一步的向量、每一分的来源、每次词替换都能看见；
-          三套测试全部 100%，与 GPT-4 在 WMT24 英译中上的 89.6 分同框对比，
-          再拆解六类误差来源，最后走到同声翻译的质量—延迟权衡。
+          01–04 板块梳理翻译背后的机制：逐词替换的局限、20 维词向量与余弦相似度、编码器—解码器与注意力，
+          并搭了一个 10032 词 × 20 维静态向量、约 6000 组句库的可交互翻译小模型，展示检索、语序时态规则与人名转写。
+          05 板块用本地 CPU 级联系统（faster-whisper-small → Qwen3-0.6B）对两段音频做同声翻译实测，
+          给出首句译文出现、最后译文定稿、落后语音三个基础量与优化前后对比；
+          06 板块讨论降低延迟同时保持精度的困难与可能的解决方向。
         </p>
         <div class="tags">
           <span class="tag">词向量 / 余弦相似度</span>
-          <span class="tag">注意力可视化</span>
-          <span class="tag">可交互模型</span>
-          <span class="tag">准确率实测</span>
-          <span class="tag">同声翻译</span>
+          <span class="tag">编码器—解码器</span>
+          <span class="tag">可交互小模型</span>
+          <span class="tag">同声翻译实测</span>
+          <span class="tag">质量—延迟权衡</span>
         </div>
         <span class="cta">打开演示 →</span>
       </div>
@@ -149,7 +207,7 @@
           <text x="24" y="40" font-size="9" fill="#7f93ae" font-family="monospace">语义空间</text>
           <text x="150" y="176" font-size="9" fill="#7f93ae" font-family="monospace" text-anchor="middle">苹果 ↔ apple ≈ 同一点</text>
         </svg>
-        <span class="cap">10009 词 · 1816 句 · 200180 参数</span>
+        <span class="cap">10032 词 · 20 维向量 · 两段音频实测</span>
       </div>
     </a>
   </section>
@@ -175,6 +233,93 @@
     if (!h || /^(https?:|mailto:|#)/.test(h)) return;
     if (h.indexOf('sharecode') !== -1) return;
     a.setAttribute('href', h + (h.indexOf('?') === -1 ? '?' : '&') + q.slice(1));
+  });
+})();
+</script>
+
+<script>
+/* 首屏动画背景：缓慢漂移的神经网络节点与连线（仅绘制在 .hero 内） */
+(function () {
+  var hero = document.getElementById('hero'), cv = document.getElementById('heroCanvas');
+  if (!hero || !cv || !cv.getContext) return;
+  var ctx = cv.getContext('2d');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) return;
+  setTimeout(function () { hero.classList.add('done'); }, 2100);
+  var W = 0, H = 0, dpr = 1, nodes = [], raf = 0, visible = true;
+  var mouse = { x: -9999, y: -9999 };
+  var LINK = 118, COUNT = 52;
+
+  function resize() {
+    var r = hero.getBoundingClientRect();
+    W = Math.max(1, r.width); H = Math.max(1, r.height);
+    dpr = Math.min(window.devicePixelRatio || 1, 2);
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  function seed() {
+    nodes = [];
+    for (var i = 0; i < COUNT; i++) {
+      nodes.push({
+        x: Math.random() * W, y: Math.random() * H,
+        vx: (Math.random() - .5) * .24, vy: (Math.random() - .5) * .24,
+        r: Math.random() * 1.5 + .9,
+        pink: Math.random() < .22
+      });
+    }
+  }
+  function tick() {
+    ctx.clearRect(0, 0, W, H);
+    var i, j, n;
+    for (i = 0; i < nodes.length; i++) {
+      n = nodes[i];
+      n.x += n.vx; n.y += n.vy;
+      if (n.x < 0 || n.x > W) n.vx *= -1;
+      if (n.y < 0 || n.y > H) n.vy *= -1;
+    }
+    /* 近邻连线：距离越近越亮，鼠标附近额外提亮 */
+    for (i = 0; i < nodes.length; i++) {
+      for (j = i + 1; j < nodes.length; j++) {
+        var a = nodes[i], b = nodes[j], dx = a.x - b.x, dy = a.y - b.y;
+        var d2 = dx * dx + dy * dy;
+        if (d2 > LINK * LINK) continue;
+        var d = Math.sqrt(d2), k = 1 - d / LINK;
+        var mx = (a.x + b.x) / 2 - mouse.x, my = (a.y + b.y) / 2 - mouse.y;
+        var boost = (mx * mx + my * my < 160 * 160) ? 1.9 : 1;
+        var al = k * .17 * boost;
+        ctx.strokeStyle = (a.pink || b.pink)
+          ? 'rgba(255,92,200,' + al.toFixed(3) + ')'
+          : 'rgba(63,224,255,' + al.toFixed(3) + ')';
+        ctx.lineWidth = .8;
+        ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+      }
+    }
+    for (i = 0; i < nodes.length; i++) {
+      n = nodes[i];
+      ctx.fillStyle = n.pink ? 'rgba(255,92,200,.55)' : 'rgba(63,224,255,.6)';
+      ctx.beginPath(); ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = n.pink ? 'rgba(255,92,200,.10)' : 'rgba(63,224,255,.10)';
+      ctx.beginPath(); ctx.arc(n.x, n.y, n.r * 4.2, 0, Math.PI * 2); ctx.fill();
+    }
+    raf = requestAnimationFrame(tick);
+  }
+  function start() { if (!raf && visible) raf = requestAnimationFrame(tick); }
+  function stop() { if (raf) cancelAnimationFrame(raf); raf = 0; }
+
+  resize(); seed(); start();
+  window.addEventListener('resize', function () { var oldW = W, oldH = H; resize();
+    for (var i = 0; i < nodes.length; i++) {
+      nodes[i].x *= W / oldW; nodes[i].y *= H / oldH;
+    }
+  });
+  hero.addEventListener('mousemove', function (e) {
+    var r = hero.getBoundingClientRect();
+    mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top;
+  });
+  hero.addEventListener('mouseleave', function () { mouse.x = mouse.y = -9999; });
+  document.addEventListener('visibilitychange', function () {
+    visible = !document.hidden;
+    if (visible) start(); else stop();
   });
 })();
 </script>
