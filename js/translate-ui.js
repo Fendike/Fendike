@@ -44,7 +44,17 @@
                  '家', '学校', '医院', '公园', '超市',
                  '爱', '喜欢', '买', '买给', '送给', '看', '喝', '吃', '去', '散步', '一起',
                  '今天', '明天', '昨天', '早上', '周末', '晚饭后',
-                 '很', '好', '开心', '安静', '贵', '便宜', '下雨'];
+                 '很', '好', '开心', '安静', '贵', '便宜', '下雨',
+                 '爸爸', '爷爷', '妹妹', '同学', '医生', '学生',
+                 '猫', '狗', '米饭', '面包', '牛奶', '音乐',
+                 '手机', '电脑', '晚上', '今年', '现在',
+                 '忙', '想', '知道',
+                 // 补齐语义地图上偏空的一侧：学习表达、身体物件、动作情态、功能词
+                 '读', '写', '学', '说', '请', '画', '帮', '复习',
+                 '笔', '语文', '问题', '答案', '图书馆',
+                 '头', '手', '脚', '衣服', '钥匙', '床', '门', '伞',
+                 '跳舞', '喝茶', '难过',
+                 '这', '那', '和'];
     var MAXCHAIN = 6;   // 上限放宽，靠“关联变弱”来提示，而不是靠数量卡死
 
     var info = $('#mapInfo'), head = $('#mapHead'), list = $('#mapList'),
@@ -127,6 +137,7 @@
       cv.height = Math.round(H * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       layout();
+      draw();
     }
 
     // 平均向量：各词向量取平均，再归一化（和句向量是同一套算法）
@@ -244,7 +255,7 @@
       });
     }
 
-    function draw(now) {
+    function draw() {
       ctx.clearRect(0, 0, W, H);
 
       ctx.strokeStyle = 'rgba(120,200,255,.10)';
@@ -256,7 +267,7 @@
 
       var multi = chain.length > 1;
       var c0 = chain.length ? centroid() : null;
-      var prog = chain.length ? Math.min(1, (now - selT) / 420) : 0;
+      var prog = 1;
       var near = {};
       nbrs.forEach(function (o) { near[o.q.w] = o.s; });
 
@@ -307,7 +318,7 @@
         var alpha = dim ? 0.3 : 1;
 
         if (inChain || p === hover) {
-          var pr = inChain ? 8 + Math.sin(now / 380) * 2.2 : 7;
+          var pr = inChain ? 8 : 7;
           ctx.beginPath();
           ctx.fillStyle = 'rgba(' + col + ',' + (inChain ? 0.16 : 0.10) + ')';
           ctx.arc(p.x, p.y, pr + 8, 0, Math.PI * 2); ctx.fill();
@@ -365,7 +376,6 @@
         ctx.arc(c0.x, c0.y, 8.5, 0, Math.PI * 2); ctx.stroke();
       }
 
-      requestAnimationFrame(draw);
     }
 
     function pick(mx, my) {
@@ -411,7 +421,7 @@
     fit();
     computeNbrs();
     renderPanel();
-    requestAnimationFrame(draw);
+    draw();
     // 首屏之外的内容（字体晚到、图片撑高）会让画布宽度变一次，这里再兜一次
     setTimeout(function () { fit(); }, 400);
 
@@ -424,6 +434,7 @@
 
   /* ---------- 2. 流水线动画 ---------- */
   (function () {
+    if (!$('#pipeStages')) return;   // 精简版页面不含该模块时直接跳过
     var SENT = '他买了一个苹果';
     var r = M.translate(SENT);
     var at = M.attention(SENT);
@@ -537,14 +548,32 @@
     var q = $('#q'), out = $('#out'), outSub = $('#outSub');
     var gauge = $('#gauge'), gval = $('#gval'), rank = $('#rank'), wvec = $('#wvec');
     var lit = $('#lit'), warn = $('#warnBox');
-    var mode = 'mem';
+    var mode = 'mem', dir = 'zh-en';
+    var CHIPS = {
+      'zh-en': ['今天天气很好', '我明天去北京', '请不要在这里吸烟', '这本书多少钱',
+                '她正在写作业', '请把门关上', '你能帮我一下吗', '这支笔是谁的'],
+      'en-zh': ['The weather is nice today.', 'Where is the nearest subway station?',
+                'How much is this book?', 'Can you turn down the volume?',
+                'Please write down the address.', 'I want a seat by the window.',
+                "I don't know where he is.", 'Children study at school.']
+    };
 
-    var chips = ['晚饭后我们去散步', '周末我们去公园玩', '我在家看书', '今天下雨了', '我想买一本新书',
-                 '妈妈昨天买了很多水果', '他喝', '你昨天买', '我们的老师很好'];
-    $('#chips').innerHTML = chips.map(function (c) { return '<button>' + c + '</button>'; }).join('');
-    $$('#chips button').forEach(function (b) {
-      b.addEventListener('click', function () { q.value = b.textContent; run(); });
-    });
+    function setChips() {
+      $('#chips').innerHTML = CHIPS[dir].map(function (c) { return '<button>' + c + '</button>'; }).join('');
+      $$('#chips button').forEach(function (b) {
+        b.addEventListener('click', function () { q.value = b.textContent; run(); });
+      });
+    }
+    function setDir(d) {
+      dir = d;
+      $('#dirZhEn').classList.toggle('on', d === 'zh-en');
+      $('#dirEnZh').classList.toggle('on', d === 'en-zh');
+      q.value = d === 'zh-en' ? '今天天气很好' : 'The weather is nice today.';
+      q.placeholder = d === 'zh-en' ? '输入一句中文日常表达' : '输入一句英文日常表达';
+      setChips();
+      run();
+    }
+    setChips();
 
     function buildWordvec(tokens) {
       wvec.innerHTML = tokens.slice(0, 7).map(function (t) {
@@ -562,60 +591,68 @@
     function run() {
       var s = (q.value || '').trim();
       if (!s) return;
+      var isEn = dir === 'en-zh';
 
       if (mode === 'lit') {
-        var g = M.gloss(s);
+        var g = isEn ? M.glossEn(s) : M.gloss(s);
         out.textContent = g.text;
-        outSub.textContent = '逐词直译：按原语序替换，没有语序调整、没有形态变化、没有冠词';
+        outSub.textContent = '逐词直译：按原语序替换，不作语序调整、形态变化或冠词处理';
         gauge.style.width = '0%'; gval.textContent = '不适用';
         lit.innerHTML = g.seq.map(function (x) {
           if (x.oov) return '<s title="未登录词">' + x.src + '</s> ';
           if (x.func) return '<span class="q">' + x.src + '</span> ';
           return x.en + ' ';
-        }).join('') + '<br><span class="q" style="font-size:11.5px">划红线 = 词表里没有，只能输出问号；灰色 = 虚词被丢弃</span>';
-        buildWordvec(M.tokenize(s));
-        rank.innerHTML = '<li style="grid-template-columns:1fr"><span class="nm" style="white-space:normal;color:var(--muted);font-family:inherit">直译模式不走句库，因此没有近邻排序。</span></li>';
+        }).join('') + '<br><span class="q" style="font-size:11.5px">红色下划线表示未登录词，输出为问号；灰色表示虚词被省略</span>';
+        if (isEn) wvec.innerHTML = '<span style="font-size:11.5px;color:var(--muted)">词表是中文词的，英文没有 20 维向量，这一栏不适用。</span>';
+        else buildWordvec(M.tokenize(s));
+        rank.innerHTML = '<li style="grid-template-columns:1fr"><span class="nm" style="white-space:normal;color:var(--muted);font-family:inherit">直译模式不查询句库，因此无近邻排序。</span></li>';
         warn.style.display = 'none';
         return;
       }
 
-      var r = M.translate(s);
+      var r = isEn ? M.translateEn(s) : M.translate(s);
+      var acceptLine = isEn
+        ? '句库高置信时直接复用记忆，否则由组合生成层按词表与语序规则给出译文（阈值 ' + M.EN_ACCEPT.toFixed(2) + '）'
+        : '综合分 ' + r.best.score.toFixed(3) + ' ≥ 阈值 ' + M.ACCEPT.toFixed(2) + '，接受该结果' +
+          (r.subs.length ? '｜词级替换：' + r.subs.join('　') : '');
       if (r.accepted) {
         out.textContent = r.out;
-        outSub.textContent = '综合分 ' + r.best.score.toFixed(3) + ' ≥ 阈值 ' + M.ACCEPT.toFixed(2) + '，模型接受这个答案' +
-          (r.subs.length ? '｜词级替换：' + r.subs.join('　') : '');
+        outSub.textContent = acceptLine;
         out.classList.remove('bad');
       } else {
         out.innerHTML = '<span class="rej">低于置信阈值，拒绝作答</span>';
-        outSub.textContent = '最高分只有 ' + r.best.score.toFixed(3) + '，低于阈值 ' + M.ACCEPT.toFixed(2) + '——模型认为句库里没有能对应的话';
+        outSub.textContent = '最高分只有 ' + r.best.score.toFixed(3) + '，低于阈值 ' +
+          (isEn ? M.EN_ACCEPT : M.ACCEPT).toFixed(2) + '——句库与词表覆盖均不足';
       }
       gauge.style.width = Math.round(r.best.score * 100) + '%';
       gval.textContent = r.best.score.toFixed(3);
 
       rank.innerHTML = r.ranked.slice(0, 4).map(function (x, i) {
-        return '<li class="' + (i === 0 ? 'best' : '') + '"><span class="nm"><b>' + x.cn + '</b> → ' + x.en +
-          '</span><span class="sc">' + x.score.toFixed(3) + '<br><span style="opacity:.6">句' + x.sem.toFixed(2) + ' 词' + x.cov.toFixed(2) + '</span></span></li>';
+        var pair = isEn ? '<b>' + x.en + '</b> → ' + x.cn : '<b>' + x.cn + '</b> → ' + x.en;
+        return '<li class="' + (i === 0 ? 'best' : '') + '"><span class="nm">' + pair +
+          '</span><span class="sc">' + x.score.toFixed(3) + '<br><span style="opacity:.6">句' + x.sem.toFixed(2) + ' 序' + x.cov.toFixed(2) + '</span></span></li>';
       }).join('');
 
-      buildWordvec(r.tokens);
+      if (isEn) wvec.innerHTML = '<span style="font-size:11.5px;color:var(--muted)">反方向查的是句库英文侧，不走中文词向量。</span>';
+      else buildWordvec(r.tokens);
 
-      var nm = M.gloss(s);
+      var nm = isEn ? M.glossEn(s) : M.gloss(s);
       lit.innerHTML = nm.seq.map(function (x) {
         if (x.oov) return '<s title="未登录词">' + x.src + '</s> ';
         if (x.func) return '<span class="q">' + x.src + '</span> ';
         return x.en + ' ';
-      }).join('') + '<br><span class="q" style="font-size:11.5px">← 这是同一句话在"逐词直译"下的样子，可对比两者的差距</span>';
+      }).join('') + '<br><span class="q" style="font-size:11.5px">← 同一句在"逐词直译"下的输出，可用于对比</span>';
 
       if (r.oov.length) {
         warn.style.display = 'block';
-        warn.innerHTML = '这句话里有 <b>' + r.oov.length + '</b> 个未登录词：<b>' + r.oov.join('、') +
-          '</b>。模型对它们没有任何表示，只能靠上下文硬猜——这正是第 06 节第 ⑤ 类误差。';
+        warn.innerHTML = '句中有 <b>' + r.oov.length + '</b> 个未登录词：<b>' + r.oov.join('、') +
+          '</b>。模型没有对应的向量表示，只能依赖上下文推断。';
       } else if (!r.accepted) {
         warn.style.display = 'block';
-        warn.innerHTML = '句库里没有语义足够接近的句子。注意：<b>拒答不等于译对</b>，它只是把"不知道"暴露出来。';
+        warn.innerHTML = '句库与词表均未覆盖该句。需注意：<b>拒答不等于译对</b>，只是把不确定性显式暴露出来。';
       } else if (r.best.score < 0.95) {
         warn.style.display = 'block';
-        warn.innerHTML = '综合分落在 0.84–0.95 这一档：实测中这一档靠<b>词级替换、骨架纠正和「把」字句语序</b>救回来了，但它离拒答线（0.80）很近，边界上容易出错。';
+        warn.innerHTML = '综合分处于 0.84–0.95 区间：这类结果依赖<b>词级替换与句式纠正</b>等后处理，接近拒答线（0.80），边界上较易出错。';
       } else {
         warn.style.display = 'none';
       }
@@ -629,6 +666,8 @@
     $('#mLit').addEventListener('click', function () {
       mode = 'lit'; this.classList.add('on'); $('#mMem').classList.remove('on'); run();
     });
+    $('#dirZhEn').addEventListener('click', function () { setDir('zh-en'); });
+    $('#dirEnZh').addEventListener('click', function () { setDir('en-zh'); });
     run();
   })();
 
