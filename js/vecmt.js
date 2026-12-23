@@ -352,7 +352,7 @@ var VecMT = (function () {
     "聊天": { en: "chat", v: [1,0,0.1,0,0.95,0,0,0,0.55,0.3,0,0,1,0.95,0,0,0,0,0,0] },
     "见面": { en: "meet", v: [1,0,0,0.1,0.95,0,0,0,0.5,0.3,0,0,0,1,0,0,0,0,0,0] },
     "见": { en: "see", v: [0,0,0.1,0,0.95,0,0,0,0.3,0.35,0,0,0,0,0,0,0,0,0,0] },
-    "等": { en: "etc", v: [0,0,0,0,0.95,0,0,0,0,0.6,0,0,0,0,0,0,0,0,0,0] },
+    "等": { en: "wait", v: [0,0,0,0,0.95,0,0.3,0,0.05,0.4,0,0,0,0,0,0,0,0,0,0] },
     "等待": { en: "wait for", v: [0,0,0,0,0.7,0,0.3,0,0.05,0.4,0,0,0,0,0,0,0,0,0,0] },
     "找": { en: "look for", v: [0,0,0,0,0.95,0,0,0,0.05,0.4,0,0,0,0,0,0,0,0,0,0] },
     "帮": { en: "help", v: [0,0,0,0,0.95,0,0,0,0.5,0.4,0,0,0,1,0,0,0,0,0,0] },
@@ -503,6 +503,29 @@ var VecMT = (function () {
     "热闹": { en: "lively", v: [0.15,0,0.05,0.35,0,0.15,0,0,0.75,0.05,0,0,0,0,0,0,0,0,0,0] },
     "漂亮": { en: "pretty", v: [0,0,0.1,0,0,0,0,0,0.85,0.25,0,0,0,0,0,0,0,0,0,0] },
     "可爱": { en: "cute", v: [0.2,0,0,0,0,0,0,0,0.9,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "乖": { en: "good", v: [0,0,0,0,0,0,0,0,0.85,0.25,0,0,0,0,0,0,0,0,0,0] },
+    "慈祥": { en: "kindly", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "和蔼": { en: "amiable", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "慈爱": { en: "loving", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "沉默": { en: "silent", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "简朴": { en: "simple", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "诚恳": { en: "earnest", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "沉稳": { en: "steady", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "机灵": { en: "clever", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "爽朗": { en: "hearty", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "豪爽": { en: "bold", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "直率": { en: "frank", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "厚道": { en: "honest", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "机敏": { en: "agile", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "淡定": { en: "calm", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "机智": { en: "resourceful", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "倔强": { en: "headstrong", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "暴躁": { en: "irritable", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "刻薄": { en: "caustic", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "节俭": { en: "thrifty", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "奢侈": { en: "extravagant", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "孝顺": { en: "filial", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
+    "懂事": { en: "sensible", v: [0,0,0,0,0,0,0,0,0.88,0.2,0,0,0,0,0,0,0,0,0,0] },
     "好看": { en: "good-looking", v: [0.1,0,0.5,0.1,0,0.2,0,0,0.85,0.1,0,0,0,0,0,0,0,0,0,0] },
     "难": { en: "hard", v: [0,0,0,0,0,0,0,0,-0.6,0.45,0,0,0,0,0,0,0,0,0,0] },
     "容易": { en: "easy", v: [0,0,0,0,0,0,0,0,0.5,0.45,0,0,0,0,0,0,0,0,0,0] },
@@ -1704,6 +1727,7 @@ var VecMT = (function () {
     "三次": { en: "three times", v: [0.1,0,0.1,0.1,0,0.5,0,0,0,0.1,0,3,0,0,0,0,0,0,0,0] },
     "吃辣": { en: "eat spicy food", v: [0.15,0.85,0,0,0.7,0.1,0,0,0.3,0.05,0,0,0,0,0,0,0,0,0.95,0] },
     "踢足球": { en: "play football", v: [0.15,0.2,0.1,0.4,0.8,0.1,0,0,0.2,0.05,0,0,0,0,0,0,0,0,0,0] },
+    "算账": { en: "do the accounts", v: [0.1,0.3,0.2,0,0.85,0.1,0,0,0.35,0.2,0,0,0,0,0,0,0,0,0,0] },
     "堂哥": { en: "cousin", v: [1,0,0,0,0,0,0,0,0.65,0.15,0,0,0,0,0,0,0,0,0,0] },
     "侄子": { en: "nephew", v: [1,0,0,0,0,0,0,0,0.65,0.15,0,0,0,0,0,0,0,0,0,0] },
     "侄女": { en: "niece", v: [1,0,0,0,0,0,0,0,0.65,0.15,0,0,0,0,0,0,0,0,0,0] },
@@ -9565,7 +9589,7 @@ var VecMT = (function () {
     "敬你一杯": { en: "toast to you", v: [0.25,0,0,0,0.8,0,0,0,0.1,0.35,0,0,0,0,0,0,0,0,0,0] },
     "祝你好运": { en: "good luck", v: [0.25,0,0,0,0.8,0,0,0,0.1,0.35,0,0,0,0,0,0,0,0,0,0] },
     "别灰心": { en: "do not lose heart", v: [0.25,0,0,0,0.8,0,0,0,0.1,0.35,0,0,0,0,0,0,0,0,0,0] },
-    "别担心": { en: "do not worry", v: [0.25,0,0,0,0.8,0,0,0,0.1,0.35,0,0,0,0,0,0,0,0,0,0] },
+    "别担心": { en: "worry", v: [0.25,0,0,0,0.8,0,0,0,0.1,0.35,0,0,0,0,0,0,0,0,0,0] },
     "收到": { en: "got it", v: [0.25,0,0,0,0.8,0,0,0,0.1,0.35,0,0,0,0,0,0,0,0,0,0] },
     "了不起": { en: "amazing", v: [0,0,0,0,0,0.2,0,0,1,0.1,0,0,0,0,0,0,0,0,0,0] },
     "来不及": { en: "too late", v: [0,0,0,0,0,0.2,0.9,0,0.6,0.1,0,0,0,0,0,0,0,0,0,0] },
@@ -10152,7 +10176,7 @@ var VecMT = (function () {
     { cn: "我家有电视", en: "There is a TV in my home." },
     { cn: "我家有电脑", en: "There is a computer in my home." },
     { cn: "我家有花", en: "There is a flower in my home." },
-    { cn: "我去学校", en: "I go to the school." },
+    { cn: "我去学校", en: "I go to school." },
     { cn: "我去公园", en: "I go to the park." },
     { cn: "我去医院", en: "I go to the hospital." },
     { cn: "我去超市", en: "I go to the supermarket." },
@@ -10160,61 +10184,61 @@ var VecMT = (function () {
     { cn: "我去银行", en: "I go to the bank." },
     { cn: "我去公司", en: "I go to the company." },
     { cn: "我去图书馆", en: "I go to the library." },
-    { cn: "他去学校", en: "He goes to the school." },
+    { cn: "他去学校", en: "He goes to school." },
     { cn: "他去公园", en: "He goes to the park." },
     { cn: "他去医院", en: "He goes to the hospital." },
     { cn: "他去超市", en: "He goes to the supermarket." },
     { cn: "他去书店", en: "He goes to the bookshop." },
     { cn: "他去公司", en: "He goes to the company." },
-    { cn: "她去学校", en: "She goes to the school." },
+    { cn: "她去学校", en: "She goes to school." },
     { cn: "她去公园", en: "She goes to the park." },
     { cn: "她去医院", en: "She goes to the hospital." },
     { cn: "她去超市", en: "She goes to the supermarket." },
     { cn: "她去图书馆", en: "She goes to the library." },
-    { cn: "我们去学校", en: "We go to the school." },
+    { cn: "我们去学校", en: "We go to school." },
     { cn: "我们去公园", en: "We go to the park." },
     { cn: "我们去超市", en: "We go to the supermarket." },
     { cn: "我们去电影院", en: "We go to the cinema." },
     { cn: "我们去海边", en: "We go to the seaside." },
     { cn: "我们去山上", en: "We go to the mountain." },
     { cn: "我在医院工作", en: "I work at the hospital." },
-    { cn: "我在学校工作", en: "I work at the school." },
+    { cn: "我在学校工作", en: "I work at school." },
     { cn: "我在银行工作", en: "I work at the bank." },
     { cn: "我在公司工作", en: "I work at the company." },
     { cn: "我在超市工作", en: "I work at the supermarket." },
     { cn: "他在医院工作", en: "He works at the hospital." },
-    { cn: "他在学校工作", en: "He works at the school." },
+    { cn: "他在学校工作", en: "He works at school." },
     { cn: "他在银行工作", en: "He works at the bank." },
     { cn: "他在公司工作", en: "He works at the company." },
     { cn: "他在超市工作", en: "He works at the supermarket." },
     { cn: "他在图书馆工作", en: "He works at the library." },
     { cn: "她在医院工作", en: "She works at the hospital." },
-    { cn: "她在学校工作", en: "She works at the school." },
+    { cn: "她在学校工作", en: "She works at school." },
     { cn: "她在银行工作", en: "She works at the bank." },
     { cn: "她在公司工作", en: "She works at the company." },
     { cn: "她在图书馆工作", en: "She works at the library." },
     { cn: "我在图书馆看书", en: "I read books at the library." },
     { cn: "我在公园看书", en: "I read a book at the park." },
     { cn: "我在家看书", en: "I read books at the home." },
-    { cn: "我在学校看书", en: "I read at the school." },
-    { cn: "他在家", en: "He is at the home." },
-    { cn: "他在学校", en: "He is at the school." },
+    { cn: "我在学校看书", en: "I read at school." },
+    { cn: "他在家", en: "He is at home." },
+    { cn: "他在学校", en: "He is at school." },
     { cn: "他在医院", en: "He is at the hospital." },
     { cn: "他在公园", en: "He is at the park." },
     { cn: "他在超市", en: "He is at the supermarket." },
     { cn: "他在办公室", en: "He is at the office." },
-    { cn: "她在家", en: "She is at the home." },
-    { cn: "她在学校", en: "She is at the school." },
+    { cn: "她在家", en: "She is at home." },
+    { cn: "她在学校", en: "She is at school." },
     { cn: "她在医院", en: "She is at the hospital." },
     { cn: "她在公园", en: "She is at the park." },
     { cn: "她在超市", en: "She is at the supermarket." },
-    { cn: "我在家", en: "I am at the home." },
-    { cn: "我在学校", en: "I am at the school." },
+    { cn: "我在家", en: "I am at home." },
+    { cn: "我在学校", en: "I am at school." },
     { cn: "我在医院", en: "I am at the hospital." },
     { cn: "我在公园", en: "I am at the park." },
     { cn: "我在超市", en: "I am at the supermarket." },
     { cn: "我在办公室", en: "I am at the office." },
-    { cn: "他在学校学习", en: "He studies at the school." },
+    { cn: "他在学校学习", en: "He studies at school." },
     { cn: "他在图书馆学习", en: "He studies at the library." },
     { cn: "他在教室学习", en: "He studies at the classroom." },
     { cn: "这个苹果很贵", en: "This apple is very expensive." },
@@ -10498,15 +10522,15 @@ var VecMT = (function () {
     { cn: "别哭", en: "Don't cry." },
     { cn: "别说话", en: "Don't speak." },
     { cn: "别担心", en: "Don't worry." },
-    { cn: "别害怕", en: "Don't afraid." },
+    { cn: "别害怕", en: "Don't be afraid." },
     { cn: "我们走吧", en: "Let's walk." },
     { cn: "我们吃饭吧", en: "Let's have a meal." },
-    { cn: "我们回家吧", en: "Let's go home." },
+    { cn: "我们回家吧", en: "Let's go to home." },
     { cn: "我们去看电影吧", en: "Let's go to see a movie." },
     { cn: "我们一起吃饭", en: "Let's have a meal together." },
     { cn: "我们一起去看电影", en: "Let's go to see a movie together." },
     { cn: "我们一起散步", en: "Let's take a walk together." },
-    { cn: "我们一起回家", en: "Let's go home together." },
+    { cn: "我们一起回家", en: "Let's go to home together." },
     { cn: "我们一起去公园", en: "Let's go to the park together." },
     { cn: "我比他高", en: "I am taller than him." },
     { cn: "这个苹果比那个贵", en: "This apple is more expensive than that one." },
@@ -10612,12 +10636,12 @@ var VecMT = (function () {
     { cn: "你喜欢狗吗", en: "Do you like dogs?" },
     { cn: "你想吃饭吗", en: "Do you want to have a meal?" },
     { cn: "你想喝水吗", en: "Do you want to drink water?" },
-    { cn: "你想回家吗", en: "Do you want to go home?" },
+    { cn: "你想回家吗", en: "Do you want to go to home?" },
     { cn: "你想去公园吗", en: "Do you want to go to the park?" },
     { cn: "你想看电影吗", en: "Do you want to watch a movie?" },
     { cn: "我想吃饭", en: "I want to have a meal." },
     { cn: "我想喝水", en: "I want to drink water." },
-    { cn: "我想回家", en: "I want to go home." },
+    { cn: "我想回家", en: "I want to go to home." },
     { cn: "我想去公园", en: "I want to go to the park." },
     { cn: "我想看电影", en: "I want to watch a movie." },
     { cn: "我想睡觉", en: "I want to sleep." },
@@ -10647,16 +10671,16 @@ var VecMT = (function () {
     { cn: "风很大", en: "The wind is strong." },
     { cn: "我吃饭，然后睡觉", en: "I have a meal, then I sleep." },
     { cn: "我吃饭，然后出门", en: "I have a meal, then I go out." },
-    { cn: "我吃饭，然后回家", en: "I have a meal, then I go home." },
+    { cn: "我吃饭，然后回家", en: "I have a meal, then I go to home." },
     { cn: "我看书，然后睡觉", en: "I read a book, then I sleep." },
     { cn: "我看书，然后出门", en: "I read a book, then I go out." },
-    { cn: "我看书，然后回家", en: "I read a book, then I go home." },
+    { cn: "我看书，然后回家", en: "I read a book, then I go to home." },
     { cn: "我工作，然后睡觉", en: "I work, then I sleep." },
     { cn: "我工作，然后出门", en: "I work, then I go out." },
-    { cn: "我工作，然后回家", en: "I work, then I go home." },
+    { cn: "我工作，然后回家", en: "I work, then I go to home." },
     { cn: "我洗澡，然后睡觉", en: "I take a shower, then I sleep." },
     { cn: "我洗澡，然后出门", en: "I take a shower, then I go out." },
-    { cn: "我洗澡，然后回家", en: "I take a shower, then I go home." },
+    { cn: "我洗澡，然后回家", en: "I take a shower, then I go to home." },
     { cn: "因为下雨，所以我没去", en: "Because of rain, I didn't go." },
     { cn: "因为下雪，所以我没去", en: "Because of snow, I didn't go." },
     { cn: "因为很冷，所以我没去", en: "Because it was very cold, I didn't go." },
@@ -10943,11 +10967,11 @@ var VecMT = (function () {
     { cn: "外面天气怎么样", en: "How is the weather outside?" },
     { cn: "我喜欢朋友", en: "I like my friend." },
     { cn: "我想朋友", en: "I miss my friend." },
-    { cn: "我等朋友", en: "I etc my friend." },
+    { cn: "我等朋友", en: "I wait my friend." },
     { cn: "我找朋友", en: "I look for my friend." },
     { cn: "我喜欢他", en: "I like him." },
     { cn: "我想他", en: "I miss him." },
-    { cn: "我等他", en: "I etc him." },
+    { cn: "我等他", en: "I wait him." },
     { cn: "我找他", en: "I look for him." },
     { cn: "我帮他", en: "I help him." },
     { cn: "我告诉他", en: "I tell him." },
@@ -10974,7 +10998,7 @@ var VecMT = (function () {
     { cn: "我每月给他写信", en: "I write a letter to him every month." },
     { cn: "你能帮我吗", en: "Can you help me?" },
     { cn: "你能告诉我吗", en: "Can you tell me?" },
-    { cn: "你能等我吗", en: "Can you etc me?" },
+    { cn: "你能等我吗", en: "Can you wait me?" },
     { cn: "你能救我吗", en: "Can you save me?" },
     { cn: "你能说中文吗", en: "Can you speak Chinese?" },
     { cn: "你能开车吗", en: "Can you drive?" },
@@ -10982,17 +11006,17 @@ var VecMT = (function () {
     { cn: "你能来一下吗", en: "Can you come here for a moment?" },
     { cn: "我怎么去车站", en: "How can I go to the station?" },
     { cn: "我怎么去学校", en: "How can I go to school?" },
-    { cn: "我怎么回家", en: "How can I go home?" },
+    { cn: "我怎么回家", en: "How can I go to home?" },
     { cn: "我怎么买票", en: "How can I buy a ticket?" },
     { cn: "我怎么学中文", en: "How can I learn Chinese?" },
     { cn: "车站怎么走", en: "How do I get to the station?" },
-    { cn: "学校怎么走", en: "How do I get to the school?" },
+    { cn: "学校怎么走", en: "How do I get to school?" },
     { cn: "医院怎么走", en: "How do I get to the hospital?" },
     { cn: "超市怎么走", en: "How do I get to the supermarket?" },
     { cn: "银行怎么走", en: "How do I get to the bank?" },
     { cn: "这个苹果多少钱", en: "How much is this apple?" },
     { cn: "这个手机多少钱", en: "How much is this phone?" },
-    { cn: "这个书多少钱", en: "How much is this book?" },
+    { cn: "这个书多少钱", en: "How much is this books?" },
     { cn: "这个电脑多少钱", en: "How much is this computer?" },
     { cn: "这个衣服多少钱", en: "How much is this clothes?" },
     { cn: "这个包多少钱", en: "How much is this bag?" },
@@ -11085,14 +11109,14 @@ var VecMT = (function () {
     { cn: "今天热吗", en: "Is it hot today?" },
     { cn: "今天下雨吗", en: "Is it rain today?" },
     { cn: "今天晴天吗", en: "Is it sunny today?" },
-    { cn: "他在学校吗", en: "Is he at the school?" },
+    { cn: "他在学校吗", en: "Is he at school?" },
     { cn: "他在医院吗", en: "Is he at the hospital?" },
     { cn: "他在办公室吗", en: "Is he at the office?" },
-    { cn: "你在家吗", en: "Are you at the home?" },
-    { cn: "你在学校吗", en: "Are you at the school?" },
+    { cn: "你在家吗", en: "Are you at home?" },
+    { cn: "你在学校吗", en: "Are you at school?" },
     { cn: "你在医院吗", en: "Are you at the hospital?" },
     { cn: "你在办公室吗", en: "Are you at the office?" },
-    { cn: "这本书怎么样", en: "How is this book?" },
+    { cn: "这本书怎么样", en: "How is this books?" },
     { cn: "这部电影怎么样", en: "How is this movie?" },
     { cn: "这个城市怎么样", en: "How is this city?" },
     { cn: "你想要什么", en: "What do you want?" },
@@ -11104,7 +11128,7 @@ var VecMT = (function () {
     { cn: "你为什么哭", en: "Why do you cry?" },
     { cn: "你为什么笑", en: "Why do you smile?" },
     { cn: "你为什么生气", en: "Why do you angry?" },
-    { cn: "你什么时候回家", en: "When do you go home?" },
+    { cn: "你什么时候回家", en: "When do you go to home?" },
     { cn: "你什么时候上班", en: "When do you go to work?" },
     { cn: "你什么时候出发", en: "When do you set off?" },
     { cn: "你什么时候去北京", en: "When do you go to Beijing?" },
@@ -11134,7 +11158,7 @@ var VecMT = (function () {
     { cn: "她是演员吗", en: "Is she an actor?" },
     { cn: "我可以进来吗", en: "May I come in?" },
     { cn: "我可以坐这里吗", en: "May I sit here?" },
-    { cn: "我可以看这本书吗", en: "May I read this book?" },
+    { cn: "我可以看这本书吗", en: "May I read this books?" },
     { cn: "我可以用你的电脑吗", en: "May I use your computer?" },
     { cn: "是的，我喜欢", en: "Yes, I like it." },
     { cn: "不，我不喜欢", en: "No, I don't like it." },
@@ -11151,7 +11175,7 @@ var VecMT = (function () {
     { cn: "他还没回来", en: "He hasn't back yet." },
     { cn: "他还没到", en: "He hasn't arrive yet." },
     { cn: "我已经吃饭了", en: "I have already have a meal." },
-    { cn: "我已经回家了", en: "I have already go home." },
+    { cn: "我已经回家了", en: "I have already go to home." },
     { cn: "我已经告诉他了", en: "I have already tell him." },
     { cn: "你好吗", en: "How are you?" },
     { cn: "我很好，谢谢", en: "I'm fine, thank you." },
@@ -11196,16 +11220,16 @@ var VecMT = (function () {
     { cn: "你去过北京吗", en: "Have you been to Beijing?" },
     { cn: "你去过医院吗", en: "Have you been to the hospital?" },
     { cn: "你去过学校吗", en: "Have you been to the school?" },
-    { cn: "我等了很久", en: "I etced a long time." },
+    { cn: "我等了很久", en: "I waited a long time." },
     { cn: "我想了很久", en: "I want toed for a long time." },
     { cn: "我找了很久", en: "I look fored a long time." },
     { cn: "我看了很久", en: "I watched a long time." },
-    { cn: "他等了很久", en: "He etced for a long time." },
+    { cn: "他等了很久", en: "He waited for a long time." },
     { cn: "他想了很久", en: "He wants toed for a long time." },
     { cn: "他找了很久", en: "He looks fored for a long time." },
     { cn: "他看了很久", en: "He watched for a long time." },
-    { cn: "我等了一会儿", en: "I etced a while." },
-    { cn: "我等了一次", en: "I etced once." },
+    { cn: "我等了一会儿", en: "I waited a while." },
+    { cn: "我等了一次", en: "I waited once." },
     { cn: "我找了一会儿", en: "I look fored a while." },
     { cn: "我找了一次", en: "I look fored once." },
     { cn: "我看了一会儿", en: "I watched a while." },
@@ -11412,18 +11436,18 @@ var VecMT = (function () {
     { cn: "你学过吗", en: "Have you ever learn?" },
     { cn: "他为什么来", en: "Why does he comes?" },
     { cn: "他为什么走", en: "Why does he walks?" },
-    { cn: "他为什么哭", en: "Why does he cry?" },
+    { cn: "他为什么哭", en: "Why does he cries?" },
     { cn: "他为什么生气", en: "Why does he angry?" },
     { cn: "什么时候出发", en: "When set off?" },
     { cn: "什么时候上课", en: "When have class?" },
     { cn: "什么时候开门", en: "When open the door?" },
-    { cn: "什么时候回家", en: "When go home?" },
+    { cn: "什么时候回家", en: "When go to home?" },
     { cn: "这个名字是什么", en: "What is this name?" },
     { cn: "这个问题是什么", en: "What is this question?" },
-    { cn: "这本书是什么", en: "What is this book?" },
+    { cn: "这本书是什么", en: "What is this books?" },
     { cn: "你会跳舞吗", en: "Can you dance?" },
     { cn: "我可以走吗", en: "May I walk?" },
-    { cn: "我可以回家吗", en: "May I go home?" },
+    { cn: "我可以回家吗", en: "May I go to home?" },
     { cn: "我可以走了吗", en: "May I go now?" },
     { cn: "现在几点", en: "What time is it now?" },
     { cn: "多少钱", en: "How much is it?" },
@@ -11488,9 +11512,9 @@ var VecMT = (function () {
     { cn: "我每天下午跑步", en: "I run in the afternoon." },
     { cn: "这个问题很复杂", en: "This question is very complex." },
     { cn: "这个问题很简单", en: "This question is very simple." },
-    { cn: "这本书我读过两次", en: "I have read this book two times." },
-    { cn: "这本书我读过三次", en: "I have read this book three times." },
-    { cn: "这本书我读过几次", en: "I have read this book how many times." },
+    { cn: "这本书我读过两次", en: "I have read this books two times." },
+    { cn: "这本书我读过三次", en: "I have read this books three times." },
+    { cn: "这本书我读过几次", en: "I have read this books how many times." },
     { cn: "我去过两次", en: "I have been there two times." },
     { cn: "我去过三次", en: "I have been there three times." },
     { cn: "我去过几次", en: "I have been there how many times." },
@@ -11543,20 +11567,20 @@ var VecMT = (function () {
     { cn: "我在教室看书", en: "I read books at the classroom." },
     { cn: "我在图书馆看报纸", en: "I read a newspaper at the library." },
     { cn: "我在教室看报纸", en: "I read a newspaper at the classroom." },
-    { cn: "我在家看报纸", en: "I read a newspaper at the home." },
+    { cn: "我在家看报纸", en: "I read a newspaper at home." },
     { cn: "我在公园看报纸", en: "I read a newspaper at the park." },
     { cn: "我在图书馆看手机", en: "I read a phone at the library." },
     { cn: "我在教室看手机", en: "I read a phone at the classroom." },
-    { cn: "我在家看手机", en: "I read a phone at the home." },
+    { cn: "我在家看手机", en: "I read a phone at home." },
     { cn: "我在公园看手机", en: "I read a phone at the park." },
     { cn: "他在图书馆看书", en: "He reads a book at the library." },
     { cn: "他在教室看书", en: "He reads a book at the classroom." },
     { cn: "他在图书馆看报纸", en: "He reads a newspaper at the library." },
     { cn: "他在教室看报纸", en: "He reads a newspaper at the classroom." },
-    { cn: "他在家看报纸", en: "He reads a newspaper at the home." },
+    { cn: "他在家看报纸", en: "He reads a newspaper at home." },
     { cn: "他在图书馆看手机", en: "He reads a phone at the library." },
     { cn: "他在教室看手机", en: "He reads a phone at the classroom." },
-    { cn: "他在家看手机", en: "He reads a phone at the home." },
+    { cn: "他在家看手机", en: "He reads a phone at home." },
     { cn: "妈妈在厨房做饭", en: "My mother cooks meal in the kitchen." },
     { cn: "妈妈在家做饭", en: "My mother cooks meal in the home." },
     { cn: "妈妈在厨房做菜", en: "My mother cooks a dish in the kitchen." },
@@ -11565,19 +11589,19 @@ var VecMT = (function () {
     { cn: "妈妈在家做汤", en: "My mother cooks soup in the home." },
     { cn: "我们在食堂吃午饭", en: "We eat lunch at the canteen." },
     { cn: "我们在饭馆吃午饭", en: "We eat lunch at the restaurant." },
-    { cn: "我们在家吃午饭", en: "We eat lunch at the home." },
+    { cn: "我们在家吃午饭", en: "We eat lunch at home." },
     { cn: "我们在食堂吃晚饭", en: "We eat dinner at the canteen." },
     { cn: "我们在饭馆吃晚饭", en: "We eat dinner at the restaurant." },
-    { cn: "我们在家吃晚饭", en: "We eat dinner at the home." },
+    { cn: "我们在家吃晚饭", en: "We eat dinner at home." },
     { cn: "我们在食堂吃早餐", en: "We eat breakfast at the canteen." },
     { cn: "我们在饭馆吃早餐", en: "We eat breakfast at the restaurant." },
-    { cn: "我们在家吃早餐", en: "We eat breakfast at the home." },
-    { cn: "我在学校上课", en: "I have class at the school." },
+    { cn: "我们在家吃早餐", en: "We eat breakfast at home." },
+    { cn: "我在学校上课", en: "I have class at school." },
     { cn: "我在教室上课", en: "I have class at the classroom." },
     { cn: "我在大学上课", en: "I have class at the university." },
     { cn: "他在工厂工作", en: "He works at the factory." },
     { cn: "她在图书馆学习", en: "She studies at the library." },
-    { cn: "她在学校学习", en: "She studies at the school." },
+    { cn: "她在学校学习", en: "She studies at school." },
     { cn: "她在宿舍学习", en: "She studies at the dorm." },
     { cn: "我在门口等你", en: "I am waiting for you at the doorway." },
     { cn: "我在车站等你", en: "I am waiting for you at the station." },
@@ -11606,22 +11630,22 @@ var VecMT = (function () {
     { cn: "明天他去公园", en: "He goes to the park tomorrow." },
     { cn: "明天他去超市", en: "He goes to the supermarket tomorrow." },
     { cn: "明天他去医院", en: "He goes to the hospital tomorrow." },
-    { cn: "明天他去学校", en: "He goes to the school tomorrow." },
+    { cn: "明天他去学校", en: "He goes to school tomorrow." },
     { cn: "今天他去公园", en: "He goes to the park today." },
     { cn: "今天他去超市", en: "He goes to the supermarket today." },
     { cn: "今天他去医院", en: "He goes to the hospital today." },
-    { cn: "今天他去学校", en: "He goes to the school today." },
+    { cn: "今天他去学校", en: "He goes to school today." },
     { cn: "周末他去公园", en: "He goes to the park this weekend." },
     { cn: "周末他去超市", en: "He goes to the supermarket this weekend." },
     { cn: "周末他去医院", en: "He goes to the hospital this weekend." },
-    { cn: "周末他去学校", en: "He goes to the school this weekend." },
+    { cn: "周末他去学校", en: "He goes to school this weekend." },
     { cn: "我每天去公司", en: "I every day go to the company." },
     { cn: "我每天去公园", en: "I every day go to the park." },
     { cn: "我每天去超市", en: "I every day go to the supermarket." },
     { cn: "我明天去公司", en: "I go to the company tomorrow." },
     { cn: "我明天去公园", en: "I go to the park tomorrow." },
     { cn: "我明天去超市", en: "I go to the supermarket tomorrow." },
-    { cn: "我周末去学校", en: "I go to the school this weekend." },
+    { cn: "我周末去学校", en: "I go to school this weekend." },
     { cn: "我周末去公司", en: "I go to the company this weekend." },
     { cn: "我周末去公园", en: "I go to the park this weekend." },
     { cn: "我周末去超市", en: "I go to the supermarket this weekend." },
@@ -11841,8 +11865,4180 @@ var VecMT = (function () {
     { cn: "请慢一点说", en: "Please speak more slowly." },
     { cn: "我们应该早点出发", en: "We should set off earlier." },
     { cn: "你要不要一起", en: "Do you want to come along?" },
-    { cn: "我建议你早点休息", en: "I suggest you get some rest early." }
+    { cn: "我建议你早点休息", en: "I suggest you get some rest early." },
+    { cn: "我很好谢谢", en: "I'm fine, thank you." },
+    { cn: "早上好", en: "Good morning." },
+    { cn: "下午好", en: "Good afternoon." },
+    { cn: "晚上好", en: "Good evening." },
+    { cn: "晚安", en: "Good night." },
+    { cn: "明天见", en: "See you tomorrow." },
+    { cn: "对不起我迟到了", en: "I'm sorry I'm late." },
+    { cn: "很高兴认识你", en: "Nice to meet you." },
+    { cn: "祝你生日快乐", en: "Happy birthday to you." },
+    { cn: "请注意安全", en: "Please be careful." },
+    { cn: "不好意思打扰一下", en: "Excuse me for a moment." },
+    { cn: "今天几号", en: "What is the date today?" },
+    { cn: "今天星期几", en: "What day is it today?" },
+    { cn: "今天天气很好", en: "The weather is nice today." },
+    { cn: "今天很冷", en: "It is cold today." },
+    { cn: "昨天晚上下雨了", en: "It rained last night." },
+    { cn: "明天可能会下雪", en: "It may snow tomorrow." },
+    { cn: "外面风很大", en: "It is windy outside." },
+    { cn: "夏天这里很热", en: "It is very hot here in summer." },
+    { cn: "我饿了", en: "I am hungry." },
+    { cn: "我渴了", en: "I am thirsty." },
+    { cn: "你想喝点什么", en: "What would you like to drink?" },
+    { cn: "我想买一杯咖啡", en: "I want to buy a cup of coffee." },
+    { cn: "早饭吃什么", en: "What is for breakfast?" },
+    { cn: "我们晚饭吃米饭", en: "We have rice for dinner." },
+    { cn: "这个菜很好吃", en: "This dish is delicious." },
+    { cn: "我吃饱了", en: "I am full." },
+    { cn: "这个多少钱", en: "How much is this?" },
+    { cn: "能便宜一点吗", en: "Can it be a little cheaper?" },
+    { cn: "我要买这个", en: "I will take this one." },
+    { cn: "你们收信用卡吗", en: "Do you accept credit cards?" },
+    { cn: "可以试一下吗", en: "Can I try it on?" },
+    { cn: "我随便看看", en: "I am just looking." },
+    { cn: "怎么去机场", en: "How do I get to the airport?" },
+    { cn: "一直往前走", en: "Go straight ahead." },
+    { cn: "在第二个路口右转", en: "Turn right at the second crossing." },
+    { cn: "我错过了一班车", en: "I missed the bus." },
+    { cn: "到那里要多久", en: "How long does it take to get there?" },
+    { cn: "请带我去这个地址", en: "Please take me to this address." },
+    { cn: "我在学校学习", en: "I study at school." },
+    { cn: "她正在写作业", en: "She is doing her homework." },
+    { cn: "他每天读英语", en: "He reads English every day." },
+    { cn: "我明天要交报告", en: "I need to submit the report tomorrow." },
+    { cn: "她在医院工作", en: "She works at a hospital." },
+    { cn: "他们去年搬到了上海", en: "They moved to Shanghai last year." },
+    { cn: "孩子们在公园玩", en: "The children are playing in the park." },
+    { cn: "老师讲得很清楚", en: "The teacher explains things clearly." },
+    { cn: "我已经看完了那部电影", en: "I have finished that movie." },
+    { cn: "我家有四口人", en: "There are four people in my family." },
+    { cn: "他睡得很晚", en: "He goes to bed late." },
+    { cn: "我觉得不太舒服", en: "I do not feel well." },
+    { cn: "我头疼", en: "I have a headache." },
+    { cn: "请多喝水", en: "Please drink more water." },
+    { cn: "我很累想早点休息", en: "I am tired and want to rest early." },
+    { cn: "你能帮我一下吗", en: "Can you help me?" },
+    { cn: "请不要在这里吸烟", en: "Please do not smoke here." },
+    { cn: "我不知道该怎么做", en: "I don't know what to do." },
+    { cn: "我喜欢听音乐", en: "I like listening to music." },
+    { cn: "他不喜欢喝咖啡", en: "He does not like coffee." },
+    { cn: "我们周末去公园玩", en: "We go to the park on weekends." },
+    { cn: "公园里有不少人在散步", en: "Many people are walking in the park." },
+    { cn: "这支笔是谁的", en: "Whose pen is this?" },
+    { cn: "我说得不太好", en: "I do not speak it very well." },
+    { cn: "没问题", en: "No problem." },
+    { cn: "当然可以", en: "Of course." },
+    { cn: "我觉得可以", en: "I think it is fine." },
+    { cn: "我不太确定", en: "I am not sure." },
+    { cn: "听起来不错", en: "That sounds good." },
+    { cn: "真遗憾", en: "What a pity." },
+    { cn: "别担心", en: "Do not worry." },
+    { cn: "我明天去北京", en: "I will go to Beijing tomorrow." },
+    { cn: "我们计划下周出发", en: "We plan to leave next week." },
+    { cn: "请把文件发给我", en: "Please send me the file." },
+    { cn: "我稍后回复你", en: "I will reply to you later." },
+    { cn: "这个系统运行得很稳定", en: "This system runs very stably." },
+    { cn: "数据已经保存好了", en: "The data has been saved." },
+    { cn: "请检查一遍", en: "Please check it once." },
+    { cn: "这本书是谁的", en: "Whose book is this?" },
+    { cn: "你去哪里", en: "Where are you going?" },
+    { cn: "我们几点见面", en: "What time shall we meet?" },
+    { cn: "请帮我拿一下", en: "Please help me hold this." },
+    { cn: "我不认识他", en: "I do not know him." },
+    { cn: "这个字怎么念", en: "How do you pronounce this word?" },
+    { cn: "再说一遍", en: "Say it again." },
+    { cn: "我马上回来", en: "I will be back soon." },
+    { cn: "他还没到", en: "He has not arrived yet." },
+    { cn: "天气预报说明天晴", en: "The forecast says it will be sunny tomorrow." },
+    { cn: "我习惯早起", en: "I am used to getting up early." },
+    { cn: "这条路比那条近", en: "This road is shorter than that one." },
+    { cn: "请把灯关掉", en: "Please turn off the light." },
+    { cn: "手机没电了", en: "The phone is out of battery." },
+    { cn: "网络有点慢", en: "The network is a bit slow." },
+    { cn: "我把钥匙弄丢了", en: "I have lost my key." },
+    { cn: "下周一放假", en: "Next Monday is a holiday." },
+    { cn: "他比我高一点", en: "He is a little taller than me." },
+    { cn: "这杯茶太烫了", en: "This cup of tea is too hot." },
+    { cn: "我们一起走吧", en: "Let's go together." },
+    { cn: "请不要迟到", en: "Please do not be late." },
+    { cn: "会议已经结束了", en: "The meeting has already ended." },
+    { cn: "我正在做饭", en: "I am cooking now." },
+    { cn: "她每天坐地铁上班", en: "She takes the subway to work every day." },
+    { cn: "那家店几点开门", en: "What time does that store open?" },
+    { cn: "我想订一张票", en: "I want to book a ticket." },
+    { cn: "你能听懂吗", en: "Can you understand?" },
+    { cn: "我说慢一点", en: "I will speak more slowly." },
+    { cn: "这个词的用法很常见", en: "This word is commonly used." },
+    { cn: "结果比预期好", en: "The result is better than expected." },
+    { cn: "我昨天去了学校", en: "I went to school yesterday." },
+    { cn: "昨天我去了学校", en: "I went to school yesterday." },
+    { cn: "我昨天去了公园", en: "I went to the park yesterday." },
+    { cn: "昨天我去了公园", en: "I went to the park yesterday." },
+    { cn: "我昨天去了北京", en: "I went to Beijing yesterday." },
+    { cn: "昨天我去了北京", en: "I went to Beijing yesterday." },
+    { cn: "我昨天去了上海", en: "I went to Shanghai yesterday." },
+    { cn: "昨天我去了上海", en: "I went to Shanghai yesterday." },
+    { cn: "我昨天看了书", en: "I read a book yesterday." },
+    { cn: "昨天我看了书", en: "I read a book yesterday." },
+    { cn: "我昨天看了电影", en: "I watched a movie yesterday." },
+    { cn: "昨天我看了电影", en: "I watched a movie yesterday." },
+    { cn: "我昨天买了书", en: "I bought a book yesterday." },
+    { cn: "昨天我买了书", en: "I bought a book yesterday." },
+    { cn: "我昨天买了一件新衣服", en: "I bought new clothes yesterday." },
+    { cn: "昨天我买了一件新衣服", en: "I bought new clothes yesterday." },
+    { cn: "我昨天吃了苹果", en: "I ate an apple yesterday." },
+    { cn: "昨天我吃了苹果", en: "I ate an apple yesterday." },
+    { cn: "我昨天吃了晚饭", en: "I ate dinner yesterday." },
+    { cn: "昨天我吃了晚饭", en: "I ate dinner yesterday." },
+    { cn: "我昨天喝了咖啡", en: "I drank coffee yesterday." },
+    { cn: "昨天我喝了咖啡", en: "I drank coffee yesterday." },
+    { cn: "我昨天见了朋友", en: "I met a friend yesterday." },
+    { cn: "昨天我见了朋友", en: "I met a friend yesterday." },
+    { cn: "我上周去了学校", en: "I went to school last week." },
+    { cn: "我上周去了公园", en: "I went to the park last week." },
+    { cn: "我上周去了北京", en: "I went to Beijing last week." },
+    { cn: "我上周去了上海", en: "I went to Shanghai last week." },
+    { cn: "我上周看了书", en: "I read a book last week." },
+    { cn: "我上周看了电影", en: "I watched a movie last week." },
+    { cn: "我上周买了书", en: "I bought a book last week." },
+    { cn: "我上周买了一件新衣服", en: "I bought new clothes last week." },
+    { cn: "我上周吃了苹果", en: "I ate an apple last week." },
+    { cn: "我上周吃了晚饭", en: "I ate dinner last week." },
+    { cn: "我上周喝了咖啡", en: "I drank coffee last week." },
+    { cn: "我上周见了朋友", en: "I met a friend last week." },
+    { cn: "我去年去了学校", en: "I went to school last year." },
+    { cn: "我去年去了公园", en: "I went to the park last year." },
+    { cn: "我去年去了北京", en: "I went to Beijing last year." },
+    { cn: "我去年去了上海", en: "I went to Shanghai last year." },
+    { cn: "我去年看了书", en: "I read a book last year." },
+    { cn: "我去年看了电影", en: "I watched a movie last year." },
+    { cn: "我去年买了书", en: "I bought a book last year." },
+    { cn: "我去年买了一件新衣服", en: "I bought new clothes last year." },
+    { cn: "我去年吃了苹果", en: "I ate an apple last year." },
+    { cn: "我去年吃了晚饭", en: "I ate dinner last year." },
+    { cn: "我去年喝了咖啡", en: "I drank coffee last year." },
+    { cn: "我去年见了朋友", en: "I met a friend last year." },
+    { cn: "我上个月去了学校", en: "I went to school last month." },
+    { cn: "我上个月去了公园", en: "I went to the park last month." },
+    { cn: "我上个月去了北京", en: "I went to Beijing last month." },
+    { cn: "我上个月去了上海", en: "I went to Shanghai last month." },
+    { cn: "我上个月看了书", en: "I read a book last month." },
+    { cn: "我上个月看了电影", en: "I watched a movie last month." },
+    { cn: "我上个月买了书", en: "I bought a book last month." },
+    { cn: "我上个月买了一件新衣服", en: "I bought new clothes last month." },
+    { cn: "我上个月吃了苹果", en: "I ate an apple last month." },
+    { cn: "我上个月吃了晚饭", en: "I ate dinner last month." },
+    { cn: "我上个月喝了咖啡", en: "I drank coffee last month." },
+    { cn: "我上个月见了朋友", en: "I met a friend last month." },
+    { cn: "我刚才去了学校", en: "I went to school just now." },
+    { cn: "我刚才去了公园", en: "I went to the park just now." },
+    { cn: "我刚才去了北京", en: "I went to Beijing just now." },
+    { cn: "我刚才去了上海", en: "I went to Shanghai just now." },
+    { cn: "我刚才看了书", en: "I read a book just now." },
+    { cn: "我刚才看了电影", en: "I watched a movie just now." },
+    { cn: "我刚才买了书", en: "I bought a book just now." },
+    { cn: "我刚才买了一件新衣服", en: "I bought new clothes just now." },
+    { cn: "我刚才吃了苹果", en: "I ate an apple just now." },
+    { cn: "我刚才吃了晚饭", en: "I ate dinner just now." },
+    { cn: "我刚才喝了咖啡", en: "I drank coffee just now." },
+    { cn: "我刚才见了朋友", en: "I met a friend just now." },
+    { cn: "你昨天去了学校", en: "You went to school yesterday." },
+    { cn: "昨天你去了学校", en: "You went to school yesterday." },
+    { cn: "你昨天去了公园", en: "You went to the park yesterday." },
+    { cn: "昨天你去了公园", en: "You went to the park yesterday." },
+    { cn: "你昨天去了北京", en: "You went to Beijing yesterday." },
+    { cn: "昨天你去了北京", en: "You went to Beijing yesterday." },
+    { cn: "你昨天去了上海", en: "You went to Shanghai yesterday." },
+    { cn: "昨天你去了上海", en: "You went to Shanghai yesterday." },
+    { cn: "你昨天看了书", en: "You read a book yesterday." },
+    { cn: "昨天你看了书", en: "You read a book yesterday." },
+    { cn: "你昨天看了电影", en: "You watched a movie yesterday." },
+    { cn: "昨天你看了电影", en: "You watched a movie yesterday." },
+    { cn: "你昨天买了书", en: "You bought a book yesterday." },
+    { cn: "昨天你买了书", en: "You bought a book yesterday." },
+    { cn: "你昨天买了一件新衣服", en: "You bought new clothes yesterday." },
+    { cn: "昨天你买了一件新衣服", en: "You bought new clothes yesterday." },
+    { cn: "你昨天吃了苹果", en: "You ate an apple yesterday." },
+    { cn: "昨天你吃了苹果", en: "You ate an apple yesterday." },
+    { cn: "你昨天吃了晚饭", en: "You ate dinner yesterday." },
+    { cn: "昨天你吃了晚饭", en: "You ate dinner yesterday." },
+    { cn: "你昨天喝了咖啡", en: "You drank coffee yesterday." },
+    { cn: "昨天你喝了咖啡", en: "You drank coffee yesterday." },
+    { cn: "你昨天见了朋友", en: "You met a friend yesterday." },
+    { cn: "昨天你见了朋友", en: "You met a friend yesterday." },
+    { cn: "你上周去了学校", en: "You went to school last week." },
+    { cn: "你上周去了公园", en: "You went to the park last week." },
+    { cn: "你上周去了北京", en: "You went to Beijing last week." },
+    { cn: "你上周去了上海", en: "You went to Shanghai last week." },
+    { cn: "你上周看了书", en: "You read a book last week." },
+    { cn: "你上周看了电影", en: "You watched a movie last week." },
+    { cn: "你上周买了书", en: "You bought a book last week." },
+    { cn: "你上周买了一件新衣服", en: "You bought new clothes last week." },
+    { cn: "你上周吃了苹果", en: "You ate an apple last week." },
+    { cn: "你上周吃了晚饭", en: "You ate dinner last week." },
+    { cn: "你上周喝了咖啡", en: "You drank coffee last week." },
+    { cn: "你上周见了朋友", en: "You met a friend last week." },
+    { cn: "你去年去了学校", en: "You went to school last year." },
+    { cn: "你去年去了公园", en: "You went to the park last year." },
+    { cn: "你去年去了北京", en: "You went to Beijing last year." },
+    { cn: "你去年去了上海", en: "You went to Shanghai last year." },
+    { cn: "你去年看了书", en: "You read a book last year." },
+    { cn: "你去年看了电影", en: "You watched a movie last year." },
+    { cn: "你去年买了书", en: "You bought a book last year." },
+    { cn: "你去年买了一件新衣服", en: "You bought new clothes last year." },
+    { cn: "你去年吃了苹果", en: "You ate an apple last year." },
+    { cn: "你去年吃了晚饭", en: "You ate dinner last year." },
+    { cn: "你去年喝了咖啡", en: "You drank coffee last year." },
+    { cn: "你去年见了朋友", en: "You met a friend last year." },
+    { cn: "你上个月去了学校", en: "You went to school last month." },
+    { cn: "你上个月去了公园", en: "You went to the park last month." },
+    { cn: "你上个月去了北京", en: "You went to Beijing last month." },
+    { cn: "你上个月去了上海", en: "You went to Shanghai last month." },
+    { cn: "你上个月看了书", en: "You read a book last month." },
+    { cn: "你上个月看了电影", en: "You watched a movie last month." },
+    { cn: "你上个月买了书", en: "You bought a book last month." },
+    { cn: "你上个月买了一件新衣服", en: "You bought new clothes last month." },
+    { cn: "你上个月吃了苹果", en: "You ate an apple last month." },
+    { cn: "你上个月吃了晚饭", en: "You ate dinner last month." },
+    { cn: "你上个月喝了咖啡", en: "You drank coffee last month." },
+    { cn: "你上个月见了朋友", en: "You met a friend last month." },
+    { cn: "你刚才去了学校", en: "You went to school just now." },
+    { cn: "你刚才去了公园", en: "You went to the park just now." },
+    { cn: "你刚才去了北京", en: "You went to Beijing just now." },
+    { cn: "你刚才去了上海", en: "You went to Shanghai just now." },
+    { cn: "你刚才看了书", en: "You read a book just now." },
+    { cn: "你刚才看了电影", en: "You watched a movie just now." },
+    { cn: "你刚才买了书", en: "You bought a book just now." },
+    { cn: "你刚才买了一件新衣服", en: "You bought new clothes just now." },
+    { cn: "你刚才吃了苹果", en: "You ate an apple just now." },
+    { cn: "你刚才吃了晚饭", en: "You ate dinner just now." },
+    { cn: "你刚才喝了咖啡", en: "You drank coffee just now." },
+    { cn: "你刚才见了朋友", en: "You met a friend just now." },
+    { cn: "他昨天去了学校", en: "He went to school yesterday." },
+    { cn: "昨天他去了学校", en: "He went to school yesterday." },
+    { cn: "昨天他去了公园", en: "He went to the park yesterday." },
+    { cn: "他昨天去了北京", en: "He went to Beijing yesterday." },
+    { cn: "昨天他去了北京", en: "He went to Beijing yesterday." },
+    { cn: "他昨天去了上海", en: "He went to Shanghai yesterday." },
+    { cn: "昨天他去了上海", en: "He went to Shanghai yesterday." },
+    { cn: "他昨天看了书", en: "He read a book yesterday." },
+    { cn: "昨天他看了书", en: "He read a book yesterday." },
+    { cn: "他昨天看了电影", en: "He watched a movie yesterday." },
+    { cn: "昨天他看了电影", en: "He watched a movie yesterday." },
+    { cn: "他昨天买了书", en: "He bought a book yesterday." },
+    { cn: "昨天他买了书", en: "He bought a book yesterday." },
+    { cn: "他昨天买了一件新衣服", en: "He bought new clothes yesterday." },
+    { cn: "昨天他买了一件新衣服", en: "He bought new clothes yesterday." },
+    { cn: "他昨天吃了苹果", en: "He ate an apple yesterday." },
+    { cn: "昨天他吃了苹果", en: "He ate an apple yesterday." },
+    { cn: "他昨天吃了晚饭", en: "He ate dinner yesterday." },
+    { cn: "昨天他吃了晚饭", en: "He ate dinner yesterday." },
+    { cn: "他昨天喝了咖啡", en: "He drank coffee yesterday." },
+    { cn: "昨天他喝了咖啡", en: "He drank coffee yesterday." },
+    { cn: "他昨天见了朋友", en: "He met a friend yesterday." },
+    { cn: "昨天他见了朋友", en: "He met a friend yesterday." },
+    { cn: "他上周去了学校", en: "He went to school last week." },
+    { cn: "他上周去了公园", en: "He went to the park last week." },
+    { cn: "他上周去了北京", en: "He went to Beijing last week." },
+    { cn: "他上周去了上海", en: "He went to Shanghai last week." },
+    { cn: "他上周看了书", en: "He read a book last week." },
+    { cn: "他上周看了电影", en: "He watched a movie last week." },
+    { cn: "他上周买了书", en: "He bought a book last week." },
+    { cn: "他上周买了一件新衣服", en: "He bought new clothes last week." },
+    { cn: "他上周吃了苹果", en: "He ate an apple last week." },
+    { cn: "他上周吃了晚饭", en: "He ate dinner last week." },
+    { cn: "他上周喝了咖啡", en: "He drank coffee last week." },
+    { cn: "他上周见了朋友", en: "He met a friend last week." },
+    { cn: "他去年去了学校", en: "He went to school last year." },
+    { cn: "他去年去了公园", en: "He went to the park last year." },
+    { cn: "他去年去了北京", en: "He went to Beijing last year." },
+    { cn: "他去年去了上海", en: "He went to Shanghai last year." },
+    { cn: "他去年看了书", en: "He read a book last year." },
+    { cn: "他去年看了电影", en: "He watched a movie last year." },
+    { cn: "他去年买了书", en: "He bought a book last year." },
+    { cn: "他去年买了一件新衣服", en: "He bought new clothes last year." },
+    { cn: "他去年吃了苹果", en: "He ate an apple last year." },
+    { cn: "他去年吃了晚饭", en: "He ate dinner last year." },
+    { cn: "他去年喝了咖啡", en: "He drank coffee last year." },
+    { cn: "他去年见了朋友", en: "He met a friend last year." },
+    { cn: "他上个月去了学校", en: "He went to school last month." },
+    { cn: "他上个月去了公园", en: "He went to the park last month." },
+    { cn: "他上个月去了北京", en: "He went to Beijing last month." },
+    { cn: "他上个月去了上海", en: "He went to Shanghai last month." },
+    { cn: "他上个月看了书", en: "He read a book last month." },
+    { cn: "他上个月看了电影", en: "He watched a movie last month." },
+    { cn: "他上个月买了书", en: "He bought a book last month." },
+    { cn: "他上个月买了一件新衣服", en: "He bought new clothes last month." },
+    { cn: "他上个月吃了苹果", en: "He ate an apple last month." },
+    { cn: "他上个月吃了晚饭", en: "He ate dinner last month." },
+    { cn: "他上个月喝了咖啡", en: "He drank coffee last month." },
+    { cn: "他上个月见了朋友", en: "He met a friend last month." },
+    { cn: "他刚才去了学校", en: "He went to school just now." },
+    { cn: "他刚才去了公园", en: "He went to the park just now." },
+    { cn: "他刚才去了北京", en: "He went to Beijing just now." },
+    { cn: "他刚才去了上海", en: "He went to Shanghai just now." },
+    { cn: "他刚才看了书", en: "He read a book just now." },
+    { cn: "他刚才看了电影", en: "He watched a movie just now." },
+    { cn: "他刚才买了书", en: "He bought a book just now." },
+    { cn: "他刚才买了一件新衣服", en: "He bought new clothes just now." },
+    { cn: "他刚才吃了苹果", en: "He ate an apple just now." },
+    { cn: "他刚才吃了晚饭", en: "He ate dinner just now." },
+    { cn: "他刚才喝了咖啡", en: "He drank coffee just now." },
+    { cn: "他刚才见了朋友", en: "He met a friend just now." },
+    { cn: "她昨天去了学校", en: "She went to school yesterday." },
+    { cn: "昨天她去了学校", en: "She went to school yesterday." },
+    { cn: "她昨天去了公园", en: "She went to the park yesterday." },
+    { cn: "昨天她去了公园", en: "She went to the park yesterday." },
+    { cn: "她昨天去了北京", en: "She went to Beijing yesterday." },
+    { cn: "昨天她去了北京", en: "She went to Beijing yesterday." },
+    { cn: "她昨天去了上海", en: "She went to Shanghai yesterday." },
+    { cn: "昨天她去了上海", en: "She went to Shanghai yesterday." },
+    { cn: "她昨天看了书", en: "She read a book yesterday." },
+    { cn: "昨天她看了书", en: "She read a book yesterday." },
+    { cn: "她昨天看了电影", en: "She watched a movie yesterday." },
+    { cn: "昨天她看了电影", en: "She watched a movie yesterday." },
+    { cn: "她昨天买了书", en: "She bought a book yesterday." },
+    { cn: "昨天她买了书", en: "She bought a book yesterday." },
+    { cn: "她昨天买了一件新衣服", en: "She bought new clothes yesterday." },
+    { cn: "昨天她买了一件新衣服", en: "She bought new clothes yesterday." },
+    { cn: "她昨天吃了苹果", en: "She ate an apple yesterday." },
+    { cn: "昨天她吃了苹果", en: "She ate an apple yesterday." },
+    { cn: "她昨天吃了晚饭", en: "She ate dinner yesterday." },
+    { cn: "昨天她吃了晚饭", en: "She ate dinner yesterday." },
+    { cn: "她昨天喝了咖啡", en: "She drank coffee yesterday." },
+    { cn: "昨天她喝了咖啡", en: "She drank coffee yesterday." },
+    { cn: "她昨天见了朋友", en: "She met a friend yesterday." },
+    { cn: "昨天她见了朋友", en: "She met a friend yesterday." },
+    { cn: "她上周去了学校", en: "She went to school last week." },
+    { cn: "她上周去了公园", en: "She went to the park last week." },
+    { cn: "她上周去了北京", en: "She went to Beijing last week." },
+    { cn: "她上周去了上海", en: "She went to Shanghai last week." },
+    { cn: "她上周看了书", en: "She read a book last week." },
+    { cn: "她上周看了电影", en: "She watched a movie last week." },
+    { cn: "她上周买了书", en: "She bought a book last week." },
+    { cn: "她上周买了一件新衣服", en: "She bought new clothes last week." },
+    { cn: "她上周吃了苹果", en: "She ate an apple last week." },
+    { cn: "她上周吃了晚饭", en: "She ate dinner last week." },
+    { cn: "她上周喝了咖啡", en: "She drank coffee last week." },
+    { cn: "她上周见了朋友", en: "She met a friend last week." },
+    { cn: "她去年去了学校", en: "She went to school last year." },
+    { cn: "她去年去了公园", en: "She went to the park last year." },
+    { cn: "她去年去了北京", en: "She went to Beijing last year." },
+    { cn: "她去年去了上海", en: "She went to Shanghai last year." },
+    { cn: "她去年看了书", en: "She read a book last year." },
+    { cn: "她去年看了电影", en: "She watched a movie last year." },
+    { cn: "她去年买了书", en: "She bought a book last year." },
+    { cn: "她去年买了一件新衣服", en: "She bought new clothes last year." },
+    { cn: "她去年吃了苹果", en: "She ate an apple last year." },
+    { cn: "她去年吃了晚饭", en: "She ate dinner last year." },
+    { cn: "她去年喝了咖啡", en: "She drank coffee last year." },
+    { cn: "她去年见了朋友", en: "She met a friend last year." },
+    { cn: "她上个月去了学校", en: "She went to school last month." },
+    { cn: "她上个月去了公园", en: "She went to the park last month." },
+    { cn: "她上个月去了北京", en: "She went to Beijing last month." },
+    { cn: "她上个月去了上海", en: "She went to Shanghai last month." },
+    { cn: "她上个月看了书", en: "She read a book last month." },
+    { cn: "她上个月看了电影", en: "She watched a movie last month." },
+    { cn: "她上个月买了书", en: "She bought a book last month." },
+    { cn: "她上个月买了一件新衣服", en: "She bought new clothes last month." },
+    { cn: "她上个月吃了苹果", en: "She ate an apple last month." },
+    { cn: "她上个月吃了晚饭", en: "She ate dinner last month." },
+    { cn: "她上个月喝了咖啡", en: "She drank coffee last month." },
+    { cn: "她上个月见了朋友", en: "She met a friend last month." },
+    { cn: "她刚才去了学校", en: "She went to school just now." },
+    { cn: "她刚才去了公园", en: "She went to the park just now." },
+    { cn: "她刚才去了北京", en: "She went to Beijing just now." },
+    { cn: "她刚才去了上海", en: "She went to Shanghai just now." },
+    { cn: "她刚才看了书", en: "She read a book just now." },
+    { cn: "她刚才看了电影", en: "She watched a movie just now." },
+    { cn: "她刚才买了书", en: "She bought a book just now." },
+    { cn: "她刚才买了一件新衣服", en: "She bought new clothes just now." },
+    { cn: "她刚才吃了苹果", en: "She ate an apple just now." },
+    { cn: "她刚才吃了晚饭", en: "She ate dinner just now." },
+    { cn: "她刚才喝了咖啡", en: "She drank coffee just now." },
+    { cn: "她刚才见了朋友", en: "She met a friend just now." },
+    { cn: "我们昨天去了学校", en: "We went to school yesterday." },
+    { cn: "昨天我们去了学校", en: "We went to school yesterday." },
+    { cn: "我们昨天去了公园", en: "We went to the park yesterday." },
+    { cn: "昨天我们去了公园", en: "We went to the park yesterday." },
+    { cn: "我们昨天去了北京", en: "We went to Beijing yesterday." },
+    { cn: "昨天我们去了北京", en: "We went to Beijing yesterday." },
+    { cn: "我们昨天去了上海", en: "We went to Shanghai yesterday." },
+    { cn: "昨天我们去了上海", en: "We went to Shanghai yesterday." },
+    { cn: "我们昨天看了书", en: "We read a book yesterday." },
+    { cn: "昨天我们看了书", en: "We read a book yesterday." },
+    { cn: "我们昨天看了电影", en: "We watched a movie yesterday." },
+    { cn: "昨天我们看了电影", en: "We watched a movie yesterday." },
+    { cn: "我们昨天买了书", en: "We bought a book yesterday." },
+    { cn: "昨天我们买了书", en: "We bought a book yesterday." },
+    { cn: "我们昨天买了一件新衣服", en: "We bought new clothes yesterday." },
+    { cn: "昨天我们买了一件新衣服", en: "We bought new clothes yesterday." },
+    { cn: "我们昨天吃了苹果", en: "We ate an apple yesterday." },
+    { cn: "昨天我们吃了苹果", en: "We ate an apple yesterday." },
+    { cn: "我们昨天吃了晚饭", en: "We ate dinner yesterday." },
+    { cn: "昨天我们吃了晚饭", en: "We ate dinner yesterday." },
+    { cn: "我们昨天喝了咖啡", en: "We drank coffee yesterday." },
+    { cn: "昨天我们喝了咖啡", en: "We drank coffee yesterday." },
+    { cn: "我们昨天见了朋友", en: "We met a friend yesterday." },
+    { cn: "昨天我们见了朋友", en: "We met a friend yesterday." },
+    { cn: "我们上周去了学校", en: "We went to school last week." },
+    { cn: "我们上周去了公园", en: "We went to the park last week." },
+    { cn: "我们上周去了北京", en: "We went to Beijing last week." },
+    { cn: "我们上周去了上海", en: "We went to Shanghai last week." },
+    { cn: "我们上周看了书", en: "We read a book last week." },
+    { cn: "我们上周看了电影", en: "We watched a movie last week." },
+    { cn: "我们上周买了书", en: "We bought a book last week." },
+    { cn: "我们上周买了一件新衣服", en: "We bought new clothes last week." },
+    { cn: "我们上周吃了苹果", en: "We ate an apple last week." },
+    { cn: "我们上周吃了晚饭", en: "We ate dinner last week." },
+    { cn: "我们上周喝了咖啡", en: "We drank coffee last week." },
+    { cn: "我们上周见了朋友", en: "We met a friend last week." },
+    { cn: "我们去年去了学校", en: "We went to school last year." },
+    { cn: "我们去年去了公园", en: "We went to the park last year." },
+    { cn: "我们去年去了北京", en: "We went to Beijing last year." },
+    { cn: "我们去年去了上海", en: "We went to Shanghai last year." },
+    { cn: "我们去年看了书", en: "We read a book last year." },
+    { cn: "我们去年看了电影", en: "We watched a movie last year." },
+    { cn: "我们去年买了书", en: "We bought a book last year." },
+    { cn: "我们去年买了一件新衣服", en: "We bought new clothes last year." },
+    { cn: "我们去年吃了苹果", en: "We ate an apple last year." },
+    { cn: "我们去年吃了晚饭", en: "We ate dinner last year." },
+    { cn: "我们去年喝了咖啡", en: "We drank coffee last year." },
+    { cn: "我们去年见了朋友", en: "We met a friend last year." },
+    { cn: "我们上个月去了学校", en: "We went to school last month." },
+    { cn: "我们上个月去了公园", en: "We went to the park last month." },
+    { cn: "我们上个月去了北京", en: "We went to Beijing last month." },
+    { cn: "我们上个月去了上海", en: "We went to Shanghai last month." },
+    { cn: "我们上个月看了书", en: "We read a book last month." },
+    { cn: "我们上个月看了电影", en: "We watched a movie last month." },
+    { cn: "我们上个月买了书", en: "We bought a book last month." },
+    { cn: "我们上个月买了一件新衣服", en: "We bought new clothes last month." },
+    { cn: "我们上个月吃了苹果", en: "We ate an apple last month." },
+    { cn: "我们上个月吃了晚饭", en: "We ate dinner last month." },
+    { cn: "我们上个月喝了咖啡", en: "We drank coffee last month." },
+    { cn: "我们上个月见了朋友", en: "We met a friend last month." },
+    { cn: "我们刚才去了学校", en: "We went to school just now." },
+    { cn: "我们刚才去了公园", en: "We went to the park just now." },
+    { cn: "我们刚才去了北京", en: "We went to Beijing just now." },
+    { cn: "我们刚才去了上海", en: "We went to Shanghai just now." },
+    { cn: "我们刚才看了书", en: "We read a book just now." },
+    { cn: "我们刚才看了电影", en: "We watched a movie just now." },
+    { cn: "我们刚才买了书", en: "We bought a book just now." },
+    { cn: "我们刚才买了一件新衣服", en: "We bought new clothes just now." },
+    { cn: "我们刚才吃了苹果", en: "We ate an apple just now." },
+    { cn: "我们刚才吃了晚饭", en: "We ate dinner just now." },
+    { cn: "我们刚才喝了咖啡", en: "We drank coffee just now." },
+    { cn: "我们刚才见了朋友", en: "We met a friend just now." },
+    { cn: "他们昨天去了学校", en: "They went to school yesterday." },
+    { cn: "昨天他们去了学校", en: "They went to school yesterday." },
+    { cn: "他们昨天去了公园", en: "They went to the park yesterday." },
+    { cn: "昨天他们去了公园", en: "They went to the park yesterday." },
+    { cn: "他们昨天去了北京", en: "They went to Beijing yesterday." },
+    { cn: "昨天他们去了北京", en: "They went to Beijing yesterday." },
+    { cn: "他们昨天去了上海", en: "They went to Shanghai yesterday." },
+    { cn: "昨天他们去了上海", en: "They went to Shanghai yesterday." },
+    { cn: "他们昨天看了书", en: "They read a book yesterday." },
+    { cn: "昨天他们看了书", en: "They read a book yesterday." },
+    { cn: "他们昨天看了电影", en: "They watched a movie yesterday." },
+    { cn: "昨天他们看了电影", en: "They watched a movie yesterday." },
+    { cn: "他们昨天买了书", en: "They bought a book yesterday." },
+    { cn: "昨天他们买了书", en: "They bought a book yesterday." },
+    { cn: "他们昨天买了一件新衣服", en: "They bought new clothes yesterday." },
+    { cn: "昨天他们买了一件新衣服", en: "They bought new clothes yesterday." },
+    { cn: "他们昨天吃了苹果", en: "They ate an apple yesterday." },
+    { cn: "昨天他们吃了苹果", en: "They ate an apple yesterday." },
+    { cn: "他们昨天吃了晚饭", en: "They ate dinner yesterday." },
+    { cn: "昨天他们吃了晚饭", en: "They ate dinner yesterday." },
+    { cn: "他们昨天喝了咖啡", en: "They drank coffee yesterday." },
+    { cn: "昨天他们喝了咖啡", en: "They drank coffee yesterday." },
+    { cn: "他们昨天见了朋友", en: "They met a friend yesterday." },
+    { cn: "昨天他们见了朋友", en: "They met a friend yesterday." },
+    { cn: "他们上周去了学校", en: "They went to school last week." },
+    { cn: "他们上周去了公园", en: "They went to the park last week." },
+    { cn: "他们上周去了北京", en: "They went to Beijing last week." },
+    { cn: "他们上周去了上海", en: "They went to Shanghai last week." },
+    { cn: "他们上周看了书", en: "They read a book last week." },
+    { cn: "他们上周看了电影", en: "They watched a movie last week." },
+    { cn: "他们上周买了书", en: "They bought a book last week." },
+    { cn: "他们上周买了一件新衣服", en: "They bought new clothes last week." },
+    { cn: "他们上周吃了苹果", en: "They ate an apple last week." },
+    { cn: "他们上周吃了晚饭", en: "They ate dinner last week." },
+    { cn: "他们上周喝了咖啡", en: "They drank coffee last week." },
+    { cn: "他们上周见了朋友", en: "They met a friend last week." },
+    { cn: "他们去年去了学校", en: "They went to school last year." },
+    { cn: "他们去年去了公园", en: "They went to the park last year." },
+    { cn: "他们去年去了北京", en: "They went to Beijing last year." },
+    { cn: "他们去年去了上海", en: "They went to Shanghai last year." },
+    { cn: "他们去年看了书", en: "They read a book last year." },
+    { cn: "他们去年看了电影", en: "They watched a movie last year." },
+    { cn: "他们去年买了书", en: "They bought a book last year." },
+    { cn: "他们去年买了一件新衣服", en: "They bought new clothes last year." },
+    { cn: "他们去年吃了苹果", en: "They ate an apple last year." },
+    { cn: "他们去年吃了晚饭", en: "They ate dinner last year." },
+    { cn: "他们去年喝了咖啡", en: "They drank coffee last year." },
+    { cn: "他们去年见了朋友", en: "They met a friend last year." },
+    { cn: "他们上个月去了学校", en: "They went to school last month." },
+    { cn: "他们上个月去了公园", en: "They went to the park last month." },
+    { cn: "他们上个月去了北京", en: "They went to Beijing last month." },
+    { cn: "他们上个月去了上海", en: "They went to Shanghai last month." },
+    { cn: "他们上个月看了书", en: "They read a book last month." },
+    { cn: "他们上个月看了电影", en: "They watched a movie last month." },
+    { cn: "他们上个月买了书", en: "They bought a book last month." },
+    { cn: "他们上个月买了一件新衣服", en: "They bought new clothes last month." },
+    { cn: "他们上个月吃了苹果", en: "They ate an apple last month." },
+    { cn: "他们上个月吃了晚饭", en: "They ate dinner last month." },
+    { cn: "他们上个月喝了咖啡", en: "They drank coffee last month." },
+    { cn: "他们上个月见了朋友", en: "They met a friend last month." },
+    { cn: "他们刚才去了学校", en: "They went to school just now." },
+    { cn: "他们刚才去了公园", en: "They went to the park just now." },
+    { cn: "他们刚才去了北京", en: "They went to Beijing just now." },
+    { cn: "他们刚才去了上海", en: "They went to Shanghai just now." },
+    { cn: "他们刚才看了书", en: "They read a book just now." },
+    { cn: "他们刚才看了电影", en: "They watched a movie just now." },
+    { cn: "他们刚才买了书", en: "They bought a book just now." },
+    { cn: "他们刚才买了一件新衣服", en: "They bought new clothes just now." },
+    { cn: "他们刚才吃了苹果", en: "They ate an apple just now." },
+    { cn: "他们刚才吃了晚饭", en: "They ate dinner just now." },
+    { cn: "他们刚才喝了咖啡", en: "They drank coffee just now." },
+    { cn: "他们刚才见了朋友", en: "They met a friend just now." },
+    { cn: "我昨天在家", en: "I was at home yesterday." },
+    { cn: "我昨天很忙", en: "I was very busy yesterday." },
+    { cn: "我上周在家", en: "I was at home last week." },
+    { cn: "我上周很忙", en: "I was very busy last week." },
+    { cn: "我去年在家", en: "I was at home last year." },
+    { cn: "我去年很忙", en: "I was very busy last year." },
+    { cn: "你昨天在家", en: "You were at home yesterday." },
+    { cn: "你昨天很忙", en: "You were very busy yesterday." },
+    { cn: "你上周在家", en: "You were at home last week." },
+    { cn: "你上周很忙", en: "You were very busy last week." },
+    { cn: "你去年在家", en: "You were at home last year." },
+    { cn: "你去年很忙", en: "You were very busy last year." },
+    { cn: "他昨天在家", en: "He was at home yesterday." },
+    { cn: "他昨天很忙", en: "He was very busy yesterday." },
+    { cn: "他上周在家", en: "He was at home last week." },
+    { cn: "他上周很忙", en: "He was very busy last week." },
+    { cn: "他去年在家", en: "He was at home last year." },
+    { cn: "他去年很忙", en: "He was very busy last year." },
+    { cn: "她昨天在家", en: "She was at home yesterday." },
+    { cn: "她昨天很忙", en: "She was very busy yesterday." },
+    { cn: "她上周在家", en: "She was at home last week." },
+    { cn: "她上周很忙", en: "She was very busy last week." },
+    { cn: "她去年在家", en: "She was at home last year." },
+    { cn: "她去年很忙", en: "She was very busy last year." },
+    { cn: "我们昨天在家", en: "We were at home yesterday." },
+    { cn: "我们昨天很忙", en: "We were very busy yesterday." },
+    { cn: "我们上周在家", en: "We were at home last week." },
+    { cn: "我们上周很忙", en: "We were very busy last week." },
+    { cn: "我们去年在家", en: "We were at home last year." },
+    { cn: "我们去年很忙", en: "We were very busy last year." },
+    { cn: "他们昨天在家", en: "They were at home yesterday." },
+    { cn: "他们昨天很忙", en: "They were very busy yesterday." },
+    { cn: "他们上周在家", en: "They were at home last week." },
+    { cn: "他们上周很忙", en: "They were very busy last week." },
+    { cn: "他们去年在家", en: "They were at home last year." },
+    { cn: "他们去年很忙", en: "They were very busy last year." },
+    { cn: "刚才他还在家", en: "He was at home just now." },
+    { cn: "他去年住在北京", en: "He lived in Beijing last year." },
+    { cn: "我以前很喜欢咖啡", en: "I liked coffee before." },
+    { cn: "我明天会来", en: "I will come tomorrow." },
+    { cn: "我明天会去学校", en: "I will go to school tomorrow." },
+    { cn: "我明天会去上海", en: "I will go to Shanghai tomorrow." },
+    { cn: "我明天会去北京", en: "I will go to Beijing tomorrow." },
+    { cn: "我明天会下雨", en: "I will rain tomorrow." },
+    { cn: "我明天会开始", en: "I will start tomorrow." },
+    { cn: "我下周会来", en: "I will come next week." },
+    { cn: "我下周会去学校", en: "I will go to school next week." },
+    { cn: "我下周会去上海", en: "I will go to Shanghai next week." },
+    { cn: "我下周会去北京", en: "I will go to Beijing next week." },
+    { cn: "我下周会下雨", en: "I will rain next week." },
+    { cn: "我下周会开始", en: "I will start next week." },
+    { cn: "我明年会来", en: "I will come next year." },
+    { cn: "我明年会去学校", en: "I will go to school next year." },
+    { cn: "我明年会去上海", en: "I will go to Shanghai next year." },
+    { cn: "我明年会去北京", en: "I will go to Beijing next year." },
+    { cn: "我明年会下雨", en: "I will rain next year." },
+    { cn: "我明年会开始", en: "I will start next year." },
+    { cn: "我下个月会来", en: "I will come next month." },
+    { cn: "我下个月会去学校", en: "I will go to school next month." },
+    { cn: "我下个月会去上海", en: "I will go to Shanghai next month." },
+    { cn: "我下个月会去北京", en: "I will go to Beijing next month." },
+    { cn: "我下个月会下雨", en: "I will rain next month." },
+    { cn: "我下个月会开始", en: "I will start next month." },
+    { cn: "你明天会来", en: "You will come tomorrow." },
+    { cn: "你明天会去学校", en: "You will go to school tomorrow." },
+    { cn: "你明天会去上海", en: "You will go to Shanghai tomorrow." },
+    { cn: "你明天会去北京", en: "You will go to Beijing tomorrow." },
+    { cn: "你明天会下雨", en: "You will rain tomorrow." },
+    { cn: "你明天会开始", en: "You will start tomorrow." },
+    { cn: "你下周会来", en: "You will come next week." },
+    { cn: "你下周会去学校", en: "You will go to school next week." },
+    { cn: "你下周会去上海", en: "You will go to Shanghai next week." },
+    { cn: "你下周会去北京", en: "You will go to Beijing next week." },
+    { cn: "你下周会下雨", en: "You will rain next week." },
+    { cn: "你下周会开始", en: "You will start next week." },
+    { cn: "你明年会来", en: "You will come next year." },
+    { cn: "你明年会去学校", en: "You will go to school next year." },
+    { cn: "你明年会去上海", en: "You will go to Shanghai next year." },
+    { cn: "你明年会去北京", en: "You will go to Beijing next year." },
+    { cn: "你明年会下雨", en: "You will rain next year." },
+    { cn: "你明年会开始", en: "You will start next year." },
+    { cn: "你下个月会来", en: "You will come next month." },
+    { cn: "你下个月会去学校", en: "You will go to school next month." },
+    { cn: "你下个月会去上海", en: "You will go to Shanghai next month." },
+    { cn: "你下个月会去北京", en: "You will go to Beijing next month." },
+    { cn: "你下个月会下雨", en: "You will rain next month." },
+    { cn: "你下个月会开始", en: "You will start next month." },
+    { cn: "他明天会来", en: "He will come tomorrow." },
+    { cn: "他明天会去学校", en: "He will go to school tomorrow." },
+    { cn: "他明天会去上海", en: "He will go to Shanghai tomorrow." },
+    { cn: "他明天会去北京", en: "He will go to Beijing tomorrow." },
+    { cn: "他明天会下雨", en: "He will rain tomorrow." },
+    { cn: "他明天会开始", en: "He will start tomorrow." },
+    { cn: "他下周会来", en: "He will come next week." },
+    { cn: "他下周会去学校", en: "He will go to school next week." },
+    { cn: "他下周会去上海", en: "He will go to Shanghai next week." },
+    { cn: "他下周会去北京", en: "He will go to Beijing next week." },
+    { cn: "他下周会下雨", en: "He will rain next week." },
+    { cn: "他下周会开始", en: "He will start next week." },
+    { cn: "他明年会来", en: "He will come next year." },
+    { cn: "他明年会去学校", en: "He will go to school next year." },
+    { cn: "他明年会去上海", en: "He will go to Shanghai next year." },
+    { cn: "他明年会去北京", en: "He will go to Beijing next year." },
+    { cn: "他明年会下雨", en: "He will rain next year." },
+    { cn: "他明年会开始", en: "He will start next year." },
+    { cn: "他下个月会来", en: "He will come next month." },
+    { cn: "他下个月会去学校", en: "He will go to school next month." },
+    { cn: "他下个月会去上海", en: "He will go to Shanghai next month." },
+    { cn: "他下个月会去北京", en: "He will go to Beijing next month." },
+    { cn: "他下个月会下雨", en: "He will rain next month." },
+    { cn: "他下个月会开始", en: "He will start next month." },
+    { cn: "她明天会来", en: "She will come tomorrow." },
+    { cn: "她明天会去学校", en: "She will go to school tomorrow." },
+    { cn: "她明天会去上海", en: "She will go to Shanghai tomorrow." },
+    { cn: "她明天会去北京", en: "She will go to Beijing tomorrow." },
+    { cn: "她明天会下雨", en: "She will rain tomorrow." },
+    { cn: "她明天会开始", en: "She will start tomorrow." },
+    { cn: "她下周会来", en: "She will come next week." },
+    { cn: "她下周会去学校", en: "She will go to school next week." },
+    { cn: "她下周会去上海", en: "She will go to Shanghai next week." },
+    { cn: "她下周会去北京", en: "She will go to Beijing next week." },
+    { cn: "她下周会下雨", en: "She will rain next week." },
+    { cn: "她下周会开始", en: "She will start next week." },
+    { cn: "她明年会来", en: "She will come next year." },
+    { cn: "她明年会去学校", en: "She will go to school next year." },
+    { cn: "她明年会去上海", en: "She will go to Shanghai next year." },
+    { cn: "她明年会去北京", en: "She will go to Beijing next year." },
+    { cn: "她明年会下雨", en: "She will rain next year." },
+    { cn: "她明年会开始", en: "She will start next year." },
+    { cn: "她下个月会来", en: "She will come next month." },
+    { cn: "她下个月会去学校", en: "She will go to school next month." },
+    { cn: "她下个月会去上海", en: "She will go to Shanghai next month." },
+    { cn: "她下个月会去北京", en: "She will go to Beijing next month." },
+    { cn: "她下个月会下雨", en: "She will rain next month." },
+    { cn: "她下个月会开始", en: "She will start next month." },
+    { cn: "我们明天会来", en: "We will come tomorrow." },
+    { cn: "我们明天会去学校", en: "We will go to school tomorrow." },
+    { cn: "我们明天会去上海", en: "We will go to Shanghai tomorrow." },
+    { cn: "我们明天会去北京", en: "We will go to Beijing tomorrow." },
+    { cn: "我们明天会下雨", en: "We will rain tomorrow." },
+    { cn: "我们明天会开始", en: "We will start tomorrow." },
+    { cn: "我们下周会来", en: "We will come next week." },
+    { cn: "我们下周会去学校", en: "We will go to school next week." },
+    { cn: "我们下周会去上海", en: "We will go to Shanghai next week." },
+    { cn: "我们下周会去北京", en: "We will go to Beijing next week." },
+    { cn: "我们下周会下雨", en: "We will rain next week." },
+    { cn: "我们下周会开始", en: "We will start next week." },
+    { cn: "我们明年会来", en: "We will come next year." },
+    { cn: "我们明年会去学校", en: "We will go to school next year." },
+    { cn: "我们明年会去上海", en: "We will go to Shanghai next year." },
+    { cn: "我们明年会去北京", en: "We will go to Beijing next year." },
+    { cn: "我们明年会下雨", en: "We will rain next year." },
+    { cn: "我们明年会开始", en: "We will start next year." },
+    { cn: "我们下个月会来", en: "We will come next month." },
+    { cn: "我们下个月会去学校", en: "We will go to school next month." },
+    { cn: "我们下个月会去上海", en: "We will go to Shanghai next month." },
+    { cn: "我们下个月会去北京", en: "We will go to Beijing next month." },
+    { cn: "我们下个月会下雨", en: "We will rain next month." },
+    { cn: "我们下个月会开始", en: "We will start next month." },
+    { cn: "他们明天会来", en: "They will come tomorrow." },
+    { cn: "他们明天会去学校", en: "They will go to school tomorrow." },
+    { cn: "他们明天会去上海", en: "They will go to Shanghai tomorrow." },
+    { cn: "他们明天会去北京", en: "They will go to Beijing tomorrow." },
+    { cn: "他们明天会下雨", en: "They will rain tomorrow." },
+    { cn: "他们明天会开始", en: "They will start tomorrow." },
+    { cn: "他们下周会来", en: "They will come next week." },
+    { cn: "他们下周会去学校", en: "They will go to school next week." },
+    { cn: "他们下周会去上海", en: "They will go to Shanghai next week." },
+    { cn: "他们下周会去北京", en: "They will go to Beijing next week." },
+    { cn: "他们下周会下雨", en: "They will rain next week." },
+    { cn: "他们下周会开始", en: "They will start next week." },
+    { cn: "他们明年会来", en: "They will come next year." },
+    { cn: "他们明年会去学校", en: "They will go to school next year." },
+    { cn: "他们明年会去上海", en: "They will go to Shanghai next year." },
+    { cn: "他们明年会去北京", en: "They will go to Beijing next year." },
+    { cn: "他们明年会下雨", en: "They will rain next year." },
+    { cn: "他们明年会开始", en: "They will start next year." },
+    { cn: "他们下个月会来", en: "They will come next month." },
+    { cn: "他们下个月会去学校", en: "They will go to school next month." },
+    { cn: "他们下个月会去上海", en: "They will go to Shanghai next month." },
+    { cn: "他们下个月会去北京", en: "They will go to Beijing next month." },
+    { cn: "他们下个月会下雨", en: "They will rain next month." },
+    { cn: "他们下个月会开始", en: "They will start next month." },
+    { cn: "陈教授明天会来", en: "Professor Chen will come tomorrow." },
+    { cn: "我正在看书", en: "I am reading a book." },
+    { cn: "我正在写字", en: "I am writing." },
+    { cn: "我正在听音乐", en: "I am listening to music." },
+    { cn: "我正在打球", en: "I am playing ball." },
+    { cn: "你正在看书", en: "You are reading a book." },
+    { cn: "你正在做饭", en: "You are cooking." },
+    { cn: "你正在写字", en: "You are writing." },
+    { cn: "你正在听音乐", en: "You are listening to music." },
+    { cn: "你正在打球", en: "You are playing ball." },
+    { cn: "他正在看书", en: "He is reading a book." },
+    { cn: "他正在做饭", en: "He is cooking." },
+    { cn: "他正在写字", en: "He is writing." },
+    { cn: "他正在听音乐", en: "He is listening to music." },
+    { cn: "他正在打球", en: "He is playing ball." },
+    { cn: "她正在看书", en: "She is reading a book." },
+    { cn: "她正在做饭", en: "She is cooking." },
+    { cn: "她正在写字", en: "She is writing." },
+    { cn: "她正在听音乐", en: "She is listening to music." },
+    { cn: "她正在打球", en: "She is playing ball." },
+    { cn: "我们正在看书", en: "We are reading a book." },
+    { cn: "我们正在做饭", en: "We are cooking." },
+    { cn: "我们正在写字", en: "We are writing." },
+    { cn: "我们正在听音乐", en: "We are listening to music." },
+    { cn: "我们正在打球", en: "We are playing ball." },
+    { cn: "他们正在看书", en: "They are reading a book." },
+    { cn: "他们正在做饭", en: "They are cooking." },
+    { cn: "他们正在写字", en: "They are writing." },
+    { cn: "他们正在听音乐", en: "They are listening to music." },
+    { cn: "他们正在打球", en: "They are playing ball." },
+    { cn: "李医生正在看病", en: "Doctor Li is seeing a patient." },
+    { cn: "我已经吃过了", en: "I have already eaten dinner." },
+    { cn: "我已经做完了作业", en: "I have already finished my homework." },
+    { cn: "我已经走了", en: "I have already left." },
+    { cn: "我已经看过这本书", en: "I have already read this book." },
+    { cn: "你已经吃过了", en: "You have already eaten dinner." },
+    { cn: "你已经做完了作业", en: "You have already finished my homework." },
+    { cn: "你已经走了", en: "You have already left." },
+    { cn: "你已经看过这本书", en: "You have already read this book." },
+    { cn: "他已经吃过了", en: "He has already eaten dinner." },
+    { cn: "他已经做完了作业", en: "He has already finished my homework." },
+    { cn: "他已经离开了", en: "He has already left." },
+    { cn: "他已经看过这本书", en: "He has already read this book." },
+    { cn: "她已经吃过了", en: "She has already eaten dinner." },
+    { cn: "她已经做完了作业", en: "She has already finished my homework." },
+    { cn: "她已经走了", en: "She has already left." },
+    { cn: "她已经看过这本书", en: "She has already read this book." },
+    { cn: "我们已经吃过了", en: "We have already eaten dinner." },
+    { cn: "我们已经做完了作业", en: "We have already finished my homework." },
+    { cn: "我们已经走了", en: "We have already left." },
+    { cn: "我们已经看过这本书", en: "We have already read this book." },
+    { cn: "他们已经吃过了", en: "They have already eaten dinner." },
+    { cn: "他们已经做完了作业", en: "They have already finished my homework." },
+    { cn: "他们已经走了", en: "They have already left." },
+    { cn: "他们已经看过这本书", en: "They have already read this book." },
+    { cn: "他已经离开了", en: "He has already left." },
+    { cn: "王老师今天很忙", en: "Teacher Wang is very busy today." },
+    { cn: "王老师明天会来", en: "Teacher Wang will come tomorrow." },
+    { cn: "王老师昨天来了", en: "Teacher Wang came yesterday." },
+    { cn: "王老师正在上课", en: "Teacher Wang is teaching a class." },
+    { cn: "王医生今天很忙", en: "Doctor Wang is very busy today." },
+    { cn: "王医生明天会来", en: "Doctor Wang will come tomorrow." },
+    { cn: "王医生昨天来了", en: "Doctor Wang came yesterday." },
+    { cn: "王医生正在上课", en: "Doctor Wang is teaching a class." },
+    { cn: "王教授今天很忙", en: "Professor Wang is very busy today." },
+    { cn: "王教授明天会来", en: "Professor Wang will come tomorrow." },
+    { cn: "王教授昨天来了", en: "Professor Wang came yesterday." },
+    { cn: "王教授正在上课", en: "Professor Wang is teaching a class." },
+    { cn: "王先生今天很忙", en: "Mr. Wang is very busy today." },
+    { cn: "王先生明天会来", en: "Mr. Wang will come tomorrow." },
+    { cn: "王先生昨天来了", en: "Mr. Wang came yesterday." },
+    { cn: "王先生正在上课", en: "Mr. Wang is teaching a class." },
+    { cn: "王同学今天很忙", en: "Wang is very busy today." },
+    { cn: "王同学明天会来", en: "Wang will come tomorrow." },
+    { cn: "王同学昨天来了", en: "Wang came yesterday." },
+    { cn: "王同学正在上课", en: "Wang is teaching a class." },
+    { cn: "王师傅今天很忙", en: "Master Wang is very busy today." },
+    { cn: "王师傅明天会来", en: "Master Wang will come tomorrow." },
+    { cn: "王师傅昨天来了", en: "Master Wang came yesterday." },
+    { cn: "王师傅正在上课", en: "Master Wang is teaching a class." },
+    { cn: "王经理今天很忙", en: "Manager Wang is very busy today." },
+    { cn: "王经理明天会来", en: "Manager Wang will come tomorrow." },
+    { cn: "王经理昨天来了", en: "Manager Wang came yesterday." },
+    { cn: "王经理正在上课", en: "Manager Wang is teaching a class." },
+    { cn: "王校长今天很忙", en: "Principal Wang is very busy today." },
+    { cn: "王校长明天会来", en: "Principal Wang will come tomorrow." },
+    { cn: "王校长昨天来了", en: "Principal Wang came yesterday." },
+    { cn: "王校长正在上课", en: "Principal Wang is teaching a class." },
+    { cn: "王教练今天很忙", en: "Coach Wang is very busy today." },
+    { cn: "王教练明天会来", en: "Coach Wang will come tomorrow." },
+    { cn: "王教练昨天来了", en: "Coach Wang came yesterday." },
+    { cn: "王教练正在上课", en: "Coach Wang is teaching a class." },
+    { cn: "李老师今天很忙", en: "Teacher Li is very busy today." },
+    { cn: "李老师明天会来", en: "Teacher Li will come tomorrow." },
+    { cn: "李老师昨天来了", en: "Teacher Li came yesterday." },
+    { cn: "李老师正在上课", en: "Teacher Li is teaching a class." },
+    { cn: "李医生今天很忙", en: "Doctor Li is very busy today." },
+    { cn: "李医生明天会来", en: "Doctor Li will come tomorrow." },
+    { cn: "李医生昨天来了", en: "Doctor Li came yesterday." },
+    { cn: "李医生正在上课", en: "Doctor Li is teaching a class." },
+    { cn: "李教授今天很忙", en: "Professor Li is very busy today." },
+    { cn: "李教授明天会来", en: "Professor Li will come tomorrow." },
+    { cn: "李教授昨天来了", en: "Professor Li came yesterday." },
+    { cn: "李教授正在上课", en: "Professor Li is teaching a class." },
+    { cn: "李先生今天很忙", en: "Mr. Li is very busy today." },
+    { cn: "李先生明天会来", en: "Mr. Li will come tomorrow." },
+    { cn: "李先生昨天来了", en: "Mr. Li came yesterday." },
+    { cn: "李先生正在上课", en: "Mr. Li is teaching a class." },
+    { cn: "李同学今天很忙", en: "Li is very busy today." },
+    { cn: "李同学明天会来", en: "Li will come tomorrow." },
+    { cn: "李同学昨天来了", en: "Li came yesterday." },
+    { cn: "李同学正在上课", en: "Li is teaching a class." },
+    { cn: "李师傅今天很忙", en: "Master Li is very busy today." },
+    { cn: "李师傅明天会来", en: "Master Li will come tomorrow." },
+    { cn: "李师傅昨天来了", en: "Master Li came yesterday." },
+    { cn: "李师傅正在上课", en: "Master Li is teaching a class." },
+    { cn: "李经理今天很忙", en: "Manager Li is very busy today." },
+    { cn: "李经理明天会来", en: "Manager Li will come tomorrow." },
+    { cn: "李经理昨天来了", en: "Manager Li came yesterday." },
+    { cn: "李经理正在上课", en: "Manager Li is teaching a class." },
+    { cn: "李校长今天很忙", en: "Principal Li is very busy today." },
+    { cn: "李校长明天会来", en: "Principal Li will come tomorrow." },
+    { cn: "李校长昨天来了", en: "Principal Li came yesterday." },
+    { cn: "李校长正在上课", en: "Principal Li is teaching a class." },
+    { cn: "李教练今天很忙", en: "Coach Li is very busy today." },
+    { cn: "李教练明天会来", en: "Coach Li will come tomorrow." },
+    { cn: "李教练昨天来了", en: "Coach Li came yesterday." },
+    { cn: "李教练正在上课", en: "Coach Li is teaching a class." },
+    { cn: "张老师今天很忙", en: "Teacher Zhang is very busy today." },
+    { cn: "张老师明天会来", en: "Teacher Zhang will come tomorrow." },
+    { cn: "张老师昨天来了", en: "Teacher Zhang came yesterday." },
+    { cn: "张老师正在上课", en: "Teacher Zhang is teaching a class." },
+    { cn: "张医生今天很忙", en: "Doctor Zhang is very busy today." },
+    { cn: "张医生明天会来", en: "Doctor Zhang will come tomorrow." },
+    { cn: "张医生昨天来了", en: "Doctor Zhang came yesterday." },
+    { cn: "张医生正在上课", en: "Doctor Zhang is teaching a class." },
+    { cn: "张教授今天很忙", en: "Professor Zhang is very busy today." },
+    { cn: "张教授明天会来", en: "Professor Zhang will come tomorrow." },
+    { cn: "张教授昨天来了", en: "Professor Zhang came yesterday." },
+    { cn: "张教授正在上课", en: "Professor Zhang is teaching a class." },
+    { cn: "张先生今天很忙", en: "Mr. Zhang is very busy today." },
+    { cn: "张先生明天会来", en: "Mr. Zhang will come tomorrow." },
+    { cn: "张先生昨天来了", en: "Mr. Zhang came yesterday." },
+    { cn: "张先生正在上课", en: "Mr. Zhang is teaching a class." },
+    { cn: "张同学今天很忙", en: "Zhang is very busy today." },
+    { cn: "张同学明天会来", en: "Zhang will come tomorrow." },
+    { cn: "张同学昨天来了", en: "Zhang came yesterday." },
+    { cn: "张同学正在上课", en: "Zhang is teaching a class." },
+    { cn: "张师傅今天很忙", en: "Master Zhang is very busy today." },
+    { cn: "张师傅明天会来", en: "Master Zhang will come tomorrow." },
+    { cn: "张师傅昨天来了", en: "Master Zhang came yesterday." },
+    { cn: "张师傅正在上课", en: "Master Zhang is teaching a class." },
+    { cn: "张经理今天很忙", en: "Manager Zhang is very busy today." },
+    { cn: "张经理明天会来", en: "Manager Zhang will come tomorrow." },
+    { cn: "张经理昨天来了", en: "Manager Zhang came yesterday." },
+    { cn: "张经理正在上课", en: "Manager Zhang is teaching a class." },
+    { cn: "张校长今天很忙", en: "Principal Zhang is very busy today." },
+    { cn: "张校长明天会来", en: "Principal Zhang will come tomorrow." },
+    { cn: "张校长昨天来了", en: "Principal Zhang came yesterday." },
+    { cn: "张校长正在上课", en: "Principal Zhang is teaching a class." },
+    { cn: "张教练今天很忙", en: "Coach Zhang is very busy today." },
+    { cn: "张教练明天会来", en: "Coach Zhang will come tomorrow." },
+    { cn: "张教练昨天来了", en: "Coach Zhang came yesterday." },
+    { cn: "张教练正在上课", en: "Coach Zhang is teaching a class." },
+    { cn: "陈老师今天很忙", en: "Teacher Chen is very busy today." },
+    { cn: "陈老师明天会来", en: "Teacher Chen will come tomorrow." },
+    { cn: "陈老师昨天来了", en: "Teacher Chen came yesterday." },
+    { cn: "陈老师正在上课", en: "Teacher Chen is teaching a class." },
+    { cn: "陈医生今天很忙", en: "Doctor Chen is very busy today." },
+    { cn: "陈医生明天会来", en: "Doctor Chen will come tomorrow." },
+    { cn: "陈医生昨天来了", en: "Doctor Chen came yesterday." },
+    { cn: "陈医生正在上课", en: "Doctor Chen is teaching a class." },
+    { cn: "陈教授今天很忙", en: "Professor Chen is very busy today." },
+    { cn: "陈教授昨天来了", en: "Professor Chen came yesterday." },
+    { cn: "陈教授正在上课", en: "Professor Chen is teaching a class." },
+    { cn: "陈先生今天很忙", en: "Mr. Chen is very busy today." },
+    { cn: "陈先生明天会来", en: "Mr. Chen will come tomorrow." },
+    { cn: "陈先生昨天来了", en: "Mr. Chen came yesterday." },
+    { cn: "陈先生正在上课", en: "Mr. Chen is teaching a class." },
+    { cn: "陈同学今天很忙", en: "Chen is very busy today." },
+    { cn: "陈同学明天会来", en: "Chen will come tomorrow." },
+    { cn: "陈同学昨天来了", en: "Chen came yesterday." },
+    { cn: "陈同学正在上课", en: "Chen is teaching a class." },
+    { cn: "陈师傅今天很忙", en: "Master Chen is very busy today." },
+    { cn: "陈师傅明天会来", en: "Master Chen will come tomorrow." },
+    { cn: "陈师傅昨天来了", en: "Master Chen came yesterday." },
+    { cn: "陈师傅正在上课", en: "Master Chen is teaching a class." },
+    { cn: "陈经理今天很忙", en: "Manager Chen is very busy today." },
+    { cn: "陈经理明天会来", en: "Manager Chen will come tomorrow." },
+    { cn: "陈经理昨天来了", en: "Manager Chen came yesterday." },
+    { cn: "陈经理正在上课", en: "Manager Chen is teaching a class." },
+    { cn: "陈校长今天很忙", en: "Principal Chen is very busy today." },
+    { cn: "陈校长明天会来", en: "Principal Chen will come tomorrow." },
+    { cn: "陈校长昨天来了", en: "Principal Chen came yesterday." },
+    { cn: "陈校长正在上课", en: "Principal Chen is teaching a class." },
+    { cn: "陈教练今天很忙", en: "Coach Chen is very busy today." },
+    { cn: "陈教练明天会来", en: "Coach Chen will come tomorrow." },
+    { cn: "陈教练昨天来了", en: "Coach Chen came yesterday." },
+    { cn: "陈教练正在上课", en: "Coach Chen is teaching a class." },
+    { cn: "刘老师今天很忙", en: "Teacher Liu is very busy today." },
+    { cn: "刘老师明天会来", en: "Teacher Liu will come tomorrow." },
+    { cn: "刘老师昨天来了", en: "Teacher Liu came yesterday." },
+    { cn: "刘老师正在上课", en: "Teacher Liu is teaching a class." },
+    { cn: "刘医生今天很忙", en: "Doctor Liu is very busy today." },
+    { cn: "刘医生明天会来", en: "Doctor Liu will come tomorrow." },
+    { cn: "刘医生昨天来了", en: "Doctor Liu came yesterday." },
+    { cn: "刘医生正在上课", en: "Doctor Liu is teaching a class." },
+    { cn: "刘教授今天很忙", en: "Professor Liu is very busy today." },
+    { cn: "刘教授明天会来", en: "Professor Liu will come tomorrow." },
+    { cn: "刘教授昨天来了", en: "Professor Liu came yesterday." },
+    { cn: "刘教授正在上课", en: "Professor Liu is teaching a class." },
+    { cn: "刘先生今天很忙", en: "Mr. Liu is very busy today." },
+    { cn: "刘先生明天会来", en: "Mr. Liu will come tomorrow." },
+    { cn: "刘先生昨天来了", en: "Mr. Liu came yesterday." },
+    { cn: "刘先生正在上课", en: "Mr. Liu is teaching a class." },
+    { cn: "刘同学今天很忙", en: "Liu is very busy today." },
+    { cn: "刘同学明天会来", en: "Liu will come tomorrow." },
+    { cn: "刘同学昨天来了", en: "Liu came yesterday." },
+    { cn: "刘同学正在上课", en: "Liu is teaching a class." },
+    { cn: "刘师傅今天很忙", en: "Master Liu is very busy today." },
+    { cn: "刘师傅明天会来", en: "Master Liu will come tomorrow." },
+    { cn: "刘师傅昨天来了", en: "Master Liu came yesterday." },
+    { cn: "刘师傅正在上课", en: "Master Liu is teaching a class." },
+    { cn: "刘经理今天很忙", en: "Manager Liu is very busy today." },
+    { cn: "刘经理明天会来", en: "Manager Liu will come tomorrow." },
+    { cn: "刘经理昨天来了", en: "Manager Liu came yesterday." },
+    { cn: "刘经理正在上课", en: "Manager Liu is teaching a class." },
+    { cn: "刘校长今天很忙", en: "Principal Liu is very busy today." },
+    { cn: "刘校长明天会来", en: "Principal Liu will come tomorrow." },
+    { cn: "刘校长昨天来了", en: "Principal Liu came yesterday." },
+    { cn: "刘校长正在上课", en: "Principal Liu is teaching a class." },
+    { cn: "刘教练今天很忙", en: "Coach Liu is very busy today." },
+    { cn: "刘教练明天会来", en: "Coach Liu will come tomorrow." },
+    { cn: "刘教练昨天来了", en: "Coach Liu came yesterday." },
+    { cn: "刘教练正在上课", en: "Coach Liu is teaching a class." },
+    { cn: "赵老师今天很忙", en: "Teacher Zhao is very busy today." },
+    { cn: "赵老师明天会来", en: "Teacher Zhao will come tomorrow." },
+    { cn: "赵老师昨天来了", en: "Teacher Zhao came yesterday." },
+    { cn: "赵老师正在上课", en: "Teacher Zhao is teaching a class." },
+    { cn: "赵医生今天很忙", en: "Doctor Zhao is very busy today." },
+    { cn: "赵医生明天会来", en: "Doctor Zhao will come tomorrow." },
+    { cn: "赵医生昨天来了", en: "Doctor Zhao came yesterday." },
+    { cn: "赵医生正在上课", en: "Doctor Zhao is teaching a class." },
+    { cn: "赵教授今天很忙", en: "Professor Zhao is very busy today." },
+    { cn: "赵教授明天会来", en: "Professor Zhao will come tomorrow." },
+    { cn: "赵教授昨天来了", en: "Professor Zhao came yesterday." },
+    { cn: "赵教授正在上课", en: "Professor Zhao is teaching a class." },
+    { cn: "赵先生今天很忙", en: "Mr. Zhao is very busy today." },
+    { cn: "赵先生明天会来", en: "Mr. Zhao will come tomorrow." },
+    { cn: "赵先生昨天来了", en: "Mr. Zhao came yesterday." },
+    { cn: "赵先生正在上课", en: "Mr. Zhao is teaching a class." },
+    { cn: "赵同学今天很忙", en: "Zhao is very busy today." },
+    { cn: "赵同学明天会来", en: "Zhao will come tomorrow." },
+    { cn: "赵同学昨天来了", en: "Zhao came yesterday." },
+    { cn: "赵同学正在上课", en: "Zhao is teaching a class." },
+    { cn: "赵师傅今天很忙", en: "Master Zhao is very busy today." },
+    { cn: "赵师傅明天会来", en: "Master Zhao will come tomorrow." },
+    { cn: "赵师傅昨天来了", en: "Master Zhao came yesterday." },
+    { cn: "赵师傅正在上课", en: "Master Zhao is teaching a class." },
+    { cn: "赵经理今天很忙", en: "Manager Zhao is very busy today." },
+    { cn: "赵经理明天会来", en: "Manager Zhao will come tomorrow." },
+    { cn: "赵经理昨天来了", en: "Manager Zhao came yesterday." },
+    { cn: "赵经理正在上课", en: "Manager Zhao is teaching a class." },
+    { cn: "赵校长今天很忙", en: "Principal Zhao is very busy today." },
+    { cn: "赵校长明天会来", en: "Principal Zhao will come tomorrow." },
+    { cn: "赵校长昨天来了", en: "Principal Zhao came yesterday." },
+    { cn: "赵校长正在上课", en: "Principal Zhao is teaching a class." },
+    { cn: "赵教练今天很忙", en: "Coach Zhao is very busy today." },
+    { cn: "赵教练明天会来", en: "Coach Zhao will come tomorrow." },
+    { cn: "赵教练昨天来了", en: "Coach Zhao came yesterday." },
+    { cn: "赵教练正在上课", en: "Coach Zhao is teaching a class." },
+    { cn: "杨老师今天很忙", en: "Teacher Yang is very busy today." },
+    { cn: "杨老师明天会来", en: "Teacher Yang will come tomorrow." },
+    { cn: "杨老师昨天来了", en: "Teacher Yang came yesterday." },
+    { cn: "杨老师正在上课", en: "Teacher Yang is teaching a class." },
+    { cn: "杨医生今天很忙", en: "Doctor Yang is very busy today." },
+    { cn: "杨医生明天会来", en: "Doctor Yang will come tomorrow." },
+    { cn: "杨医生昨天来了", en: "Doctor Yang came yesterday." },
+    { cn: "杨医生正在上课", en: "Doctor Yang is teaching a class." },
+    { cn: "杨教授今天很忙", en: "Professor Yang is very busy today." },
+    { cn: "杨教授明天会来", en: "Professor Yang will come tomorrow." },
+    { cn: "杨教授昨天来了", en: "Professor Yang came yesterday." },
+    { cn: "杨教授正在上课", en: "Professor Yang is teaching a class." },
+    { cn: "杨先生今天很忙", en: "Mr. Yang is very busy today." },
+    { cn: "杨先生明天会来", en: "Mr. Yang will come tomorrow." },
+    { cn: "杨先生昨天来了", en: "Mr. Yang came yesterday." },
+    { cn: "杨先生正在上课", en: "Mr. Yang is teaching a class." },
+    { cn: "杨同学今天很忙", en: "Yang is very busy today." },
+    { cn: "杨同学明天会来", en: "Yang will come tomorrow." },
+    { cn: "杨同学昨天来了", en: "Yang came yesterday." },
+    { cn: "杨同学正在上课", en: "Yang is teaching a class." },
+    { cn: "杨师傅今天很忙", en: "Master Yang is very busy today." },
+    { cn: "杨师傅明天会来", en: "Master Yang will come tomorrow." },
+    { cn: "杨师傅昨天来了", en: "Master Yang came yesterday." },
+    { cn: "杨师傅正在上课", en: "Master Yang is teaching a class." },
+    { cn: "杨经理今天很忙", en: "Manager Yang is very busy today." },
+    { cn: "杨经理明天会来", en: "Manager Yang will come tomorrow." },
+    { cn: "杨经理昨天来了", en: "Manager Yang came yesterday." },
+    { cn: "杨经理正在上课", en: "Manager Yang is teaching a class." },
+    { cn: "杨校长今天很忙", en: "Principal Yang is very busy today." },
+    { cn: "杨校长明天会来", en: "Principal Yang will come tomorrow." },
+    { cn: "杨校长昨天来了", en: "Principal Yang came yesterday." },
+    { cn: "杨校长正在上课", en: "Principal Yang is teaching a class." },
+    { cn: "杨教练今天很忙", en: "Coach Yang is very busy today." },
+    { cn: "杨教练明天会来", en: "Coach Yang will come tomorrow." },
+    { cn: "杨教练昨天来了", en: "Coach Yang came yesterday." },
+    { cn: "杨教练正在上课", en: "Coach Yang is teaching a class." },
+    { cn: "周老师今天很忙", en: "Teacher Zhou is very busy today." },
+    { cn: "周老师明天会来", en: "Teacher Zhou will come tomorrow." },
+    { cn: "周老师昨天来了", en: "Teacher Zhou came yesterday." },
+    { cn: "周老师正在上课", en: "Teacher Zhou is teaching a class." },
+    { cn: "周医生今天很忙", en: "Doctor Zhou is very busy today." },
+    { cn: "周医生明天会来", en: "Doctor Zhou will come tomorrow." },
+    { cn: "周医生昨天来了", en: "Doctor Zhou came yesterday." },
+    { cn: "周医生正在上课", en: "Doctor Zhou is teaching a class." },
+    { cn: "周教授今天很忙", en: "Professor Zhou is very busy today." },
+    { cn: "周教授明天会来", en: "Professor Zhou will come tomorrow." },
+    { cn: "周教授昨天来了", en: "Professor Zhou came yesterday." },
+    { cn: "周教授正在上课", en: "Professor Zhou is teaching a class." },
+    { cn: "周先生今天很忙", en: "Mr. Zhou is very busy today." },
+    { cn: "周先生明天会来", en: "Mr. Zhou will come tomorrow." },
+    { cn: "周先生昨天来了", en: "Mr. Zhou came yesterday." },
+    { cn: "周先生正在上课", en: "Mr. Zhou is teaching a class." },
+    { cn: "周同学今天很忙", en: "Zhou is very busy today." },
+    { cn: "周同学明天会来", en: "Zhou will come tomorrow." },
+    { cn: "周同学昨天来了", en: "Zhou came yesterday." },
+    { cn: "周同学正在上课", en: "Zhou is teaching a class." },
+    { cn: "周师傅今天很忙", en: "Master Zhou is very busy today." },
+    { cn: "周师傅明天会来", en: "Master Zhou will come tomorrow." },
+    { cn: "周师傅昨天来了", en: "Master Zhou came yesterday." },
+    { cn: "周师傅正在上课", en: "Master Zhou is teaching a class." },
+    { cn: "周经理今天很忙", en: "Manager Zhou is very busy today." },
+    { cn: "周经理明天会来", en: "Manager Zhou will come tomorrow." },
+    { cn: "周经理昨天来了", en: "Manager Zhou came yesterday." },
+    { cn: "周经理正在上课", en: "Manager Zhou is teaching a class." },
+    { cn: "周校长今天很忙", en: "Principal Zhou is very busy today." },
+    { cn: "周校长明天会来", en: "Principal Zhou will come tomorrow." },
+    { cn: "周校长昨天来了", en: "Principal Zhou came yesterday." },
+    { cn: "周校长正在上课", en: "Principal Zhou is teaching a class." },
+    { cn: "周教练今天很忙", en: "Coach Zhou is very busy today." },
+    { cn: "周教练明天会来", en: "Coach Zhou will come tomorrow." },
+    { cn: "周教练昨天来了", en: "Coach Zhou came yesterday." },
+    { cn: "周教练正在上课", en: "Coach Zhou is teaching a class." },
+    { cn: "吴老师今天很忙", en: "Teacher Wu is very busy today." },
+    { cn: "吴老师明天会来", en: "Teacher Wu will come tomorrow." },
+    { cn: "吴老师昨天来了", en: "Teacher Wu came yesterday." },
+    { cn: "吴老师正在上课", en: "Teacher Wu is teaching a class." },
+    { cn: "吴医生今天很忙", en: "Doctor Wu is very busy today." },
+    { cn: "吴医生明天会来", en: "Doctor Wu will come tomorrow." },
+    { cn: "吴医生昨天来了", en: "Doctor Wu came yesterday." },
+    { cn: "吴医生正在上课", en: "Doctor Wu is teaching a class." },
+    { cn: "吴教授今天很忙", en: "Professor Wu is very busy today." },
+    { cn: "吴教授明天会来", en: "Professor Wu will come tomorrow." },
+    { cn: "吴教授昨天来了", en: "Professor Wu came yesterday." },
+    { cn: "吴教授正在上课", en: "Professor Wu is teaching a class." },
+    { cn: "吴先生今天很忙", en: "Mr. Wu is very busy today." },
+    { cn: "吴先生明天会来", en: "Mr. Wu will come tomorrow." },
+    { cn: "吴先生昨天来了", en: "Mr. Wu came yesterday." },
+    { cn: "吴先生正在上课", en: "Mr. Wu is teaching a class." },
+    { cn: "吴同学今天很忙", en: "Wu is very busy today." },
+    { cn: "吴同学明天会来", en: "Wu will come tomorrow." },
+    { cn: "吴同学昨天来了", en: "Wu came yesterday." },
+    { cn: "吴同学正在上课", en: "Wu is teaching a class." },
+    { cn: "吴师傅今天很忙", en: "Master Wu is very busy today." },
+    { cn: "吴师傅明天会来", en: "Master Wu will come tomorrow." },
+    { cn: "吴师傅昨天来了", en: "Master Wu came yesterday." },
+    { cn: "吴师傅正在上课", en: "Master Wu is teaching a class." },
+    { cn: "吴经理今天很忙", en: "Manager Wu is very busy today." },
+    { cn: "吴经理明天会来", en: "Manager Wu will come tomorrow." },
+    { cn: "吴经理昨天来了", en: "Manager Wu came yesterday." },
+    { cn: "吴经理正在上课", en: "Manager Wu is teaching a class." },
+    { cn: "吴校长今天很忙", en: "Principal Wu is very busy today." },
+    { cn: "吴校长明天会来", en: "Principal Wu will come tomorrow." },
+    { cn: "吴校长昨天来了", en: "Principal Wu came yesterday." },
+    { cn: "吴校长正在上课", en: "Principal Wu is teaching a class." },
+    { cn: "吴教练今天很忙", en: "Coach Wu is very busy today." },
+    { cn: "吴教练明天会来", en: "Coach Wu will come tomorrow." },
+    { cn: "吴教练昨天来了", en: "Coach Wu came yesterday." },
+    { cn: "吴教练正在上课", en: "Coach Wu is teaching a class." },
+    { cn: "徐老师今天很忙", en: "Teacher Xu is very busy today." },
+    { cn: "徐老师明天会来", en: "Teacher Xu will come tomorrow." },
+    { cn: "徐老师昨天来了", en: "Teacher Xu came yesterday." },
+    { cn: "徐老师正在上课", en: "Teacher Xu is teaching a class." },
+    { cn: "徐医生今天很忙", en: "Doctor Xu is very busy today." },
+    { cn: "徐医生明天会来", en: "Doctor Xu will come tomorrow." },
+    { cn: "徐医生昨天来了", en: "Doctor Xu came yesterday." },
+    { cn: "徐医生正在上课", en: "Doctor Xu is teaching a class." },
+    { cn: "徐教授今天很忙", en: "Professor Xu is very busy today." },
+    { cn: "徐教授明天会来", en: "Professor Xu will come tomorrow." },
+    { cn: "徐教授昨天来了", en: "Professor Xu came yesterday." },
+    { cn: "徐教授正在上课", en: "Professor Xu is teaching a class." },
+    { cn: "徐先生今天很忙", en: "Mr. Xu is very busy today." },
+    { cn: "徐先生明天会来", en: "Mr. Xu will come tomorrow." },
+    { cn: "徐先生昨天来了", en: "Mr. Xu came yesterday." },
+    { cn: "徐先生正在上课", en: "Mr. Xu is teaching a class." },
+    { cn: "徐同学今天很忙", en: "Xu is very busy today." },
+    { cn: "徐同学明天会来", en: "Xu will come tomorrow." },
+    { cn: "徐同学昨天来了", en: "Xu came yesterday." },
+    { cn: "徐同学正在上课", en: "Xu is teaching a class." },
+    { cn: "徐师傅今天很忙", en: "Master Xu is very busy today." },
+    { cn: "徐师傅明天会来", en: "Master Xu will come tomorrow." },
+    { cn: "徐师傅昨天来了", en: "Master Xu came yesterday." },
+    { cn: "徐师傅正在上课", en: "Master Xu is teaching a class." },
+    { cn: "徐经理今天很忙", en: "Manager Xu is very busy today." },
+    { cn: "徐经理明天会来", en: "Manager Xu will come tomorrow." },
+    { cn: "徐经理昨天来了", en: "Manager Xu came yesterday." },
+    { cn: "徐经理正在上课", en: "Manager Xu is teaching a class." },
+    { cn: "徐校长今天很忙", en: "Principal Xu is very busy today." },
+    { cn: "徐校长明天会来", en: "Principal Xu will come tomorrow." },
+    { cn: "徐校长昨天来了", en: "Principal Xu came yesterday." },
+    { cn: "徐校长正在上课", en: "Principal Xu is teaching a class." },
+    { cn: "徐教练今天很忙", en: "Coach Xu is very busy today." },
+    { cn: "徐教练明天会来", en: "Coach Xu will come tomorrow." },
+    { cn: "徐教练昨天来了", en: "Coach Xu came yesterday." },
+    { cn: "徐教练正在上课", en: "Coach Xu is teaching a class." },
+    { cn: "林老师今天很忙", en: "Teacher Lin is very busy today." },
+    { cn: "林老师明天会来", en: "Teacher Lin will come tomorrow." },
+    { cn: "林老师昨天来了", en: "Teacher Lin came yesterday." },
+    { cn: "林老师正在上课", en: "Teacher Lin is teaching a class." },
+    { cn: "林医生今天很忙", en: "Doctor Lin is very busy today." },
+    { cn: "林医生明天会来", en: "Doctor Lin will come tomorrow." },
+    { cn: "林医生昨天来了", en: "Doctor Lin came yesterday." },
+    { cn: "林医生正在上课", en: "Doctor Lin is teaching a class." },
+    { cn: "林教授今天很忙", en: "Professor Lin is very busy today." },
+    { cn: "林教授明天会来", en: "Professor Lin will come tomorrow." },
+    { cn: "林教授昨天来了", en: "Professor Lin came yesterday." },
+    { cn: "林教授正在上课", en: "Professor Lin is teaching a class." },
+    { cn: "林先生今天很忙", en: "Mr. Lin is very busy today." },
+    { cn: "林先生明天会来", en: "Mr. Lin will come tomorrow." },
+    { cn: "林先生昨天来了", en: "Mr. Lin came yesterday." },
+    { cn: "林先生正在上课", en: "Mr. Lin is teaching a class." },
+    { cn: "林同学今天很忙", en: "Lin is very busy today." },
+    { cn: "林同学明天会来", en: "Lin will come tomorrow." },
+    { cn: "林同学昨天来了", en: "Lin came yesterday." },
+    { cn: "林同学正在上课", en: "Lin is teaching a class." },
+    { cn: "林师傅今天很忙", en: "Master Lin is very busy today." },
+    { cn: "林师傅明天会来", en: "Master Lin will come tomorrow." },
+    { cn: "林师傅昨天来了", en: "Master Lin came yesterday." },
+    { cn: "林师傅正在上课", en: "Master Lin is teaching a class." },
+    { cn: "林经理今天很忙", en: "Manager Lin is very busy today." },
+    { cn: "林经理明天会来", en: "Manager Lin will come tomorrow." },
+    { cn: "林经理昨天来了", en: "Manager Lin came yesterday." },
+    { cn: "林经理正在上课", en: "Manager Lin is teaching a class." },
+    { cn: "林校长今天很忙", en: "Principal Lin is very busy today." },
+    { cn: "林校长明天会来", en: "Principal Lin will come tomorrow." },
+    { cn: "林校长昨天来了", en: "Principal Lin came yesterday." },
+    { cn: "林校长正在上课", en: "Principal Lin is teaching a class." },
+    { cn: "林教练今天很忙", en: "Coach Lin is very busy today." },
+    { cn: "林教练明天会来", en: "Coach Lin will come tomorrow." },
+    { cn: "林教练昨天来了", en: "Coach Lin came yesterday." },
+    { cn: "林教练正在上课", en: "Coach Lin is teaching a class." },
+    { cn: "孙老师今天很忙", en: "Teacher Sun is very busy today." },
+    { cn: "孙老师明天会来", en: "Teacher Sun will come tomorrow." },
+    { cn: "孙老师昨天来了", en: "Teacher Sun came yesterday." },
+    { cn: "孙老师正在上课", en: "Teacher Sun is teaching a class." },
+    { cn: "孙医生今天很忙", en: "Doctor Sun is very busy today." },
+    { cn: "孙医生明天会来", en: "Doctor Sun will come tomorrow." },
+    { cn: "孙医生昨天来了", en: "Doctor Sun came yesterday." },
+    { cn: "孙医生正在上课", en: "Doctor Sun is teaching a class." },
+    { cn: "孙教授今天很忙", en: "Professor Sun is very busy today." },
+    { cn: "孙教授明天会来", en: "Professor Sun will come tomorrow." },
+    { cn: "孙教授昨天来了", en: "Professor Sun came yesterday." },
+    { cn: "孙教授正在上课", en: "Professor Sun is teaching a class." },
+    { cn: "孙先生今天很忙", en: "Mr. Sun is very busy today." },
+    { cn: "孙先生明天会来", en: "Mr. Sun will come tomorrow." },
+    { cn: "孙先生昨天来了", en: "Mr. Sun came yesterday." },
+    { cn: "孙先生正在上课", en: "Mr. Sun is teaching a class." },
+    { cn: "孙同学今天很忙", en: "Sun is very busy today." },
+    { cn: "孙同学明天会来", en: "Sun will come tomorrow." },
+    { cn: "孙同学昨天来了", en: "Sun came yesterday." },
+    { cn: "孙同学正在上课", en: "Sun is teaching a class." },
+    { cn: "孙师傅今天很忙", en: "Master Sun is very busy today." },
+    { cn: "孙师傅明天会来", en: "Master Sun will come tomorrow." },
+    { cn: "孙师傅昨天来了", en: "Master Sun came yesterday." },
+    { cn: "孙师傅正在上课", en: "Master Sun is teaching a class." },
+    { cn: "孙经理今天很忙", en: "Manager Sun is very busy today." },
+    { cn: "孙经理明天会来", en: "Manager Sun will come tomorrow." },
+    { cn: "孙经理昨天来了", en: "Manager Sun came yesterday." },
+    { cn: "孙经理正在上课", en: "Manager Sun is teaching a class." },
+    { cn: "孙校长今天很忙", en: "Principal Sun is very busy today." },
+    { cn: "孙校长明天会来", en: "Principal Sun will come tomorrow." },
+    { cn: "孙校长昨天来了", en: "Principal Sun came yesterday." },
+    { cn: "孙校长正在上课", en: "Principal Sun is teaching a class." },
+    { cn: "孙教练今天很忙", en: "Coach Sun is very busy today." },
+    { cn: "孙教练明天会来", en: "Coach Sun will come tomorrow." },
+    { cn: "孙教练昨天来了", en: "Coach Sun came yesterday." },
+    { cn: "孙教练正在上课", en: "Coach Sun is teaching a class." },
+    { cn: "我昨天见到了张先生", en: "I met Mr. Zhang yesterday." },
+    { cn: "欧阳老师今天很忙", en: "Teacher Ouyang is very busy today." },
+    { cn: "欧阳老师明天会来", en: "Teacher Ouyang will come tomorrow." },
+    { cn: "欧阳老师昨天来了", en: "Teacher Ouyang came yesterday." },
+    { cn: "欧阳老师正在上课", en: "Teacher Ouyang is teaching a class." },
+    { cn: "欧阳同学今天很忙", en: "Ouyang is very busy today." },
+    { cn: "欧阳同学明天会来", en: "Ouyang will come tomorrow." },
+    { cn: "欧阳同学昨天来了", en: "Ouyang came yesterday." },
+    { cn: "欧阳同学正在上课", en: "Ouyang is teaching a class." },
+    { cn: "欧阳先生今天很忙", en: "Mr. Ouyang is very busy today." },
+    { cn: "欧阳先生明天会来", en: "Mr. Ouyang will come tomorrow." },
+    { cn: "欧阳先生昨天来了", en: "Mr. Ouyang came yesterday." },
+    { cn: "欧阳先生正在上课", en: "Mr. Ouyang is teaching a class." },
+    { cn: "欧阳教授今天很忙", en: "Professor Ouyang is very busy today." },
+    { cn: "欧阳教授明天会来", en: "Professor Ouyang will come tomorrow." },
+    { cn: "欧阳教授昨天来了", en: "Professor Ouyang came yesterday." },
+    { cn: "欧阳教授正在上课", en: "Professor Ouyang is teaching a class." },
+    { cn: "司马老师今天很忙", en: "Teacher Sima is very busy today." },
+    { cn: "司马老师明天会来", en: "Teacher Sima will come tomorrow." },
+    { cn: "司马老师昨天来了", en: "Teacher Sima came yesterday." },
+    { cn: "司马老师正在上课", en: "Teacher Sima is teaching a class." },
+    { cn: "司马同学今天很忙", en: "Sima is very busy today." },
+    { cn: "司马同学明天会来", en: "Sima will come tomorrow." },
+    { cn: "司马同学昨天来了", en: "Sima came yesterday." },
+    { cn: "司马同学正在上课", en: "Sima is teaching a class." },
+    { cn: "司马先生今天很忙", en: "Mr. Sima is very busy today." },
+    { cn: "司马先生明天会来", en: "Mr. Sima will come tomorrow." },
+    { cn: "司马先生昨天来了", en: "Mr. Sima came yesterday." },
+    { cn: "司马先生正在上课", en: "Mr. Sima is teaching a class." },
+    { cn: "司马教授今天很忙", en: "Professor Sima is very busy today." },
+    { cn: "司马教授明天会来", en: "Professor Sima will come tomorrow." },
+    { cn: "司马教授昨天来了", en: "Professor Sima came yesterday." },
+    { cn: "司马教授正在上课", en: "Professor Sima is teaching a class." },
+    { cn: "诸葛老师今天很忙", en: "Teacher Zhuge is very busy today." },
+    { cn: "诸葛老师明天会来", en: "Teacher Zhuge will come tomorrow." },
+    { cn: "诸葛老师昨天来了", en: "Teacher Zhuge came yesterday." },
+    { cn: "诸葛老师正在上课", en: "Teacher Zhuge is teaching a class." },
+    { cn: "诸葛同学今天很忙", en: "Zhuge is very busy today." },
+    { cn: "诸葛同学明天会来", en: "Zhuge will come tomorrow." },
+    { cn: "诸葛同学昨天来了", en: "Zhuge came yesterday." },
+    { cn: "诸葛同学正在上课", en: "Zhuge is teaching a class." },
+    { cn: "诸葛先生今天很忙", en: "Mr. Zhuge is very busy today." },
+    { cn: "诸葛先生明天会来", en: "Mr. Zhuge will come tomorrow." },
+    { cn: "诸葛先生昨天来了", en: "Mr. Zhuge came yesterday." },
+    { cn: "诸葛先生正在上课", en: "Mr. Zhuge is teaching a class." },
+    { cn: "诸葛教授今天很忙", en: "Professor Zhuge is very busy today." },
+    { cn: "诸葛教授明天会来", en: "Professor Zhuge will come tomorrow." },
+    { cn: "诸葛教授昨天来了", en: "Professor Zhuge came yesterday." },
+    { cn: "诸葛教授正在上课", en: "Professor Zhuge is teaching a class." },
+    { cn: "上官老师今天很忙", en: "Teacher Shangguan is very busy today." },
+    { cn: "上官老师明天会来", en: "Teacher Shangguan will come tomorrow." },
+    { cn: "上官老师昨天来了", en: "Teacher Shangguan came yesterday." },
+    { cn: "上官老师正在上课", en: "Teacher Shangguan is teaching a class." },
+    { cn: "上官同学今天很忙", en: "Shangguan is very busy today." },
+    { cn: "上官同学明天会来", en: "Shangguan will come tomorrow." },
+    { cn: "上官同学昨天来了", en: "Shangguan came yesterday." },
+    { cn: "上官同学正在上课", en: "Shangguan is teaching a class." },
+    { cn: "上官先生今天很忙", en: "Mr. Shangguan is very busy today." },
+    { cn: "上官先生明天会来", en: "Mr. Shangguan will come tomorrow." },
+    { cn: "上官先生昨天来了", en: "Mr. Shangguan came yesterday." },
+    { cn: "上官先生正在上课", en: "Mr. Shangguan is teaching a class." },
+    { cn: "上官教授今天很忙", en: "Professor Shangguan is very busy today." },
+    { cn: "上官教授明天会来", en: "Professor Shangguan will come tomorrow." },
+    { cn: "上官教授昨天来了", en: "Professor Shangguan came yesterday." },
+    { cn: "上官教授正在上课", en: "Professor Shangguan is teaching a class." },
+    { cn: "慕容老师今天很忙", en: "Teacher Murong is very busy today." },
+    { cn: "慕容老师明天会来", en: "Teacher Murong will come tomorrow." },
+    { cn: "慕容老师昨天来了", en: "Teacher Murong came yesterday." },
+    { cn: "慕容老师正在上课", en: "Teacher Murong is teaching a class." },
+    { cn: "慕容同学今天很忙", en: "Murong is very busy today." },
+    { cn: "慕容同学明天会来", en: "Murong will come tomorrow." },
+    { cn: "慕容同学昨天来了", en: "Murong came yesterday." },
+    { cn: "慕容同学正在上课", en: "Murong is teaching a class." },
+    { cn: "慕容先生今天很忙", en: "Mr. Murong is very busy today." },
+    { cn: "慕容先生明天会来", en: "Mr. Murong will come tomorrow." },
+    { cn: "慕容先生昨天来了", en: "Mr. Murong came yesterday." },
+    { cn: "慕容先生正在上课", en: "Mr. Murong is teaching a class." },
+    { cn: "慕容教授今天很忙", en: "Professor Murong is very busy today." },
+    { cn: "慕容教授明天会来", en: "Professor Murong will come tomorrow." },
+    { cn: "慕容教授昨天来了", en: "Professor Murong came yesterday." },
+    { cn: "慕容教授正在上课", en: "Professor Murong is teaching a class." },
+    { cn: "司徒老师今天很忙", en: "Teacher Situ is very busy today." },
+    { cn: "司徒老师明天会来", en: "Teacher Situ will come tomorrow." },
+    { cn: "司徒老师昨天来了", en: "Teacher Situ came yesterday." },
+    { cn: "司徒老师正在上课", en: "Teacher Situ is teaching a class." },
+    { cn: "司徒同学今天很忙", en: "Situ is very busy today." },
+    { cn: "司徒同学明天会来", en: "Situ will come tomorrow." },
+    { cn: "司徒同学昨天来了", en: "Situ came yesterday." },
+    { cn: "司徒同学正在上课", en: "Situ is teaching a class." },
+    { cn: "司徒先生今天很忙", en: "Mr. Situ is very busy today." },
+    { cn: "司徒先生明天会来", en: "Mr. Situ will come tomorrow." },
+    { cn: "司徒先生昨天来了", en: "Mr. Situ came yesterday." },
+    { cn: "司徒先生正在上课", en: "Mr. Situ is teaching a class." },
+    { cn: "司徒教授今天很忙", en: "Professor Situ is very busy today." },
+    { cn: "司徒教授明天会来", en: "Professor Situ will come tomorrow." },
+    { cn: "司徒教授昨天来了", en: "Professor Situ came yesterday." },
+    { cn: "司徒教授正在上课", en: "Professor Situ is teaching a class." },
+    { cn: "欧阳同学今天没来", en: "Ouyang did not come today." },
+    { cn: "司马老师教我们数学", en: "Teacher Sima teaches us math." },
+    { cn: "小明喜欢吃苹果", en: "Xiaoming likes apples." },
+    { cn: "小明正在看书", en: "Xiaoming is reading a book." },
+    { cn: "小明昨天去了上海", en: "Xiaoming went to Shanghai yesterday." },
+    { cn: "小明明天会来", en: "Xiaoming will come tomorrow." },
+    { cn: "小明是我的朋友", en: "Xiaoming is my friend." },
+    { cn: "小红喜欢吃苹果", en: "Xiaohong likes apples." },
+    { cn: "小红正在看书", en: "Xiaohong is reading a book." },
+    { cn: "小红昨天去了上海", en: "Xiaohong went to Shanghai yesterday." },
+    { cn: "小红明天会来", en: "Xiaohong will come tomorrow." },
+    { cn: "小红是我的朋友", en: "Xiaohong is my friend." },
+    { cn: "张伟喜欢吃苹果", en: "Zhang Wei likes apples." },
+    { cn: "张伟正在看书", en: "Zhang Wei is reading a book." },
+    { cn: "张伟昨天去了上海", en: "Zhang Wei went to Shanghai yesterday." },
+    { cn: "张伟明天会来", en: "Zhang Wei will come tomorrow." },
+    { cn: "张伟是我的朋友", en: "Zhang Wei is my friend." },
+    { cn: "王芳喜欢吃苹果", en: "Wang Fang likes apples." },
+    { cn: "王芳正在看书", en: "Wang Fang is reading a book." },
+    { cn: "王芳昨天去了上海", en: "Wang Fang went to Shanghai yesterday." },
+    { cn: "王芳明天会来", en: "Wang Fang will come tomorrow." },
+    { cn: "王芳是我的朋友", en: "Wang Fang is my friend." },
+    { cn: "李华喜欢吃苹果", en: "Li Hua likes apples." },
+    { cn: "李华正在看书", en: "Li Hua is reading a book." },
+    { cn: "李华昨天去了上海", en: "Li Hua went to Shanghai yesterday." },
+    { cn: "李华明天会来", en: "Li Hua will come tomorrow." },
+    { cn: "李华是我的朋友", en: "Li Hua is my friend." },
+    { cn: "李雷喜欢吃苹果", en: "Li Lei likes apples." },
+    { cn: "李雷正在看书", en: "Li Lei is reading a book." },
+    { cn: "李雷昨天去了上海", en: "Li Lei went to Shanghai yesterday." },
+    { cn: "李雷明天会来", en: "Li Lei will come tomorrow." },
+    { cn: "李雷是我的朋友", en: "Li Lei is my friend." },
+    { cn: "韩梅梅喜欢吃苹果", en: "Han Meimei likes apples." },
+    { cn: "韩梅梅正在看书", en: "Han Meimei is reading a book." },
+    { cn: "韩梅梅昨天去了上海", en: "Han Meimei went to Shanghai yesterday." },
+    { cn: "韩梅梅明天会来", en: "Han Meimei will come tomorrow." },
+    { cn: "韩梅梅是我的朋友", en: "Han Meimei is my friend." },
+    { cn: "刘洋喜欢吃苹果", en: "Liu Yang likes apples." },
+    { cn: "刘洋正在看书", en: "Liu Yang is reading a book." },
+    { cn: "刘洋昨天去了上海", en: "Liu Yang went to Shanghai yesterday." },
+    { cn: "刘洋明天会来", en: "Liu Yang will come tomorrow." },
+    { cn: "刘洋是我的朋友", en: "Liu Yang is my friend." },
+    { cn: "陈静喜欢吃苹果", en: "Chen Jing likes apples." },
+    { cn: "陈静正在看书", en: "Chen Jing is reading a book." },
+    { cn: "陈静昨天去了上海", en: "Chen Jing went to Shanghai yesterday." },
+    { cn: "陈静明天会来", en: "Chen Jing will come tomorrow." },
+    { cn: "陈静是我的朋友", en: "Chen Jing is my friend." },
+    { cn: "李雷和韩梅梅是好朋友", en: "Li Lei and Han Meimei are good friends." },
+    { cn: "我已经完成了作业", en: "I have finished my homework." },
+    { cn: "他们昨晚在家", en: "They were at home last night." },
+    { cn: "现在我正在做晚饭", en: "I am cooking dinner now." },
+    { cn: "下周我们将访问北京", en: "We will visit Beijing next week." },
+    { cn: "王先生是我的老师", en: "Mr. Wang is my teacher." },
+    { cn: "约翰昨天去了学校", en: "John went to school yesterday." },
+    { cn: "玛丽正在看书", en: "Mary is reading a book." },
+    { cn: "陈博士在这家医院工作", en: "Dr. Chen works in this hospital." },
+    { cn: "小明喜欢苹果", en: "Xiaoming likes apples." },
+    { cn: "王老师很忙", en: "Teacher Wang is very busy." },
+    { cn: "汤姆和杰瑞是朋友", en: "Tom and Jerry are friends." },
+    { cn: "上周我见到了李华", en: "I met Li Hua last week." },
+    { cn: "最近的地铁站在哪里", en: "Where is the nearest subway station?" },
+    { cn: "明天是星期一", en: "Tomorrow is Monday." },
+    { cn: "王老师昨天没来", en: "Teacher Wang did not come yesterday." },
+    { cn: "王老师上周没来", en: "Teacher Wang did not come last week." },
+    { cn: "王老师下周会来", en: "Teacher Wang will come next week." },
+    { cn: "王老师下个月会来", en: "Teacher Wang will come next month." },
+    { cn: "王老师正在讲课", en: "Teacher Wang is teaching a class." },
+    { cn: "王老师已经离开了", en: "Teacher Wang has already left." },
+    { cn: "王老师喜欢喝茶", en: "Teacher Wang likes drinking tea." },
+    { cn: "王老师教我们英语", en: "Teacher Wang teaches us English." },
+    { cn: "王老师住在学校附近", en: "Teacher Wang lives near the school." },
+    { cn: "王医生昨天没来", en: "Doctor Wang did not come yesterday." },
+    { cn: "王医生上周没来", en: "Doctor Wang did not come last week." },
+    { cn: "王医生下周会来", en: "Doctor Wang will come next week." },
+    { cn: "王医生下个月会来", en: "Doctor Wang will come next month." },
+    { cn: "王医生正在讲课", en: "Doctor Wang is teaching a class." },
+    { cn: "王医生已经离开了", en: "Doctor Wang has already left." },
+    { cn: "王医生喜欢喝茶", en: "Doctor Wang likes drinking tea." },
+    { cn: "王医生教我们英语", en: "Doctor Wang teaches us English." },
+    { cn: "王医生住在学校附近", en: "Doctor Wang lives near the school." },
+    { cn: "王教授昨天没来", en: "Professor Wang did not come yesterday." },
+    { cn: "王教授上周没来", en: "Professor Wang did not come last week." },
+    { cn: "王教授下周会来", en: "Professor Wang will come next week." },
+    { cn: "王教授下个月会来", en: "Professor Wang will come next month." },
+    { cn: "王教授正在讲课", en: "Professor Wang is teaching a class." },
+    { cn: "王教授已经离开了", en: "Professor Wang has already left." },
+    { cn: "王教授喜欢喝茶", en: "Professor Wang likes drinking tea." },
+    { cn: "王教授教我们英语", en: "Professor Wang teaches us English." },
+    { cn: "王教授住在学校附近", en: "Professor Wang lives near the school." },
+    { cn: "王先生昨天没来", en: "Mr. Wang did not come yesterday." },
+    { cn: "王先生上周没来", en: "Mr. Wang did not come last week." },
+    { cn: "王先生下周会来", en: "Mr. Wang will come next week." },
+    { cn: "王先生下个月会来", en: "Mr. Wang will come next month." },
+    { cn: "王先生正在讲课", en: "Mr. Wang is teaching a class." },
+    { cn: "王先生已经离开了", en: "Mr. Wang has already left." },
+    { cn: "王先生喜欢喝茶", en: "Mr. Wang likes drinking tea." },
+    { cn: "王先生教我们英语", en: "Mr. Wang teaches us English." },
+    { cn: "王先生住在学校附近", en: "Mr. Wang lives near the school." },
+    { cn: "王同学昨天没来", en: "Wang did not come yesterday." },
+    { cn: "王同学上周没来", en: "Wang did not come last week." },
+    { cn: "王同学下周会来", en: "Wang will come next week." },
+    { cn: "王同学下个月会来", en: "Wang will come next month." },
+    { cn: "王同学正在讲课", en: "Wang is teaching a class." },
+    { cn: "王同学已经离开了", en: "Wang has already left." },
+    { cn: "王同学喜欢喝茶", en: "Wang likes drinking tea." },
+    { cn: "王同学教我们英语", en: "Wang teaches us English." },
+    { cn: "王同学住在学校附近", en: "Wang lives near the school." },
+    { cn: "王师傅昨天没来", en: "Master Wang did not come yesterday." },
+    { cn: "王师傅上周没来", en: "Master Wang did not come last week." },
+    { cn: "王师傅下周会来", en: "Master Wang will come next week." },
+    { cn: "王师傅下个月会来", en: "Master Wang will come next month." },
+    { cn: "王师傅正在讲课", en: "Master Wang is teaching a class." },
+    { cn: "王师傅已经离开了", en: "Master Wang has already left." },
+    { cn: "王师傅喜欢喝茶", en: "Master Wang likes drinking tea." },
+    { cn: "王师傅教我们英语", en: "Master Wang teaches us English." },
+    { cn: "王师傅住在学校附近", en: "Master Wang lives near the school." },
+    { cn: "王经理昨天没来", en: "Manager Wang did not come yesterday." },
+    { cn: "王经理上周没来", en: "Manager Wang did not come last week." },
+    { cn: "王经理下周会来", en: "Manager Wang will come next week." },
+    { cn: "王经理下个月会来", en: "Manager Wang will come next month." },
+    { cn: "王经理正在讲课", en: "Manager Wang is teaching a class." },
+    { cn: "王经理已经离开了", en: "Manager Wang has already left." },
+    { cn: "王经理喜欢喝茶", en: "Manager Wang likes drinking tea." },
+    { cn: "王经理教我们英语", en: "Manager Wang teaches us English." },
+    { cn: "王经理住在学校附近", en: "Manager Wang lives near the school." },
+    { cn: "王校长昨天没来", en: "Principal Wang did not come yesterday." },
+    { cn: "王校长上周没来", en: "Principal Wang did not come last week." },
+    { cn: "王校长下周会来", en: "Principal Wang will come next week." },
+    { cn: "王校长下个月会来", en: "Principal Wang will come next month." },
+    { cn: "王校长正在讲课", en: "Principal Wang is teaching a class." },
+    { cn: "王校长已经离开了", en: "Principal Wang has already left." },
+    { cn: "王校长喜欢喝茶", en: "Principal Wang likes drinking tea." },
+    { cn: "王校长教我们英语", en: "Principal Wang teaches us English." },
+    { cn: "王校长住在学校附近", en: "Principal Wang lives near the school." },
+    { cn: "王教练昨天没来", en: "Coach Wang did not come yesterday." },
+    { cn: "王教练上周没来", en: "Coach Wang did not come last week." },
+    { cn: "王教练下周会来", en: "Coach Wang will come next week." },
+    { cn: "王教练下个月会来", en: "Coach Wang will come next month." },
+    { cn: "王教练正在讲课", en: "Coach Wang is teaching a class." },
+    { cn: "王教练已经离开了", en: "Coach Wang has already left." },
+    { cn: "王教练喜欢喝茶", en: "Coach Wang likes drinking tea." },
+    { cn: "王教练教我们英语", en: "Coach Wang teaches us English." },
+    { cn: "王教练住在学校附近", en: "Coach Wang lives near the school." },
+    { cn: "李老师昨天没来", en: "Teacher Li did not come yesterday." },
+    { cn: "李老师上周没来", en: "Teacher Li did not come last week." },
+    { cn: "李老师下周会来", en: "Teacher Li will come next week." },
+    { cn: "李老师下个月会来", en: "Teacher Li will come next month." },
+    { cn: "李老师正在讲课", en: "Teacher Li is teaching a class." },
+    { cn: "李老师已经离开了", en: "Teacher Li has already left." },
+    { cn: "李老师喜欢喝茶", en: "Teacher Li likes drinking tea." },
+    { cn: "李老师教我们英语", en: "Teacher Li teaches us English." },
+    { cn: "李老师住在学校附近", en: "Teacher Li lives near the school." },
+    { cn: "李医生昨天没来", en: "Doctor Li did not come yesterday." },
+    { cn: "李医生上周没来", en: "Doctor Li did not come last week." },
+    { cn: "李医生下周会来", en: "Doctor Li will come next week." },
+    { cn: "李医生下个月会来", en: "Doctor Li will come next month." },
+    { cn: "李医生正在讲课", en: "Doctor Li is teaching a class." },
+    { cn: "李医生已经离开了", en: "Doctor Li has already left." },
+    { cn: "李医生喜欢喝茶", en: "Doctor Li likes drinking tea." },
+    { cn: "李医生教我们英语", en: "Doctor Li teaches us English." },
+    { cn: "李医生住在学校附近", en: "Doctor Li lives near the school." },
+    { cn: "李教授昨天没来", en: "Professor Li did not come yesterday." },
+    { cn: "李教授上周没来", en: "Professor Li did not come last week." },
+    { cn: "李教授下周会来", en: "Professor Li will come next week." },
+    { cn: "李教授下个月会来", en: "Professor Li will come next month." },
+    { cn: "李教授正在讲课", en: "Professor Li is teaching a class." },
+    { cn: "李教授已经离开了", en: "Professor Li has already left." },
+    { cn: "李教授喜欢喝茶", en: "Professor Li likes drinking tea." },
+    { cn: "李教授教我们英语", en: "Professor Li teaches us English." },
+    { cn: "李教授住在学校附近", en: "Professor Li lives near the school." },
+    { cn: "李先生昨天没来", en: "Mr. Li did not come yesterday." },
+    { cn: "李先生上周没来", en: "Mr. Li did not come last week." },
+    { cn: "李先生下周会来", en: "Mr. Li will come next week." },
+    { cn: "李先生下个月会来", en: "Mr. Li will come next month." },
+    { cn: "李先生正在讲课", en: "Mr. Li is teaching a class." },
+    { cn: "李先生已经离开了", en: "Mr. Li has already left." },
+    { cn: "李先生喜欢喝茶", en: "Mr. Li likes drinking tea." },
+    { cn: "李先生教我们英语", en: "Mr. Li teaches us English." },
+    { cn: "李先生住在学校附近", en: "Mr. Li lives near the school." },
+    { cn: "李同学昨天没来", en: "Li did not come yesterday." },
+    { cn: "李同学上周没来", en: "Li did not come last week." },
+    { cn: "李同学下周会来", en: "Li will come next week." },
+    { cn: "李同学下个月会来", en: "Li will come next month." },
+    { cn: "李同学正在讲课", en: "Li is teaching a class." },
+    { cn: "李同学已经离开了", en: "Li has already left." },
+    { cn: "李同学喜欢喝茶", en: "Li likes drinking tea." },
+    { cn: "李同学教我们英语", en: "Li teaches us English." },
+    { cn: "李同学住在学校附近", en: "Li lives near the school." },
+    { cn: "李师傅昨天没来", en: "Master Li did not come yesterday." },
+    { cn: "李师傅上周没来", en: "Master Li did not come last week." },
+    { cn: "李师傅下周会来", en: "Master Li will come next week." },
+    { cn: "李师傅下个月会来", en: "Master Li will come next month." },
+    { cn: "李师傅正在讲课", en: "Master Li is teaching a class." },
+    { cn: "李师傅已经离开了", en: "Master Li has already left." },
+    { cn: "李师傅喜欢喝茶", en: "Master Li likes drinking tea." },
+    { cn: "李师傅教我们英语", en: "Master Li teaches us English." },
+    { cn: "李师傅住在学校附近", en: "Master Li lives near the school." },
+    { cn: "李经理昨天没来", en: "Manager Li did not come yesterday." },
+    { cn: "李经理上周没来", en: "Manager Li did not come last week." },
+    { cn: "李经理下周会来", en: "Manager Li will come next week." },
+    { cn: "李经理下个月会来", en: "Manager Li will come next month." },
+    { cn: "李经理正在讲课", en: "Manager Li is teaching a class." },
+    { cn: "李经理已经离开了", en: "Manager Li has already left." },
+    { cn: "李经理喜欢喝茶", en: "Manager Li likes drinking tea." },
+    { cn: "李经理教我们英语", en: "Manager Li teaches us English." },
+    { cn: "李经理住在学校附近", en: "Manager Li lives near the school." },
+    { cn: "李校长昨天没来", en: "Principal Li did not come yesterday." },
+    { cn: "李校长上周没来", en: "Principal Li did not come last week." },
+    { cn: "李校长下周会来", en: "Principal Li will come next week." },
+    { cn: "李校长下个月会来", en: "Principal Li will come next month." },
+    { cn: "李校长正在讲课", en: "Principal Li is teaching a class." },
+    { cn: "李校长已经离开了", en: "Principal Li has already left." },
+    { cn: "李校长喜欢喝茶", en: "Principal Li likes drinking tea." },
+    { cn: "李校长教我们英语", en: "Principal Li teaches us English." },
+    { cn: "李校长住在学校附近", en: "Principal Li lives near the school." },
+    { cn: "李教练昨天没来", en: "Coach Li did not come yesterday." },
+    { cn: "李教练上周没来", en: "Coach Li did not come last week." },
+    { cn: "李教练下周会来", en: "Coach Li will come next week." },
+    { cn: "李教练下个月会来", en: "Coach Li will come next month." },
+    { cn: "李教练正在讲课", en: "Coach Li is teaching a class." },
+    { cn: "李教练已经离开了", en: "Coach Li has already left." },
+    { cn: "李教练喜欢喝茶", en: "Coach Li likes drinking tea." },
+    { cn: "李教练教我们英语", en: "Coach Li teaches us English." },
+    { cn: "李教练住在学校附近", en: "Coach Li lives near the school." },
+    { cn: "张老师昨天没来", en: "Teacher Zhang did not come yesterday." },
+    { cn: "张老师上周没来", en: "Teacher Zhang did not come last week." },
+    { cn: "张老师下周会来", en: "Teacher Zhang will come next week." },
+    { cn: "张老师下个月会来", en: "Teacher Zhang will come next month." },
+    { cn: "张老师正在讲课", en: "Teacher Zhang is teaching a class." },
+    { cn: "张老师已经离开了", en: "Teacher Zhang has already left." },
+    { cn: "张老师喜欢喝茶", en: "Teacher Zhang likes drinking tea." },
+    { cn: "张老师教我们英语", en: "Teacher Zhang teaches us English." },
+    { cn: "张老师住在学校附近", en: "Teacher Zhang lives near the school." },
+    { cn: "张医生昨天没来", en: "Doctor Zhang did not come yesterday." },
+    { cn: "张医生上周没来", en: "Doctor Zhang did not come last week." },
+    { cn: "张医生下周会来", en: "Doctor Zhang will come next week." },
+    { cn: "张医生下个月会来", en: "Doctor Zhang will come next month." },
+    { cn: "张医生正在讲课", en: "Doctor Zhang is teaching a class." },
+    { cn: "张医生已经离开了", en: "Doctor Zhang has already left." },
+    { cn: "张医生喜欢喝茶", en: "Doctor Zhang likes drinking tea." },
+    { cn: "张医生教我们英语", en: "Doctor Zhang teaches us English." },
+    { cn: "张医生住在学校附近", en: "Doctor Zhang lives near the school." },
+    { cn: "张教授昨天没来", en: "Professor Zhang did not come yesterday." },
+    { cn: "张教授上周没来", en: "Professor Zhang did not come last week." },
+    { cn: "张教授下周会来", en: "Professor Zhang will come next week." },
+    { cn: "张教授下个月会来", en: "Professor Zhang will come next month." },
+    { cn: "张教授正在讲课", en: "Professor Zhang is teaching a class." },
+    { cn: "张教授已经离开了", en: "Professor Zhang has already left." },
+    { cn: "张教授喜欢喝茶", en: "Professor Zhang likes drinking tea." },
+    { cn: "张教授教我们英语", en: "Professor Zhang teaches us English." },
+    { cn: "张教授住在学校附近", en: "Professor Zhang lives near the school." },
+    { cn: "张先生昨天没来", en: "Mr. Zhang did not come yesterday." },
+    { cn: "张先生上周没来", en: "Mr. Zhang did not come last week." },
+    { cn: "张先生下周会来", en: "Mr. Zhang will come next week." },
+    { cn: "张先生下个月会来", en: "Mr. Zhang will come next month." },
+    { cn: "张先生正在讲课", en: "Mr. Zhang is teaching a class." },
+    { cn: "张先生已经离开了", en: "Mr. Zhang has already left." },
+    { cn: "张先生喜欢喝茶", en: "Mr. Zhang likes drinking tea." },
+    { cn: "张先生教我们英语", en: "Mr. Zhang teaches us English." },
+    { cn: "张先生住在学校附近", en: "Mr. Zhang lives near the school." },
+    { cn: "张同学昨天没来", en: "Zhang did not come yesterday." },
+    { cn: "张同学上周没来", en: "Zhang did not come last week." },
+    { cn: "张同学下周会来", en: "Zhang will come next week." },
+    { cn: "张同学下个月会来", en: "Zhang will come next month." },
+    { cn: "张同学正在讲课", en: "Zhang is teaching a class." },
+    { cn: "张同学已经离开了", en: "Zhang has already left." },
+    { cn: "张同学喜欢喝茶", en: "Zhang likes drinking tea." },
+    { cn: "张同学教我们英语", en: "Zhang teaches us English." },
+    { cn: "张同学住在学校附近", en: "Zhang lives near the school." },
+    { cn: "张师傅昨天没来", en: "Master Zhang did not come yesterday." },
+    { cn: "张师傅上周没来", en: "Master Zhang did not come last week." },
+    { cn: "张师傅下周会来", en: "Master Zhang will come next week." },
+    { cn: "张师傅下个月会来", en: "Master Zhang will come next month." },
+    { cn: "张师傅正在讲课", en: "Master Zhang is teaching a class." },
+    { cn: "张师傅已经离开了", en: "Master Zhang has already left." },
+    { cn: "张师傅喜欢喝茶", en: "Master Zhang likes drinking tea." },
+    { cn: "张师傅教我们英语", en: "Master Zhang teaches us English." },
+    { cn: "张师傅住在学校附近", en: "Master Zhang lives near the school." },
+    { cn: "张经理昨天没来", en: "Manager Zhang did not come yesterday." },
+    { cn: "张经理上周没来", en: "Manager Zhang did not come last week." },
+    { cn: "张经理下周会来", en: "Manager Zhang will come next week." },
+    { cn: "张经理下个月会来", en: "Manager Zhang will come next month." },
+    { cn: "张经理正在讲课", en: "Manager Zhang is teaching a class." },
+    { cn: "张经理已经离开了", en: "Manager Zhang has already left." },
+    { cn: "张经理喜欢喝茶", en: "Manager Zhang likes drinking tea." },
+    { cn: "张经理教我们英语", en: "Manager Zhang teaches us English." },
+    { cn: "张经理住在学校附近", en: "Manager Zhang lives near the school." },
+    { cn: "张校长昨天没来", en: "Principal Zhang did not come yesterday." },
+    { cn: "张校长上周没来", en: "Principal Zhang did not come last week." },
+    { cn: "张校长下周会来", en: "Principal Zhang will come next week." },
+    { cn: "张校长下个月会来", en: "Principal Zhang will come next month." },
+    { cn: "张校长正在讲课", en: "Principal Zhang is teaching a class." },
+    { cn: "张校长已经离开了", en: "Principal Zhang has already left." },
+    { cn: "张校长喜欢喝茶", en: "Principal Zhang likes drinking tea." },
+    { cn: "张校长教我们英语", en: "Principal Zhang teaches us English." },
+    { cn: "张校长住在学校附近", en: "Principal Zhang lives near the school." },
+    { cn: "张教练昨天没来", en: "Coach Zhang did not come yesterday." },
+    { cn: "张教练上周没来", en: "Coach Zhang did not come last week." },
+    { cn: "张教练下周会来", en: "Coach Zhang will come next week." },
+    { cn: "张教练下个月会来", en: "Coach Zhang will come next month." },
+    { cn: "张教练正在讲课", en: "Coach Zhang is teaching a class." },
+    { cn: "张教练已经离开了", en: "Coach Zhang has already left." },
+    { cn: "张教练喜欢喝茶", en: "Coach Zhang likes drinking tea." },
+    { cn: "张教练教我们英语", en: "Coach Zhang teaches us English." },
+    { cn: "张教练住在学校附近", en: "Coach Zhang lives near the school." },
+    { cn: "陈老师昨天没来", en: "Teacher Chen did not come yesterday." },
+    { cn: "陈老师上周没来", en: "Teacher Chen did not come last week." },
+    { cn: "陈老师下周会来", en: "Teacher Chen will come next week." },
+    { cn: "陈老师下个月会来", en: "Teacher Chen will come next month." },
+    { cn: "陈老师正在讲课", en: "Teacher Chen is teaching a class." },
+    { cn: "陈老师已经离开了", en: "Teacher Chen has already left." },
+    { cn: "陈老师喜欢喝茶", en: "Teacher Chen likes drinking tea." },
+    { cn: "陈老师教我们英语", en: "Teacher Chen teaches us English." },
+    { cn: "陈老师住在学校附近", en: "Teacher Chen lives near the school." },
+    { cn: "陈医生昨天没来", en: "Doctor Chen did not come yesterday." },
+    { cn: "陈医生上周没来", en: "Doctor Chen did not come last week." },
+    { cn: "陈医生下周会来", en: "Doctor Chen will come next week." },
+    { cn: "陈医生下个月会来", en: "Doctor Chen will come next month." },
+    { cn: "陈医生正在讲课", en: "Doctor Chen is teaching a class." },
+    { cn: "陈医生已经离开了", en: "Doctor Chen has already left." },
+    { cn: "陈医生喜欢喝茶", en: "Doctor Chen likes drinking tea." },
+    { cn: "陈医生教我们英语", en: "Doctor Chen teaches us English." },
+    { cn: "陈医生住在学校附近", en: "Doctor Chen lives near the school." },
+    { cn: "陈教授昨天没来", en: "Professor Chen did not come yesterday." },
+    { cn: "陈教授上周没来", en: "Professor Chen did not come last week." },
+    { cn: "陈教授下周会来", en: "Professor Chen will come next week." },
+    { cn: "陈教授下个月会来", en: "Professor Chen will come next month." },
+    { cn: "陈教授正在讲课", en: "Professor Chen is teaching a class." },
+    { cn: "陈教授已经离开了", en: "Professor Chen has already left." },
+    { cn: "陈教授喜欢喝茶", en: "Professor Chen likes drinking tea." },
+    { cn: "陈教授教我们英语", en: "Professor Chen teaches us English." },
+    { cn: "陈教授住在学校附近", en: "Professor Chen lives near the school." },
+    { cn: "陈先生昨天没来", en: "Mr. Chen did not come yesterday." },
+    { cn: "陈先生上周没来", en: "Mr. Chen did not come last week." },
+    { cn: "陈先生下周会来", en: "Mr. Chen will come next week." },
+    { cn: "陈先生下个月会来", en: "Mr. Chen will come next month." },
+    { cn: "陈先生正在讲课", en: "Mr. Chen is teaching a class." },
+    { cn: "陈先生已经离开了", en: "Mr. Chen has already left." },
+    { cn: "陈先生喜欢喝茶", en: "Mr. Chen likes drinking tea." },
+    { cn: "陈先生教我们英语", en: "Mr. Chen teaches us English." },
+    { cn: "陈先生住在学校附近", en: "Mr. Chen lives near the school." },
+    { cn: "陈同学昨天没来", en: "Chen did not come yesterday." },
+    { cn: "陈同学上周没来", en: "Chen did not come last week." },
+    { cn: "陈同学下周会来", en: "Chen will come next week." },
+    { cn: "陈同学下个月会来", en: "Chen will come next month." },
+    { cn: "陈同学正在讲课", en: "Chen is teaching a class." },
+    { cn: "陈同学已经离开了", en: "Chen has already left." },
+    { cn: "陈同学喜欢喝茶", en: "Chen likes drinking tea." },
+    { cn: "陈同学教我们英语", en: "Chen teaches us English." },
+    { cn: "陈同学住在学校附近", en: "Chen lives near the school." },
+    { cn: "陈师傅昨天没来", en: "Master Chen did not come yesterday." },
+    { cn: "陈师傅上周没来", en: "Master Chen did not come last week." },
+    { cn: "陈师傅下周会来", en: "Master Chen will come next week." },
+    { cn: "陈师傅下个月会来", en: "Master Chen will come next month." },
+    { cn: "陈师傅正在讲课", en: "Master Chen is teaching a class." },
+    { cn: "陈师傅已经离开了", en: "Master Chen has already left." },
+    { cn: "陈师傅喜欢喝茶", en: "Master Chen likes drinking tea." },
+    { cn: "陈师傅教我们英语", en: "Master Chen teaches us English." },
+    { cn: "陈师傅住在学校附近", en: "Master Chen lives near the school." },
+    { cn: "陈经理昨天没来", en: "Manager Chen did not come yesterday." },
+    { cn: "陈经理上周没来", en: "Manager Chen did not come last week." },
+    { cn: "陈经理下周会来", en: "Manager Chen will come next week." },
+    { cn: "陈经理下个月会来", en: "Manager Chen will come next month." },
+    { cn: "陈经理正在讲课", en: "Manager Chen is teaching a class." },
+    { cn: "陈经理已经离开了", en: "Manager Chen has already left." },
+    { cn: "陈经理喜欢喝茶", en: "Manager Chen likes drinking tea." },
+    { cn: "陈经理教我们英语", en: "Manager Chen teaches us English." },
+    { cn: "陈经理住在学校附近", en: "Manager Chen lives near the school." },
+    { cn: "陈校长昨天没来", en: "Principal Chen did not come yesterday." },
+    { cn: "陈校长上周没来", en: "Principal Chen did not come last week." },
+    { cn: "陈校长下周会来", en: "Principal Chen will come next week." },
+    { cn: "陈校长下个月会来", en: "Principal Chen will come next month." },
+    { cn: "陈校长正在讲课", en: "Principal Chen is teaching a class." },
+    { cn: "陈校长已经离开了", en: "Principal Chen has already left." },
+    { cn: "陈校长喜欢喝茶", en: "Principal Chen likes drinking tea." },
+    { cn: "陈校长教我们英语", en: "Principal Chen teaches us English." },
+    { cn: "陈校长住在学校附近", en: "Principal Chen lives near the school." },
+    { cn: "陈教练昨天没来", en: "Coach Chen did not come yesterday." },
+    { cn: "陈教练上周没来", en: "Coach Chen did not come last week." },
+    { cn: "陈教练下周会来", en: "Coach Chen will come next week." },
+    { cn: "陈教练下个月会来", en: "Coach Chen will come next month." },
+    { cn: "陈教练正在讲课", en: "Coach Chen is teaching a class." },
+    { cn: "陈教练已经离开了", en: "Coach Chen has already left." },
+    { cn: "陈教练喜欢喝茶", en: "Coach Chen likes drinking tea." },
+    { cn: "陈教练教我们英语", en: "Coach Chen teaches us English." },
+    { cn: "陈教练住在学校附近", en: "Coach Chen lives near the school." },
+    { cn: "刘老师昨天没来", en: "Teacher Liu did not come yesterday." },
+    { cn: "刘老师上周没来", en: "Teacher Liu did not come last week." },
+    { cn: "刘老师下周会来", en: "Teacher Liu will come next week." },
+    { cn: "刘老师下个月会来", en: "Teacher Liu will come next month." },
+    { cn: "刘老师正在讲课", en: "Teacher Liu is teaching a class." },
+    { cn: "刘老师已经离开了", en: "Teacher Liu has already left." },
+    { cn: "刘老师喜欢喝茶", en: "Teacher Liu likes drinking tea." },
+    { cn: "刘老师教我们英语", en: "Teacher Liu teaches us English." },
+    { cn: "刘老师住在学校附近", en: "Teacher Liu lives near the school." },
+    { cn: "刘医生昨天没来", en: "Doctor Liu did not come yesterday." },
+    { cn: "刘医生上周没来", en: "Doctor Liu did not come last week." },
+    { cn: "刘医生下周会来", en: "Doctor Liu will come next week." },
+    { cn: "刘医生下个月会来", en: "Doctor Liu will come next month." },
+    { cn: "刘医生正在讲课", en: "Doctor Liu is teaching a class." },
+    { cn: "刘医生已经离开了", en: "Doctor Liu has already left." },
+    { cn: "刘医生喜欢喝茶", en: "Doctor Liu likes drinking tea." },
+    { cn: "刘医生教我们英语", en: "Doctor Liu teaches us English." },
+    { cn: "刘医生住在学校附近", en: "Doctor Liu lives near the school." },
+    { cn: "刘教授昨天没来", en: "Professor Liu did not come yesterday." },
+    { cn: "刘教授上周没来", en: "Professor Liu did not come last week." },
+    { cn: "刘教授下周会来", en: "Professor Liu will come next week." },
+    { cn: "刘教授下个月会来", en: "Professor Liu will come next month." },
+    { cn: "刘教授正在讲课", en: "Professor Liu is teaching a class." },
+    { cn: "刘教授已经离开了", en: "Professor Liu has already left." },
+    { cn: "刘教授喜欢喝茶", en: "Professor Liu likes drinking tea." },
+    { cn: "刘教授教我们英语", en: "Professor Liu teaches us English." },
+    { cn: "刘教授住在学校附近", en: "Professor Liu lives near the school." },
+    { cn: "刘先生昨天没来", en: "Mr. Liu did not come yesterday." },
+    { cn: "刘先生上周没来", en: "Mr. Liu did not come last week." },
+    { cn: "刘先生下周会来", en: "Mr. Liu will come next week." },
+    { cn: "刘先生下个月会来", en: "Mr. Liu will come next month." },
+    { cn: "刘先生正在讲课", en: "Mr. Liu is teaching a class." },
+    { cn: "刘先生已经离开了", en: "Mr. Liu has already left." },
+    { cn: "刘先生喜欢喝茶", en: "Mr. Liu likes drinking tea." },
+    { cn: "刘先生教我们英语", en: "Mr. Liu teaches us English." },
+    { cn: "刘先生住在学校附近", en: "Mr. Liu lives near the school." },
+    { cn: "刘同学昨天没来", en: "Liu did not come yesterday." },
+    { cn: "刘同学上周没来", en: "Liu did not come last week." },
+    { cn: "刘同学下周会来", en: "Liu will come next week." },
+    { cn: "刘同学下个月会来", en: "Liu will come next month." },
+    { cn: "刘同学正在讲课", en: "Liu is teaching a class." },
+    { cn: "刘同学已经离开了", en: "Liu has already left." },
+    { cn: "刘同学喜欢喝茶", en: "Liu likes drinking tea." },
+    { cn: "刘同学教我们英语", en: "Liu teaches us English." },
+    { cn: "刘同学住在学校附近", en: "Liu lives near the school." },
+    { cn: "刘师傅昨天没来", en: "Master Liu did not come yesterday." },
+    { cn: "刘师傅上周没来", en: "Master Liu did not come last week." },
+    { cn: "刘师傅下周会来", en: "Master Liu will come next week." },
+    { cn: "刘师傅下个月会来", en: "Master Liu will come next month." },
+    { cn: "刘师傅正在讲课", en: "Master Liu is teaching a class." },
+    { cn: "刘师傅已经离开了", en: "Master Liu has already left." },
+    { cn: "刘师傅喜欢喝茶", en: "Master Liu likes drinking tea." },
+    { cn: "刘师傅教我们英语", en: "Master Liu teaches us English." },
+    { cn: "刘师傅住在学校附近", en: "Master Liu lives near the school." },
+    { cn: "刘经理昨天没来", en: "Manager Liu did not come yesterday." },
+    { cn: "刘经理上周没来", en: "Manager Liu did not come last week." },
+    { cn: "刘经理下周会来", en: "Manager Liu will come next week." },
+    { cn: "刘经理下个月会来", en: "Manager Liu will come next month." },
+    { cn: "刘经理正在讲课", en: "Manager Liu is teaching a class." },
+    { cn: "刘经理已经离开了", en: "Manager Liu has already left." },
+    { cn: "刘经理喜欢喝茶", en: "Manager Liu likes drinking tea." },
+    { cn: "刘经理教我们英语", en: "Manager Liu teaches us English." },
+    { cn: "刘经理住在学校附近", en: "Manager Liu lives near the school." },
+    { cn: "刘校长昨天没来", en: "Principal Liu did not come yesterday." },
+    { cn: "刘校长上周没来", en: "Principal Liu did not come last week." },
+    { cn: "刘校长下周会来", en: "Principal Liu will come next week." },
+    { cn: "刘校长下个月会来", en: "Principal Liu will come next month." },
+    { cn: "刘校长正在讲课", en: "Principal Liu is teaching a class." },
+    { cn: "刘校长已经离开了", en: "Principal Liu has already left." },
+    { cn: "刘校长喜欢喝茶", en: "Principal Liu likes drinking tea." },
+    { cn: "刘校长教我们英语", en: "Principal Liu teaches us English." },
+    { cn: "刘校长住在学校附近", en: "Principal Liu lives near the school." },
+    { cn: "刘教练昨天没来", en: "Coach Liu did not come yesterday." },
+    { cn: "刘教练上周没来", en: "Coach Liu did not come last week." },
+    { cn: "刘教练下周会来", en: "Coach Liu will come next week." },
+    { cn: "刘教练下个月会来", en: "Coach Liu will come next month." },
+    { cn: "刘教练正在讲课", en: "Coach Liu is teaching a class." },
+    { cn: "刘教练已经离开了", en: "Coach Liu has already left." },
+    { cn: "刘教练喜欢喝茶", en: "Coach Liu likes drinking tea." },
+    { cn: "刘教练教我们英语", en: "Coach Liu teaches us English." },
+    { cn: "刘教练住在学校附近", en: "Coach Liu lives near the school." },
+    { cn: "赵老师昨天没来", en: "Teacher Zhao did not come yesterday." },
+    { cn: "赵老师上周没来", en: "Teacher Zhao did not come last week." },
+    { cn: "赵老师下周会来", en: "Teacher Zhao will come next week." },
+    { cn: "赵老师下个月会来", en: "Teacher Zhao will come next month." },
+    { cn: "赵老师正在讲课", en: "Teacher Zhao is teaching a class." },
+    { cn: "赵老师已经离开了", en: "Teacher Zhao has already left." },
+    { cn: "赵老师喜欢喝茶", en: "Teacher Zhao likes drinking tea." },
+    { cn: "赵老师教我们英语", en: "Teacher Zhao teaches us English." },
+    { cn: "赵老师住在学校附近", en: "Teacher Zhao lives near the school." },
+    { cn: "赵医生昨天没来", en: "Doctor Zhao did not come yesterday." },
+    { cn: "赵医生上周没来", en: "Doctor Zhao did not come last week." },
+    { cn: "赵医生下周会来", en: "Doctor Zhao will come next week." },
+    { cn: "赵医生下个月会来", en: "Doctor Zhao will come next month." },
+    { cn: "赵医生正在讲课", en: "Doctor Zhao is teaching a class." },
+    { cn: "赵医生已经离开了", en: "Doctor Zhao has already left." },
+    { cn: "赵医生喜欢喝茶", en: "Doctor Zhao likes drinking tea." },
+    { cn: "赵医生教我们英语", en: "Doctor Zhao teaches us English." },
+    { cn: "赵医生住在学校附近", en: "Doctor Zhao lives near the school." },
+    { cn: "赵教授昨天没来", en: "Professor Zhao did not come yesterday." },
+    { cn: "赵教授上周没来", en: "Professor Zhao did not come last week." },
+    { cn: "赵教授下周会来", en: "Professor Zhao will come next week." },
+    { cn: "赵教授下个月会来", en: "Professor Zhao will come next month." },
+    { cn: "赵教授正在讲课", en: "Professor Zhao is teaching a class." },
+    { cn: "赵教授已经离开了", en: "Professor Zhao has already left." },
+    { cn: "赵教授喜欢喝茶", en: "Professor Zhao likes drinking tea." },
+    { cn: "赵教授教我们英语", en: "Professor Zhao teaches us English." },
+    { cn: "赵教授住在学校附近", en: "Professor Zhao lives near the school." },
+    { cn: "赵先生昨天没来", en: "Mr. Zhao did not come yesterday." },
+    { cn: "赵先生上周没来", en: "Mr. Zhao did not come last week." },
+    { cn: "赵先生下周会来", en: "Mr. Zhao will come next week." },
+    { cn: "赵先生下个月会来", en: "Mr. Zhao will come next month." },
+    { cn: "赵先生正在讲课", en: "Mr. Zhao is teaching a class." },
+    { cn: "赵先生已经离开了", en: "Mr. Zhao has already left." },
+    { cn: "赵先生喜欢喝茶", en: "Mr. Zhao likes drinking tea." },
+    { cn: "赵先生教我们英语", en: "Mr. Zhao teaches us English." },
+    { cn: "赵先生住在学校附近", en: "Mr. Zhao lives near the school." },
+    { cn: "赵同学昨天没来", en: "Zhao did not come yesterday." },
+    { cn: "赵同学上周没来", en: "Zhao did not come last week." },
+    { cn: "赵同学下周会来", en: "Zhao will come next week." },
+    { cn: "赵同学下个月会来", en: "Zhao will come next month." },
+    { cn: "赵同学正在讲课", en: "Zhao is teaching a class." },
+    { cn: "赵同学已经离开了", en: "Zhao has already left." },
+    { cn: "赵同学喜欢喝茶", en: "Zhao likes drinking tea." },
+    { cn: "赵同学教我们英语", en: "Zhao teaches us English." },
+    { cn: "赵同学住在学校附近", en: "Zhao lives near the school." },
+    { cn: "赵师傅昨天没来", en: "Master Zhao did not come yesterday." },
+    { cn: "赵师傅上周没来", en: "Master Zhao did not come last week." },
+    { cn: "赵师傅下周会来", en: "Master Zhao will come next week." },
+    { cn: "赵师傅下个月会来", en: "Master Zhao will come next month." },
+    { cn: "赵师傅正在讲课", en: "Master Zhao is teaching a class." },
+    { cn: "赵师傅已经离开了", en: "Master Zhao has already left." },
+    { cn: "赵师傅喜欢喝茶", en: "Master Zhao likes drinking tea." },
+    { cn: "赵师傅教我们英语", en: "Master Zhao teaches us English." },
+    { cn: "赵师傅住在学校附近", en: "Master Zhao lives near the school." },
+    { cn: "赵经理昨天没来", en: "Manager Zhao did not come yesterday." },
+    { cn: "赵经理上周没来", en: "Manager Zhao did not come last week." },
+    { cn: "赵经理下周会来", en: "Manager Zhao will come next week." },
+    { cn: "赵经理下个月会来", en: "Manager Zhao will come next month." },
+    { cn: "赵经理正在讲课", en: "Manager Zhao is teaching a class." },
+    { cn: "赵经理已经离开了", en: "Manager Zhao has already left." },
+    { cn: "赵经理喜欢喝茶", en: "Manager Zhao likes drinking tea." },
+    { cn: "赵经理教我们英语", en: "Manager Zhao teaches us English." },
+    { cn: "赵经理住在学校附近", en: "Manager Zhao lives near the school." },
+    { cn: "赵校长昨天没来", en: "Principal Zhao did not come yesterday." },
+    { cn: "赵校长上周没来", en: "Principal Zhao did not come last week." },
+    { cn: "赵校长下周会来", en: "Principal Zhao will come next week." },
+    { cn: "赵校长下个月会来", en: "Principal Zhao will come next month." },
+    { cn: "赵校长正在讲课", en: "Principal Zhao is teaching a class." },
+    { cn: "赵校长已经离开了", en: "Principal Zhao has already left." },
+    { cn: "赵校长喜欢喝茶", en: "Principal Zhao likes drinking tea." },
+    { cn: "赵校长教我们英语", en: "Principal Zhao teaches us English." },
+    { cn: "赵校长住在学校附近", en: "Principal Zhao lives near the school." },
+    { cn: "赵教练昨天没来", en: "Coach Zhao did not come yesterday." },
+    { cn: "赵教练上周没来", en: "Coach Zhao did not come last week." },
+    { cn: "赵教练下周会来", en: "Coach Zhao will come next week." },
+    { cn: "赵教练下个月会来", en: "Coach Zhao will come next month." },
+    { cn: "赵教练正在讲课", en: "Coach Zhao is teaching a class." },
+    { cn: "赵教练已经离开了", en: "Coach Zhao has already left." },
+    { cn: "赵教练喜欢喝茶", en: "Coach Zhao likes drinking tea." },
+    { cn: "赵教练教我们英语", en: "Coach Zhao teaches us English." },
+    { cn: "赵教练住在学校附近", en: "Coach Zhao lives near the school." },
+    { cn: "杨老师昨天没来", en: "Teacher Yang did not come yesterday." },
+    { cn: "杨老师上周没来", en: "Teacher Yang did not come last week." },
+    { cn: "杨老师下周会来", en: "Teacher Yang will come next week." },
+    { cn: "杨老师下个月会来", en: "Teacher Yang will come next month." },
+    { cn: "杨老师正在讲课", en: "Teacher Yang is teaching a class." },
+    { cn: "杨老师已经离开了", en: "Teacher Yang has already left." },
+    { cn: "杨老师喜欢喝茶", en: "Teacher Yang likes drinking tea." },
+    { cn: "杨老师教我们英语", en: "Teacher Yang teaches us English." },
+    { cn: "杨老师住在学校附近", en: "Teacher Yang lives near the school." },
+    { cn: "杨医生昨天没来", en: "Doctor Yang did not come yesterday." },
+    { cn: "杨医生上周没来", en: "Doctor Yang did not come last week." },
+    { cn: "杨医生下周会来", en: "Doctor Yang will come next week." },
+    { cn: "杨医生下个月会来", en: "Doctor Yang will come next month." },
+    { cn: "杨医生正在讲课", en: "Doctor Yang is teaching a class." },
+    { cn: "杨医生已经离开了", en: "Doctor Yang has already left." },
+    { cn: "杨医生喜欢喝茶", en: "Doctor Yang likes drinking tea." },
+    { cn: "杨医生教我们英语", en: "Doctor Yang teaches us English." },
+    { cn: "杨医生住在学校附近", en: "Doctor Yang lives near the school." },
+    { cn: "杨教授昨天没来", en: "Professor Yang did not come yesterday." },
+    { cn: "杨教授上周没来", en: "Professor Yang did not come last week." },
+    { cn: "杨教授下周会来", en: "Professor Yang will come next week." },
+    { cn: "杨教授下个月会来", en: "Professor Yang will come next month." },
+    { cn: "杨教授正在讲课", en: "Professor Yang is teaching a class." },
+    { cn: "杨教授已经离开了", en: "Professor Yang has already left." },
+    { cn: "杨教授喜欢喝茶", en: "Professor Yang likes drinking tea." },
+    { cn: "杨教授教我们英语", en: "Professor Yang teaches us English." },
+    { cn: "杨教授住在学校附近", en: "Professor Yang lives near the school." },
+    { cn: "杨先生昨天没来", en: "Mr. Yang did not come yesterday." },
+    { cn: "杨先生上周没来", en: "Mr. Yang did not come last week." },
+    { cn: "杨先生下周会来", en: "Mr. Yang will come next week." },
+    { cn: "杨先生下个月会来", en: "Mr. Yang will come next month." },
+    { cn: "杨先生正在讲课", en: "Mr. Yang is teaching a class." },
+    { cn: "杨先生已经离开了", en: "Mr. Yang has already left." },
+    { cn: "杨先生喜欢喝茶", en: "Mr. Yang likes drinking tea." },
+    { cn: "杨先生教我们英语", en: "Mr. Yang teaches us English." },
+    { cn: "杨先生住在学校附近", en: "Mr. Yang lives near the school." },
+    { cn: "杨同学昨天没来", en: "Yang did not come yesterday." },
+    { cn: "杨同学上周没来", en: "Yang did not come last week." },
+    { cn: "杨同学下周会来", en: "Yang will come next week." },
+    { cn: "杨同学下个月会来", en: "Yang will come next month." },
+    { cn: "杨同学正在讲课", en: "Yang is teaching a class." },
+    { cn: "杨同学已经离开了", en: "Yang has already left." },
+    { cn: "杨同学喜欢喝茶", en: "Yang likes drinking tea." },
+    { cn: "杨同学教我们英语", en: "Yang teaches us English." },
+    { cn: "杨同学住在学校附近", en: "Yang lives near the school." },
+    { cn: "杨师傅昨天没来", en: "Master Yang did not come yesterday." },
+    { cn: "杨师傅上周没来", en: "Master Yang did not come last week." },
+    { cn: "杨师傅下周会来", en: "Master Yang will come next week." },
+    { cn: "杨师傅下个月会来", en: "Master Yang will come next month." },
+    { cn: "杨师傅正在讲课", en: "Master Yang is teaching a class." },
+    { cn: "杨师傅已经离开了", en: "Master Yang has already left." },
+    { cn: "杨师傅喜欢喝茶", en: "Master Yang likes drinking tea." },
+    { cn: "杨师傅教我们英语", en: "Master Yang teaches us English." },
+    { cn: "杨师傅住在学校附近", en: "Master Yang lives near the school." },
+    { cn: "杨经理昨天没来", en: "Manager Yang did not come yesterday." },
+    { cn: "杨经理上周没来", en: "Manager Yang did not come last week." },
+    { cn: "杨经理下周会来", en: "Manager Yang will come next week." },
+    { cn: "杨经理下个月会来", en: "Manager Yang will come next month." },
+    { cn: "杨经理正在讲课", en: "Manager Yang is teaching a class." },
+    { cn: "杨经理已经离开了", en: "Manager Yang has already left." },
+    { cn: "杨经理喜欢喝茶", en: "Manager Yang likes drinking tea." },
+    { cn: "杨经理教我们英语", en: "Manager Yang teaches us English." },
+    { cn: "杨经理住在学校附近", en: "Manager Yang lives near the school." },
+    { cn: "杨校长昨天没来", en: "Principal Yang did not come yesterday." },
+    { cn: "杨校长上周没来", en: "Principal Yang did not come last week." },
+    { cn: "杨校长下周会来", en: "Principal Yang will come next week." },
+    { cn: "杨校长下个月会来", en: "Principal Yang will come next month." },
+    { cn: "杨校长正在讲课", en: "Principal Yang is teaching a class." },
+    { cn: "杨校长已经离开了", en: "Principal Yang has already left." },
+    { cn: "杨校长喜欢喝茶", en: "Principal Yang likes drinking tea." },
+    { cn: "杨校长教我们英语", en: "Principal Yang teaches us English." },
+    { cn: "杨校长住在学校附近", en: "Principal Yang lives near the school." },
+    { cn: "杨教练昨天没来", en: "Coach Yang did not come yesterday." },
+    { cn: "杨教练上周没来", en: "Coach Yang did not come last week." },
+    { cn: "杨教练下周会来", en: "Coach Yang will come next week." },
+    { cn: "杨教练下个月会来", en: "Coach Yang will come next month." },
+    { cn: "杨教练正在讲课", en: "Coach Yang is teaching a class." },
+    { cn: "杨教练已经离开了", en: "Coach Yang has already left." },
+    { cn: "杨教练喜欢喝茶", en: "Coach Yang likes drinking tea." },
+    { cn: "杨教练教我们英语", en: "Coach Yang teaches us English." },
+    { cn: "杨教练住在学校附近", en: "Coach Yang lives near the school." },
+    { cn: "周老师昨天没来", en: "Teacher Zhou did not come yesterday." },
+    { cn: "周老师上周没来", en: "Teacher Zhou did not come last week." },
+    { cn: "周老师下周会来", en: "Teacher Zhou will come next week." },
+    { cn: "周老师下个月会来", en: "Teacher Zhou will come next month." },
+    { cn: "周老师正在讲课", en: "Teacher Zhou is teaching a class." },
+    { cn: "周老师已经离开了", en: "Teacher Zhou has already left." },
+    { cn: "周老师喜欢喝茶", en: "Teacher Zhou likes drinking tea." },
+    { cn: "周老师教我们英语", en: "Teacher Zhou teaches us English." },
+    { cn: "周老师住在学校附近", en: "Teacher Zhou lives near the school." },
+    { cn: "周医生昨天没来", en: "Doctor Zhou did not come yesterday." },
+    { cn: "周医生上周没来", en: "Doctor Zhou did not come last week." },
+    { cn: "周医生下周会来", en: "Doctor Zhou will come next week." },
+    { cn: "周医生下个月会来", en: "Doctor Zhou will come next month." },
+    { cn: "周医生正在讲课", en: "Doctor Zhou is teaching a class." },
+    { cn: "周医生已经离开了", en: "Doctor Zhou has already left." },
+    { cn: "周医生喜欢喝茶", en: "Doctor Zhou likes drinking tea." },
+    { cn: "周医生教我们英语", en: "Doctor Zhou teaches us English." },
+    { cn: "周医生住在学校附近", en: "Doctor Zhou lives near the school." },
+    { cn: "周教授昨天没来", en: "Professor Zhou did not come yesterday." },
+    { cn: "周教授上周没来", en: "Professor Zhou did not come last week." },
+    { cn: "周教授下周会来", en: "Professor Zhou will come next week." },
+    { cn: "周教授下个月会来", en: "Professor Zhou will come next month." },
+    { cn: "周教授正在讲课", en: "Professor Zhou is teaching a class." },
+    { cn: "周教授已经离开了", en: "Professor Zhou has already left." },
+    { cn: "周教授喜欢喝茶", en: "Professor Zhou likes drinking tea." },
+    { cn: "周教授教我们英语", en: "Professor Zhou teaches us English." },
+    { cn: "周教授住在学校附近", en: "Professor Zhou lives near the school." },
+    { cn: "周先生昨天没来", en: "Mr. Zhou did not come yesterday." },
+    { cn: "周先生上周没来", en: "Mr. Zhou did not come last week." },
+    { cn: "周先生下周会来", en: "Mr. Zhou will come next week." },
+    { cn: "周先生下个月会来", en: "Mr. Zhou will come next month." },
+    { cn: "周先生正在讲课", en: "Mr. Zhou is teaching a class." },
+    { cn: "周先生已经离开了", en: "Mr. Zhou has already left." },
+    { cn: "周先生喜欢喝茶", en: "Mr. Zhou likes drinking tea." },
+    { cn: "周先生教我们英语", en: "Mr. Zhou teaches us English." },
+    { cn: "周先生住在学校附近", en: "Mr. Zhou lives near the school." },
+    { cn: "周同学昨天没来", en: "Zhou did not come yesterday." },
+    { cn: "周同学上周没来", en: "Zhou did not come last week." },
+    { cn: "周同学下周会来", en: "Zhou will come next week." },
+    { cn: "周同学下个月会来", en: "Zhou will come next month." },
+    { cn: "周同学正在讲课", en: "Zhou is teaching a class." },
+    { cn: "周同学已经离开了", en: "Zhou has already left." },
+    { cn: "周同学喜欢喝茶", en: "Zhou likes drinking tea." },
+    { cn: "周同学教我们英语", en: "Zhou teaches us English." },
+    { cn: "周同学住在学校附近", en: "Zhou lives near the school." },
+    { cn: "周师傅昨天没来", en: "Master Zhou did not come yesterday." },
+    { cn: "周师傅上周没来", en: "Master Zhou did not come last week." },
+    { cn: "周师傅下周会来", en: "Master Zhou will come next week." },
+    { cn: "周师傅下个月会来", en: "Master Zhou will come next month." },
+    { cn: "周师傅正在讲课", en: "Master Zhou is teaching a class." },
+    { cn: "周师傅已经离开了", en: "Master Zhou has already left." },
+    { cn: "周师傅喜欢喝茶", en: "Master Zhou likes drinking tea." },
+    { cn: "周师傅教我们英语", en: "Master Zhou teaches us English." },
+    { cn: "周师傅住在学校附近", en: "Master Zhou lives near the school." },
+    { cn: "周经理昨天没来", en: "Manager Zhou did not come yesterday." },
+    { cn: "周经理上周没来", en: "Manager Zhou did not come last week." },
+    { cn: "周经理下周会来", en: "Manager Zhou will come next week." },
+    { cn: "周经理下个月会来", en: "Manager Zhou will come next month." },
+    { cn: "周经理正在讲课", en: "Manager Zhou is teaching a class." },
+    { cn: "周经理已经离开了", en: "Manager Zhou has already left." },
+    { cn: "周经理喜欢喝茶", en: "Manager Zhou likes drinking tea." },
+    { cn: "周经理教我们英语", en: "Manager Zhou teaches us English." },
+    { cn: "周经理住在学校附近", en: "Manager Zhou lives near the school." },
+    { cn: "周校长昨天没来", en: "Principal Zhou did not come yesterday." },
+    { cn: "周校长上周没来", en: "Principal Zhou did not come last week." },
+    { cn: "周校长下周会来", en: "Principal Zhou will come next week." },
+    { cn: "周校长下个月会来", en: "Principal Zhou will come next month." },
+    { cn: "周校长正在讲课", en: "Principal Zhou is teaching a class." },
+    { cn: "周校长已经离开了", en: "Principal Zhou has already left." },
+    { cn: "周校长喜欢喝茶", en: "Principal Zhou likes drinking tea." },
+    { cn: "周校长教我们英语", en: "Principal Zhou teaches us English." },
+    { cn: "周校长住在学校附近", en: "Principal Zhou lives near the school." },
+    { cn: "周教练昨天没来", en: "Coach Zhou did not come yesterday." },
+    { cn: "周教练上周没来", en: "Coach Zhou did not come last week." },
+    { cn: "周教练下周会来", en: "Coach Zhou will come next week." },
+    { cn: "周教练下个月会来", en: "Coach Zhou will come next month." },
+    { cn: "周教练正在讲课", en: "Coach Zhou is teaching a class." },
+    { cn: "周教练已经离开了", en: "Coach Zhou has already left." },
+    { cn: "周教练喜欢喝茶", en: "Coach Zhou likes drinking tea." },
+    { cn: "周教练教我们英语", en: "Coach Zhou teaches us English." },
+    { cn: "周教练住在学校附近", en: "Coach Zhou lives near the school." },
+    { cn: "吴老师昨天没来", en: "Teacher Wu did not come yesterday." },
+    { cn: "吴老师上周没来", en: "Teacher Wu did not come last week." },
+    { cn: "吴老师下周会来", en: "Teacher Wu will come next week." },
+    { cn: "吴老师下个月会来", en: "Teacher Wu will come next month." },
+    { cn: "吴老师正在讲课", en: "Teacher Wu is teaching a class." },
+    { cn: "吴老师已经离开了", en: "Teacher Wu has already left." },
+    { cn: "吴老师喜欢喝茶", en: "Teacher Wu likes drinking tea." },
+    { cn: "吴老师教我们英语", en: "Teacher Wu teaches us English." },
+    { cn: "吴老师住在学校附近", en: "Teacher Wu lives near the school." },
+    { cn: "吴医生昨天没来", en: "Doctor Wu did not come yesterday." },
+    { cn: "吴医生上周没来", en: "Doctor Wu did not come last week." },
+    { cn: "吴医生下周会来", en: "Doctor Wu will come next week." },
+    { cn: "吴医生下个月会来", en: "Doctor Wu will come next month." },
+    { cn: "吴医生正在讲课", en: "Doctor Wu is teaching a class." },
+    { cn: "吴医生已经离开了", en: "Doctor Wu has already left." },
+    { cn: "吴医生喜欢喝茶", en: "Doctor Wu likes drinking tea." },
+    { cn: "吴医生教我们英语", en: "Doctor Wu teaches us English." },
+    { cn: "吴医生住在学校附近", en: "Doctor Wu lives near the school." },
+    { cn: "吴教授昨天没来", en: "Professor Wu did not come yesterday." },
+    { cn: "吴教授上周没来", en: "Professor Wu did not come last week." },
+    { cn: "吴教授下周会来", en: "Professor Wu will come next week." },
+    { cn: "吴教授下个月会来", en: "Professor Wu will come next month." },
+    { cn: "吴教授正在讲课", en: "Professor Wu is teaching a class." },
+    { cn: "吴教授已经离开了", en: "Professor Wu has already left." },
+    { cn: "吴教授喜欢喝茶", en: "Professor Wu likes drinking tea." },
+    { cn: "吴教授教我们英语", en: "Professor Wu teaches us English." },
+    { cn: "吴教授住在学校附近", en: "Professor Wu lives near the school." },
+    { cn: "吴先生昨天没来", en: "Mr. Wu did not come yesterday." },
+    { cn: "吴先生上周没来", en: "Mr. Wu did not come last week." },
+    { cn: "吴先生下周会来", en: "Mr. Wu will come next week." },
+    { cn: "吴先生下个月会来", en: "Mr. Wu will come next month." },
+    { cn: "吴先生正在讲课", en: "Mr. Wu is teaching a class." },
+    { cn: "吴先生已经离开了", en: "Mr. Wu has already left." },
+    { cn: "吴先生喜欢喝茶", en: "Mr. Wu likes drinking tea." },
+    { cn: "吴先生教我们英语", en: "Mr. Wu teaches us English." },
+    { cn: "吴先生住在学校附近", en: "Mr. Wu lives near the school." },
+    { cn: "吴同学昨天没来", en: "Wu did not come yesterday." },
+    { cn: "吴同学上周没来", en: "Wu did not come last week." },
+    { cn: "吴同学下周会来", en: "Wu will come next week." },
+    { cn: "吴同学下个月会来", en: "Wu will come next month." },
+    { cn: "吴同学正在讲课", en: "Wu is teaching a class." },
+    { cn: "吴同学已经离开了", en: "Wu has already left." },
+    { cn: "吴同学喜欢喝茶", en: "Wu likes drinking tea." },
+    { cn: "吴同学教我们英语", en: "Wu teaches us English." },
+    { cn: "吴同学住在学校附近", en: "Wu lives near the school." },
+    { cn: "吴师傅昨天没来", en: "Master Wu did not come yesterday." },
+    { cn: "吴师傅上周没来", en: "Master Wu did not come last week." },
+    { cn: "吴师傅下周会来", en: "Master Wu will come next week." },
+    { cn: "吴师傅下个月会来", en: "Master Wu will come next month." },
+    { cn: "吴师傅正在讲课", en: "Master Wu is teaching a class." },
+    { cn: "吴师傅已经离开了", en: "Master Wu has already left." },
+    { cn: "吴师傅喜欢喝茶", en: "Master Wu likes drinking tea." },
+    { cn: "吴师傅教我们英语", en: "Master Wu teaches us English." },
+    { cn: "吴师傅住在学校附近", en: "Master Wu lives near the school." },
+    { cn: "吴经理昨天没来", en: "Manager Wu did not come yesterday." },
+    { cn: "吴经理上周没来", en: "Manager Wu did not come last week." },
+    { cn: "吴经理下周会来", en: "Manager Wu will come next week." },
+    { cn: "吴经理下个月会来", en: "Manager Wu will come next month." },
+    { cn: "吴经理正在讲课", en: "Manager Wu is teaching a class." },
+    { cn: "吴经理已经离开了", en: "Manager Wu has already left." },
+    { cn: "吴经理喜欢喝茶", en: "Manager Wu likes drinking tea." },
+    { cn: "吴经理教我们英语", en: "Manager Wu teaches us English." },
+    { cn: "吴经理住在学校附近", en: "Manager Wu lives near the school." },
+    { cn: "吴校长昨天没来", en: "Principal Wu did not come yesterday." },
+    { cn: "吴校长上周没来", en: "Principal Wu did not come last week." },
+    { cn: "吴校长下周会来", en: "Principal Wu will come next week." },
+    { cn: "吴校长下个月会来", en: "Principal Wu will come next month." },
+    { cn: "吴校长正在讲课", en: "Principal Wu is teaching a class." },
+    { cn: "吴校长已经离开了", en: "Principal Wu has already left." },
+    { cn: "吴校长喜欢喝茶", en: "Principal Wu likes drinking tea." },
+    { cn: "吴校长教我们英语", en: "Principal Wu teaches us English." },
+    { cn: "吴校长住在学校附近", en: "Principal Wu lives near the school." },
+    { cn: "吴教练昨天没来", en: "Coach Wu did not come yesterday." },
+    { cn: "吴教练上周没来", en: "Coach Wu did not come last week." },
+    { cn: "吴教练下周会来", en: "Coach Wu will come next week." },
+    { cn: "吴教练下个月会来", en: "Coach Wu will come next month." },
+    { cn: "吴教练正在讲课", en: "Coach Wu is teaching a class." },
+    { cn: "吴教练已经离开了", en: "Coach Wu has already left." },
+    { cn: "吴教练喜欢喝茶", en: "Coach Wu likes drinking tea." },
+    { cn: "吴教练教我们英语", en: "Coach Wu teaches us English." },
+    { cn: "吴教练住在学校附近", en: "Coach Wu lives near the school." },
+    { cn: "徐老师昨天没来", en: "Teacher Xu did not come yesterday." },
+    { cn: "徐老师上周没来", en: "Teacher Xu did not come last week." },
+    { cn: "徐老师下周会来", en: "Teacher Xu will come next week." },
+    { cn: "徐老师下个月会来", en: "Teacher Xu will come next month." },
+    { cn: "徐老师正在讲课", en: "Teacher Xu is teaching a class." },
+    { cn: "徐老师已经离开了", en: "Teacher Xu has already left." },
+    { cn: "徐老师喜欢喝茶", en: "Teacher Xu likes drinking tea." },
+    { cn: "徐老师教我们英语", en: "Teacher Xu teaches us English." },
+    { cn: "徐老师住在学校附近", en: "Teacher Xu lives near the school." },
+    { cn: "徐医生昨天没来", en: "Doctor Xu did not come yesterday." },
+    { cn: "徐医生上周没来", en: "Doctor Xu did not come last week." },
+    { cn: "徐医生下周会来", en: "Doctor Xu will come next week." },
+    { cn: "徐医生下个月会来", en: "Doctor Xu will come next month." },
+    { cn: "徐医生正在讲课", en: "Doctor Xu is teaching a class." },
+    { cn: "徐医生已经离开了", en: "Doctor Xu has already left." },
+    { cn: "徐医生喜欢喝茶", en: "Doctor Xu likes drinking tea." },
+    { cn: "徐医生教我们英语", en: "Doctor Xu teaches us English." },
+    { cn: "徐医生住在学校附近", en: "Doctor Xu lives near the school." },
+    { cn: "徐教授昨天没来", en: "Professor Xu did not come yesterday." },
+    { cn: "徐教授上周没来", en: "Professor Xu did not come last week." },
+    { cn: "徐教授下周会来", en: "Professor Xu will come next week." },
+    { cn: "徐教授下个月会来", en: "Professor Xu will come next month." },
+    { cn: "徐教授正在讲课", en: "Professor Xu is teaching a class." },
+    { cn: "徐教授已经离开了", en: "Professor Xu has already left." },
+    { cn: "徐教授喜欢喝茶", en: "Professor Xu likes drinking tea." },
+    { cn: "徐教授教我们英语", en: "Professor Xu teaches us English." },
+    { cn: "徐教授住在学校附近", en: "Professor Xu lives near the school." },
+    { cn: "徐先生昨天没来", en: "Mr. Xu did not come yesterday." },
+    { cn: "徐先生上周没来", en: "Mr. Xu did not come last week." },
+    { cn: "徐先生下周会来", en: "Mr. Xu will come next week." },
+    { cn: "徐先生下个月会来", en: "Mr. Xu will come next month." },
+    { cn: "徐先生正在讲课", en: "Mr. Xu is teaching a class." },
+    { cn: "徐先生已经离开了", en: "Mr. Xu has already left." },
+    { cn: "徐先生喜欢喝茶", en: "Mr. Xu likes drinking tea." },
+    { cn: "徐先生教我们英语", en: "Mr. Xu teaches us English." },
+    { cn: "徐先生住在学校附近", en: "Mr. Xu lives near the school." },
+    { cn: "徐同学昨天没来", en: "Xu did not come yesterday." },
+    { cn: "徐同学上周没来", en: "Xu did not come last week." },
+    { cn: "徐同学下周会来", en: "Xu will come next week." },
+    { cn: "徐同学下个月会来", en: "Xu will come next month." },
+    { cn: "徐同学正在讲课", en: "Xu is teaching a class." },
+    { cn: "徐同学已经离开了", en: "Xu has already left." },
+    { cn: "徐同学喜欢喝茶", en: "Xu likes drinking tea." },
+    { cn: "徐同学教我们英语", en: "Xu teaches us English." },
+    { cn: "徐同学住在学校附近", en: "Xu lives near the school." },
+    { cn: "徐师傅昨天没来", en: "Master Xu did not come yesterday." },
+    { cn: "徐师傅上周没来", en: "Master Xu did not come last week." },
+    { cn: "徐师傅下周会来", en: "Master Xu will come next week." },
+    { cn: "徐师傅下个月会来", en: "Master Xu will come next month." },
+    { cn: "徐师傅正在讲课", en: "Master Xu is teaching a class." },
+    { cn: "徐师傅已经离开了", en: "Master Xu has already left." },
+    { cn: "徐师傅喜欢喝茶", en: "Master Xu likes drinking tea." },
+    { cn: "徐师傅教我们英语", en: "Master Xu teaches us English." },
+    { cn: "徐师傅住在学校附近", en: "Master Xu lives near the school." },
+    { cn: "徐经理昨天没来", en: "Manager Xu did not come yesterday." },
+    { cn: "徐经理上周没来", en: "Manager Xu did not come last week." },
+    { cn: "徐经理下周会来", en: "Manager Xu will come next week." },
+    { cn: "徐经理下个月会来", en: "Manager Xu will come next month." },
+    { cn: "徐经理正在讲课", en: "Manager Xu is teaching a class." },
+    { cn: "徐经理已经离开了", en: "Manager Xu has already left." },
+    { cn: "徐经理喜欢喝茶", en: "Manager Xu likes drinking tea." },
+    { cn: "徐经理教我们英语", en: "Manager Xu teaches us English." },
+    { cn: "徐经理住在学校附近", en: "Manager Xu lives near the school." },
+    { cn: "徐校长昨天没来", en: "Principal Xu did not come yesterday." },
+    { cn: "徐校长上周没来", en: "Principal Xu did not come last week." },
+    { cn: "徐校长下周会来", en: "Principal Xu will come next week." },
+    { cn: "徐校长下个月会来", en: "Principal Xu will come next month." },
+    { cn: "徐校长正在讲课", en: "Principal Xu is teaching a class." },
+    { cn: "徐校长已经离开了", en: "Principal Xu has already left." },
+    { cn: "徐校长喜欢喝茶", en: "Principal Xu likes drinking tea." },
+    { cn: "徐校长教我们英语", en: "Principal Xu teaches us English." },
+    { cn: "徐校长住在学校附近", en: "Principal Xu lives near the school." },
+    { cn: "徐教练昨天没来", en: "Coach Xu did not come yesterday." },
+    { cn: "徐教练上周没来", en: "Coach Xu did not come last week." },
+    { cn: "徐教练下周会来", en: "Coach Xu will come next week." },
+    { cn: "徐教练下个月会来", en: "Coach Xu will come next month." },
+    { cn: "徐教练正在讲课", en: "Coach Xu is teaching a class." },
+    { cn: "徐教练已经离开了", en: "Coach Xu has already left." },
+    { cn: "徐教练喜欢喝茶", en: "Coach Xu likes drinking tea." },
+    { cn: "徐教练教我们英语", en: "Coach Xu teaches us English." },
+    { cn: "徐教练住在学校附近", en: "Coach Xu lives near the school." },
+    { cn: "林老师昨天没来", en: "Teacher Lin did not come yesterday." },
+    { cn: "林老师上周没来", en: "Teacher Lin did not come last week." },
+    { cn: "林老师下周会来", en: "Teacher Lin will come next week." },
+    { cn: "林老师下个月会来", en: "Teacher Lin will come next month." },
+    { cn: "林老师正在讲课", en: "Teacher Lin is teaching a class." },
+    { cn: "林老师已经离开了", en: "Teacher Lin has already left." },
+    { cn: "林老师喜欢喝茶", en: "Teacher Lin likes drinking tea." },
+    { cn: "林老师教我们英语", en: "Teacher Lin teaches us English." },
+    { cn: "林老师住在学校附近", en: "Teacher Lin lives near the school." },
+    { cn: "林医生昨天没来", en: "Doctor Lin did not come yesterday." },
+    { cn: "林医生上周没来", en: "Doctor Lin did not come last week." },
+    { cn: "林医生下周会来", en: "Doctor Lin will come next week." },
+    { cn: "林医生下个月会来", en: "Doctor Lin will come next month." },
+    { cn: "林医生正在讲课", en: "Doctor Lin is teaching a class." },
+    { cn: "林医生已经离开了", en: "Doctor Lin has already left." },
+    { cn: "林医生喜欢喝茶", en: "Doctor Lin likes drinking tea." },
+    { cn: "林医生教我们英语", en: "Doctor Lin teaches us English." },
+    { cn: "林医生住在学校附近", en: "Doctor Lin lives near the school." },
+    { cn: "林教授昨天没来", en: "Professor Lin did not come yesterday." },
+    { cn: "林教授上周没来", en: "Professor Lin did not come last week." },
+    { cn: "林教授下周会来", en: "Professor Lin will come next week." },
+    { cn: "林教授下个月会来", en: "Professor Lin will come next month." },
+    { cn: "林教授正在讲课", en: "Professor Lin is teaching a class." },
+    { cn: "林教授已经离开了", en: "Professor Lin has already left." },
+    { cn: "林教授喜欢喝茶", en: "Professor Lin likes drinking tea." },
+    { cn: "林教授教我们英语", en: "Professor Lin teaches us English." },
+    { cn: "林教授住在学校附近", en: "Professor Lin lives near the school." },
+    { cn: "林先生昨天没来", en: "Mr. Lin did not come yesterday." },
+    { cn: "林先生上周没来", en: "Mr. Lin did not come last week." },
+    { cn: "林先生下周会来", en: "Mr. Lin will come next week." },
+    { cn: "林先生下个月会来", en: "Mr. Lin will come next month." },
+    { cn: "林先生正在讲课", en: "Mr. Lin is teaching a class." },
+    { cn: "林先生已经离开了", en: "Mr. Lin has already left." },
+    { cn: "林先生喜欢喝茶", en: "Mr. Lin likes drinking tea." },
+    { cn: "林先生教我们英语", en: "Mr. Lin teaches us English." },
+    { cn: "林先生住在学校附近", en: "Mr. Lin lives near the school." },
+    { cn: "林同学昨天没来", en: "Lin did not come yesterday." },
+    { cn: "林同学上周没来", en: "Lin did not come last week." },
+    { cn: "林同学下周会来", en: "Lin will come next week." },
+    { cn: "林同学下个月会来", en: "Lin will come next month." },
+    { cn: "林同学正在讲课", en: "Lin is teaching a class." },
+    { cn: "林同学已经离开了", en: "Lin has already left." },
+    { cn: "林同学喜欢喝茶", en: "Lin likes drinking tea." },
+    { cn: "林同学教我们英语", en: "Lin teaches us English." },
+    { cn: "林同学住在学校附近", en: "Lin lives near the school." },
+    { cn: "林师傅昨天没来", en: "Master Lin did not come yesterday." },
+    { cn: "林师傅上周没来", en: "Master Lin did not come last week." },
+    { cn: "林师傅下周会来", en: "Master Lin will come next week." },
+    { cn: "林师傅下个月会来", en: "Master Lin will come next month." },
+    { cn: "林师傅正在讲课", en: "Master Lin is teaching a class." },
+    { cn: "林师傅已经离开了", en: "Master Lin has already left." },
+    { cn: "林师傅喜欢喝茶", en: "Master Lin likes drinking tea." },
+    { cn: "林师傅教我们英语", en: "Master Lin teaches us English." },
+    { cn: "林师傅住在学校附近", en: "Master Lin lives near the school." },
+    { cn: "林经理昨天没来", en: "Manager Lin did not come yesterday." },
+    { cn: "林经理上周没来", en: "Manager Lin did not come last week." },
+    { cn: "林经理下周会来", en: "Manager Lin will come next week." },
+    { cn: "林经理下个月会来", en: "Manager Lin will come next month." },
+    { cn: "林经理正在讲课", en: "Manager Lin is teaching a class." },
+    { cn: "林经理已经离开了", en: "Manager Lin has already left." },
+    { cn: "林经理喜欢喝茶", en: "Manager Lin likes drinking tea." },
+    { cn: "林经理教我们英语", en: "Manager Lin teaches us English." },
+    { cn: "林经理住在学校附近", en: "Manager Lin lives near the school." },
+    { cn: "林校长昨天没来", en: "Principal Lin did not come yesterday." },
+    { cn: "林校长上周没来", en: "Principal Lin did not come last week." },
+    { cn: "林校长下周会来", en: "Principal Lin will come next week." },
+    { cn: "林校长下个月会来", en: "Principal Lin will come next month." },
+    { cn: "林校长正在讲课", en: "Principal Lin is teaching a class." },
+    { cn: "林校长已经离开了", en: "Principal Lin has already left." },
+    { cn: "林校长喜欢喝茶", en: "Principal Lin likes drinking tea." },
+    { cn: "林校长教我们英语", en: "Principal Lin teaches us English." },
+    { cn: "林校长住在学校附近", en: "Principal Lin lives near the school." },
+    { cn: "林教练昨天没来", en: "Coach Lin did not come yesterday." },
+    { cn: "林教练上周没来", en: "Coach Lin did not come last week." },
+    { cn: "林教练下周会来", en: "Coach Lin will come next week." },
+    { cn: "林教练下个月会来", en: "Coach Lin will come next month." },
+    { cn: "林教练正在讲课", en: "Coach Lin is teaching a class." },
+    { cn: "林教练已经离开了", en: "Coach Lin has already left." },
+    { cn: "林教练喜欢喝茶", en: "Coach Lin likes drinking tea." },
+    { cn: "林教练教我们英语", en: "Coach Lin teaches us English." },
+    { cn: "林教练住在学校附近", en: "Coach Lin lives near the school." },
+    { cn: "孙老师昨天没来", en: "Teacher Sun did not come yesterday." },
+    { cn: "孙老师上周没来", en: "Teacher Sun did not come last week." },
+    { cn: "孙老师下周会来", en: "Teacher Sun will come next week." },
+    { cn: "孙老师下个月会来", en: "Teacher Sun will come next month." },
+    { cn: "孙老师正在讲课", en: "Teacher Sun is teaching a class." },
+    { cn: "孙老师已经离开了", en: "Teacher Sun has already left." },
+    { cn: "孙老师喜欢喝茶", en: "Teacher Sun likes drinking tea." },
+    { cn: "孙老师教我们英语", en: "Teacher Sun teaches us English." },
+    { cn: "孙老师住在学校附近", en: "Teacher Sun lives near the school." },
+    { cn: "孙医生昨天没来", en: "Doctor Sun did not come yesterday." },
+    { cn: "孙医生上周没来", en: "Doctor Sun did not come last week." },
+    { cn: "孙医生下周会来", en: "Doctor Sun will come next week." },
+    { cn: "孙医生下个月会来", en: "Doctor Sun will come next month." },
+    { cn: "孙医生正在讲课", en: "Doctor Sun is teaching a class." },
+    { cn: "孙医生已经离开了", en: "Doctor Sun has already left." },
+    { cn: "孙医生喜欢喝茶", en: "Doctor Sun likes drinking tea." },
+    { cn: "孙医生教我们英语", en: "Doctor Sun teaches us English." },
+    { cn: "孙医生住在学校附近", en: "Doctor Sun lives near the school." },
+    { cn: "孙教授昨天没来", en: "Professor Sun did not come yesterday." },
+    { cn: "孙教授上周没来", en: "Professor Sun did not come last week." },
+    { cn: "孙教授下周会来", en: "Professor Sun will come next week." },
+    { cn: "孙教授下个月会来", en: "Professor Sun will come next month." },
+    { cn: "孙教授正在讲课", en: "Professor Sun is teaching a class." },
+    { cn: "孙教授已经离开了", en: "Professor Sun has already left." },
+    { cn: "孙教授喜欢喝茶", en: "Professor Sun likes drinking tea." },
+    { cn: "孙教授教我们英语", en: "Professor Sun teaches us English." },
+    { cn: "孙教授住在学校附近", en: "Professor Sun lives near the school." },
+    { cn: "孙先生昨天没来", en: "Mr. Sun did not come yesterday." },
+    { cn: "孙先生上周没来", en: "Mr. Sun did not come last week." },
+    { cn: "孙先生下周会来", en: "Mr. Sun will come next week." },
+    { cn: "孙先生下个月会来", en: "Mr. Sun will come next month." },
+    { cn: "孙先生正在讲课", en: "Mr. Sun is teaching a class." },
+    { cn: "孙先生已经离开了", en: "Mr. Sun has already left." },
+    { cn: "孙先生喜欢喝茶", en: "Mr. Sun likes drinking tea." },
+    { cn: "孙先生教我们英语", en: "Mr. Sun teaches us English." },
+    { cn: "孙先生住在学校附近", en: "Mr. Sun lives near the school." },
+    { cn: "孙同学昨天没来", en: "Sun did not come yesterday." },
+    { cn: "孙同学上周没来", en: "Sun did not come last week." },
+    { cn: "孙同学下周会来", en: "Sun will come next week." },
+    { cn: "孙同学下个月会来", en: "Sun will come next month." },
+    { cn: "孙同学正在讲课", en: "Sun is teaching a class." },
+    { cn: "孙同学已经离开了", en: "Sun has already left." },
+    { cn: "孙同学喜欢喝茶", en: "Sun likes drinking tea." },
+    { cn: "孙同学教我们英语", en: "Sun teaches us English." },
+    { cn: "孙同学住在学校附近", en: "Sun lives near the school." },
+    { cn: "孙师傅昨天没来", en: "Master Sun did not come yesterday." },
+    { cn: "孙师傅上周没来", en: "Master Sun did not come last week." },
+    { cn: "孙师傅下周会来", en: "Master Sun will come next week." },
+    { cn: "孙师傅下个月会来", en: "Master Sun will come next month." },
+    { cn: "孙师傅正在讲课", en: "Master Sun is teaching a class." },
+    { cn: "孙师傅已经离开了", en: "Master Sun has already left." },
+    { cn: "孙师傅喜欢喝茶", en: "Master Sun likes drinking tea." },
+    { cn: "孙师傅教我们英语", en: "Master Sun teaches us English." },
+    { cn: "孙师傅住在学校附近", en: "Master Sun lives near the school." },
+    { cn: "孙经理昨天没来", en: "Manager Sun did not come yesterday." },
+    { cn: "孙经理上周没来", en: "Manager Sun did not come last week." },
+    { cn: "孙经理下周会来", en: "Manager Sun will come next week." },
+    { cn: "孙经理下个月会来", en: "Manager Sun will come next month." },
+    { cn: "孙经理正在讲课", en: "Manager Sun is teaching a class." },
+    { cn: "孙经理已经离开了", en: "Manager Sun has already left." },
+    { cn: "孙经理喜欢喝茶", en: "Manager Sun likes drinking tea." },
+    { cn: "孙经理教我们英语", en: "Manager Sun teaches us English." },
+    { cn: "孙经理住在学校附近", en: "Manager Sun lives near the school." },
+    { cn: "孙校长昨天没来", en: "Principal Sun did not come yesterday." },
+    { cn: "孙校长上周没来", en: "Principal Sun did not come last week." },
+    { cn: "孙校长下周会来", en: "Principal Sun will come next week." },
+    { cn: "孙校长下个月会来", en: "Principal Sun will come next month." },
+    { cn: "孙校长正在讲课", en: "Principal Sun is teaching a class." },
+    { cn: "孙校长已经离开了", en: "Principal Sun has already left." },
+    { cn: "孙校长喜欢喝茶", en: "Principal Sun likes drinking tea." },
+    { cn: "孙校长教我们英语", en: "Principal Sun teaches us English." },
+    { cn: "孙校长住在学校附近", en: "Principal Sun lives near the school." },
+    { cn: "孙教练昨天没来", en: "Coach Sun did not come yesterday." },
+    { cn: "孙教练上周没来", en: "Coach Sun did not come last week." },
+    { cn: "孙教练下周会来", en: "Coach Sun will come next week." },
+    { cn: "孙教练下个月会来", en: "Coach Sun will come next month." },
+    { cn: "孙教练正在讲课", en: "Coach Sun is teaching a class." },
+    { cn: "孙教练已经离开了", en: "Coach Sun has already left." },
+    { cn: "孙教练喜欢喝茶", en: "Coach Sun likes drinking tea." },
+    { cn: "孙教练教我们英语", en: "Coach Sun teaches us English." },
+    { cn: "孙教练住在学校附近", en: "Coach Sun lives near the school." },
+    { cn: "马老师昨天没来", en: "Teacher Ma did not come yesterday." },
+    { cn: "马老师上周没来", en: "Teacher Ma did not come last week." },
+    { cn: "马老师下周会来", en: "Teacher Ma will come next week." },
+    { cn: "马老师下个月会来", en: "Teacher Ma will come next month." },
+    { cn: "马老师正在讲课", en: "Teacher Ma is teaching a class." },
+    { cn: "马老师昨天来了", en: "Teacher Ma came yesterday." },
+    { cn: "马老师今天很忙", en: "Teacher Ma is very busy today." },
+    { cn: "马老师明天会来", en: "Teacher Ma will come tomorrow." },
+    { cn: "马老师已经离开了", en: "Teacher Ma has already left." },
+    { cn: "马老师喜欢喝茶", en: "Teacher Ma likes drinking tea." },
+    { cn: "马老师教我们英语", en: "Teacher Ma teaches us English." },
+    { cn: "马老师住在学校附近", en: "Teacher Ma lives near the school." },
+    { cn: "马医生昨天没来", en: "Doctor Ma did not come yesterday." },
+    { cn: "马医生上周没来", en: "Doctor Ma did not come last week." },
+    { cn: "马医生下周会来", en: "Doctor Ma will come next week." },
+    { cn: "马医生下个月会来", en: "Doctor Ma will come next month." },
+    { cn: "马医生正在讲课", en: "Doctor Ma is teaching a class." },
+    { cn: "马医生昨天来了", en: "Doctor Ma came yesterday." },
+    { cn: "马医生今天很忙", en: "Doctor Ma is very busy today." },
+    { cn: "马医生明天会来", en: "Doctor Ma will come tomorrow." },
+    { cn: "马医生已经离开了", en: "Doctor Ma has already left." },
+    { cn: "马医生喜欢喝茶", en: "Doctor Ma likes drinking tea." },
+    { cn: "马医生教我们英语", en: "Doctor Ma teaches us English." },
+    { cn: "马医生住在学校附近", en: "Doctor Ma lives near the school." },
+    { cn: "马教授昨天没来", en: "Professor Ma did not come yesterday." },
+    { cn: "马教授上周没来", en: "Professor Ma did not come last week." },
+    { cn: "马教授下周会来", en: "Professor Ma will come next week." },
+    { cn: "马教授下个月会来", en: "Professor Ma will come next month." },
+    { cn: "马教授正在讲课", en: "Professor Ma is teaching a class." },
+    { cn: "马教授昨天来了", en: "Professor Ma came yesterday." },
+    { cn: "马教授今天很忙", en: "Professor Ma is very busy today." },
+    { cn: "马教授明天会来", en: "Professor Ma will come tomorrow." },
+    { cn: "马教授已经离开了", en: "Professor Ma has already left." },
+    { cn: "马教授喜欢喝茶", en: "Professor Ma likes drinking tea." },
+    { cn: "马教授教我们英语", en: "Professor Ma teaches us English." },
+    { cn: "马教授住在学校附近", en: "Professor Ma lives near the school." },
+    { cn: "马先生昨天没来", en: "Mr. Ma did not come yesterday." },
+    { cn: "马先生上周没来", en: "Mr. Ma did not come last week." },
+    { cn: "马先生下周会来", en: "Mr. Ma will come next week." },
+    { cn: "马先生下个月会来", en: "Mr. Ma will come next month." },
+    { cn: "马先生正在讲课", en: "Mr. Ma is teaching a class." },
+    { cn: "马先生昨天来了", en: "Mr. Ma came yesterday." },
+    { cn: "马先生今天很忙", en: "Mr. Ma is very busy today." },
+    { cn: "马先生明天会来", en: "Mr. Ma will come tomorrow." },
+    { cn: "马先生已经离开了", en: "Mr. Ma has already left." },
+    { cn: "马先生喜欢喝茶", en: "Mr. Ma likes drinking tea." },
+    { cn: "马先生教我们英语", en: "Mr. Ma teaches us English." },
+    { cn: "马先生住在学校附近", en: "Mr. Ma lives near the school." },
+    { cn: "马同学昨天没来", en: "Ma did not come yesterday." },
+    { cn: "马同学上周没来", en: "Ma did not come last week." },
+    { cn: "马同学下周会来", en: "Ma will come next week." },
+    { cn: "马同学下个月会来", en: "Ma will come next month." },
+    { cn: "马同学正在讲课", en: "Ma is teaching a class." },
+    { cn: "马同学昨天来了", en: "Ma came yesterday." },
+    { cn: "马同学今天很忙", en: "Ma is very busy today." },
+    { cn: "马同学明天会来", en: "Ma will come tomorrow." },
+    { cn: "马同学已经离开了", en: "Ma has already left." },
+    { cn: "马同学喜欢喝茶", en: "Ma likes drinking tea." },
+    { cn: "马同学教我们英语", en: "Ma teaches us English." },
+    { cn: "马同学住在学校附近", en: "Ma lives near the school." },
+    { cn: "马师傅昨天没来", en: "Master Ma did not come yesterday." },
+    { cn: "马师傅上周没来", en: "Master Ma did not come last week." },
+    { cn: "马师傅下周会来", en: "Master Ma will come next week." },
+    { cn: "马师傅下个月会来", en: "Master Ma will come next month." },
+    { cn: "马师傅正在讲课", en: "Master Ma is teaching a class." },
+    { cn: "马师傅昨天来了", en: "Master Ma came yesterday." },
+    { cn: "马师傅今天很忙", en: "Master Ma is very busy today." },
+    { cn: "马师傅明天会来", en: "Master Ma will come tomorrow." },
+    { cn: "马师傅已经离开了", en: "Master Ma has already left." },
+    { cn: "马师傅喜欢喝茶", en: "Master Ma likes drinking tea." },
+    { cn: "马师傅教我们英语", en: "Master Ma teaches us English." },
+    { cn: "马师傅住在学校附近", en: "Master Ma lives near the school." },
+    { cn: "马经理昨天没来", en: "Manager Ma did not come yesterday." },
+    { cn: "马经理上周没来", en: "Manager Ma did not come last week." },
+    { cn: "马经理下周会来", en: "Manager Ma will come next week." },
+    { cn: "马经理下个月会来", en: "Manager Ma will come next month." },
+    { cn: "马经理正在讲课", en: "Manager Ma is teaching a class." },
+    { cn: "马经理昨天来了", en: "Manager Ma came yesterday." },
+    { cn: "马经理今天很忙", en: "Manager Ma is very busy today." },
+    { cn: "马经理明天会来", en: "Manager Ma will come tomorrow." },
+    { cn: "马经理已经离开了", en: "Manager Ma has already left." },
+    { cn: "马经理喜欢喝茶", en: "Manager Ma likes drinking tea." },
+    { cn: "马经理教我们英语", en: "Manager Ma teaches us English." },
+    { cn: "马经理住在学校附近", en: "Manager Ma lives near the school." },
+    { cn: "马校长昨天没来", en: "Principal Ma did not come yesterday." },
+    { cn: "马校长上周没来", en: "Principal Ma did not come last week." },
+    { cn: "马校长下周会来", en: "Principal Ma will come next week." },
+    { cn: "马校长下个月会来", en: "Principal Ma will come next month." },
+    { cn: "马校长正在讲课", en: "Principal Ma is teaching a class." },
+    { cn: "马校长昨天来了", en: "Principal Ma came yesterday." },
+    { cn: "马校长今天很忙", en: "Principal Ma is very busy today." },
+    { cn: "马校长明天会来", en: "Principal Ma will come tomorrow." },
+    { cn: "马校长已经离开了", en: "Principal Ma has already left." },
+    { cn: "马校长喜欢喝茶", en: "Principal Ma likes drinking tea." },
+    { cn: "马校长教我们英语", en: "Principal Ma teaches us English." },
+    { cn: "马校长住在学校附近", en: "Principal Ma lives near the school." },
+    { cn: "马教练昨天没来", en: "Coach Ma did not come yesterday." },
+    { cn: "马教练上周没来", en: "Coach Ma did not come last week." },
+    { cn: "马教练下周会来", en: "Coach Ma will come next week." },
+    { cn: "马教练下个月会来", en: "Coach Ma will come next month." },
+    { cn: "马教练正在讲课", en: "Coach Ma is teaching a class." },
+    { cn: "马教练昨天来了", en: "Coach Ma came yesterday." },
+    { cn: "马教练今天很忙", en: "Coach Ma is very busy today." },
+    { cn: "马教练明天会来", en: "Coach Ma will come tomorrow." },
+    { cn: "马教练已经离开了", en: "Coach Ma has already left." },
+    { cn: "马教练喜欢喝茶", en: "Coach Ma likes drinking tea." },
+    { cn: "马教练教我们英语", en: "Coach Ma teaches us English." },
+    { cn: "马教练住在学校附近", en: "Coach Ma lives near the school." },
+    { cn: "朱老师昨天没来", en: "Teacher Zhu did not come yesterday." },
+    { cn: "朱老师上周没来", en: "Teacher Zhu did not come last week." },
+    { cn: "朱老师下周会来", en: "Teacher Zhu will come next week." },
+    { cn: "朱老师下个月会来", en: "Teacher Zhu will come next month." },
+    { cn: "朱老师正在讲课", en: "Teacher Zhu is teaching a class." },
+    { cn: "朱老师昨天来了", en: "Teacher Zhu came yesterday." },
+    { cn: "朱老师今天很忙", en: "Teacher Zhu is very busy today." },
+    { cn: "朱老师明天会来", en: "Teacher Zhu will come tomorrow." },
+    { cn: "朱老师已经离开了", en: "Teacher Zhu has already left." },
+    { cn: "朱老师喜欢喝茶", en: "Teacher Zhu likes drinking tea." },
+    { cn: "朱老师教我们英语", en: "Teacher Zhu teaches us English." },
+    { cn: "朱老师住在学校附近", en: "Teacher Zhu lives near the school." },
+    { cn: "朱医生昨天没来", en: "Doctor Zhu did not come yesterday." },
+    { cn: "朱医生上周没来", en: "Doctor Zhu did not come last week." },
+    { cn: "朱医生下周会来", en: "Doctor Zhu will come next week." },
+    { cn: "朱医生下个月会来", en: "Doctor Zhu will come next month." },
+    { cn: "朱医生正在讲课", en: "Doctor Zhu is teaching a class." },
+    { cn: "朱医生昨天来了", en: "Doctor Zhu came yesterday." },
+    { cn: "朱医生今天很忙", en: "Doctor Zhu is very busy today." },
+    { cn: "朱医生明天会来", en: "Doctor Zhu will come tomorrow." },
+    { cn: "朱医生已经离开了", en: "Doctor Zhu has already left." },
+    { cn: "朱医生喜欢喝茶", en: "Doctor Zhu likes drinking tea." },
+    { cn: "朱医生教我们英语", en: "Doctor Zhu teaches us English." },
+    { cn: "朱医生住在学校附近", en: "Doctor Zhu lives near the school." },
+    { cn: "朱教授昨天没来", en: "Professor Zhu did not come yesterday." },
+    { cn: "朱教授上周没来", en: "Professor Zhu did not come last week." },
+    { cn: "朱教授下周会来", en: "Professor Zhu will come next week." },
+    { cn: "朱教授下个月会来", en: "Professor Zhu will come next month." },
+    { cn: "朱教授正在讲课", en: "Professor Zhu is teaching a class." },
+    { cn: "朱教授昨天来了", en: "Professor Zhu came yesterday." },
+    { cn: "朱教授今天很忙", en: "Professor Zhu is very busy today." },
+    { cn: "朱教授明天会来", en: "Professor Zhu will come tomorrow." },
+    { cn: "朱教授已经离开了", en: "Professor Zhu has already left." },
+    { cn: "朱教授喜欢喝茶", en: "Professor Zhu likes drinking tea." },
+    { cn: "朱教授教我们英语", en: "Professor Zhu teaches us English." },
+    { cn: "朱教授住在学校附近", en: "Professor Zhu lives near the school." },
+    { cn: "朱先生昨天没来", en: "Mr. Zhu did not come yesterday." },
+    { cn: "朱先生上周没来", en: "Mr. Zhu did not come last week." },
+    { cn: "朱先生下周会来", en: "Mr. Zhu will come next week." },
+    { cn: "朱先生下个月会来", en: "Mr. Zhu will come next month." },
+    { cn: "朱先生正在讲课", en: "Mr. Zhu is teaching a class." },
+    { cn: "朱先生昨天来了", en: "Mr. Zhu came yesterday." },
+    { cn: "朱先生今天很忙", en: "Mr. Zhu is very busy today." },
+    { cn: "朱先生明天会来", en: "Mr. Zhu will come tomorrow." },
+    { cn: "朱先生已经离开了", en: "Mr. Zhu has already left." },
+    { cn: "朱先生喜欢喝茶", en: "Mr. Zhu likes drinking tea." },
+    { cn: "朱先生教我们英语", en: "Mr. Zhu teaches us English." },
+    { cn: "朱先生住在学校附近", en: "Mr. Zhu lives near the school." },
+    { cn: "朱同学昨天没来", en: "Zhu did not come yesterday." },
+    { cn: "朱同学上周没来", en: "Zhu did not come last week." },
+    { cn: "朱同学下周会来", en: "Zhu will come next week." },
+    { cn: "朱同学下个月会来", en: "Zhu will come next month." },
+    { cn: "朱同学正在讲课", en: "Zhu is teaching a class." },
+    { cn: "朱同学昨天来了", en: "Zhu came yesterday." },
+    { cn: "朱同学今天很忙", en: "Zhu is very busy today." },
+    { cn: "朱同学明天会来", en: "Zhu will come tomorrow." },
+    { cn: "朱同学已经离开了", en: "Zhu has already left." },
+    { cn: "朱同学喜欢喝茶", en: "Zhu likes drinking tea." },
+    { cn: "朱同学教我们英语", en: "Zhu teaches us English." },
+    { cn: "朱同学住在学校附近", en: "Zhu lives near the school." },
+    { cn: "朱师傅昨天没来", en: "Master Zhu did not come yesterday." },
+    { cn: "朱师傅上周没来", en: "Master Zhu did not come last week." },
+    { cn: "朱师傅下周会来", en: "Master Zhu will come next week." },
+    { cn: "朱师傅下个月会来", en: "Master Zhu will come next month." },
+    { cn: "朱师傅正在讲课", en: "Master Zhu is teaching a class." },
+    { cn: "朱师傅昨天来了", en: "Master Zhu came yesterday." },
+    { cn: "朱师傅今天很忙", en: "Master Zhu is very busy today." },
+    { cn: "朱师傅明天会来", en: "Master Zhu will come tomorrow." },
+    { cn: "朱师傅已经离开了", en: "Master Zhu has already left." },
+    { cn: "朱师傅喜欢喝茶", en: "Master Zhu likes drinking tea." },
+    { cn: "朱师傅教我们英语", en: "Master Zhu teaches us English." },
+    { cn: "朱师傅住在学校附近", en: "Master Zhu lives near the school." },
+    { cn: "朱经理昨天没来", en: "Manager Zhu did not come yesterday." },
+    { cn: "朱经理上周没来", en: "Manager Zhu did not come last week." },
+    { cn: "朱经理下周会来", en: "Manager Zhu will come next week." },
+    { cn: "朱经理下个月会来", en: "Manager Zhu will come next month." },
+    { cn: "朱经理正在讲课", en: "Manager Zhu is teaching a class." },
+    { cn: "朱经理昨天来了", en: "Manager Zhu came yesterday." },
+    { cn: "朱经理今天很忙", en: "Manager Zhu is very busy today." },
+    { cn: "朱经理明天会来", en: "Manager Zhu will come tomorrow." },
+    { cn: "朱经理已经离开了", en: "Manager Zhu has already left." },
+    { cn: "朱经理喜欢喝茶", en: "Manager Zhu likes drinking tea." },
+    { cn: "朱经理教我们英语", en: "Manager Zhu teaches us English." },
+    { cn: "朱经理住在学校附近", en: "Manager Zhu lives near the school." },
+    { cn: "朱校长昨天没来", en: "Principal Zhu did not come yesterday." },
+    { cn: "朱校长上周没来", en: "Principal Zhu did not come last week." },
+    { cn: "朱校长下周会来", en: "Principal Zhu will come next week." },
+    { cn: "朱校长下个月会来", en: "Principal Zhu will come next month." },
+    { cn: "朱校长正在讲课", en: "Principal Zhu is teaching a class." },
+    { cn: "朱校长昨天来了", en: "Principal Zhu came yesterday." },
+    { cn: "朱校长今天很忙", en: "Principal Zhu is very busy today." },
+    { cn: "朱校长明天会来", en: "Principal Zhu will come tomorrow." },
+    { cn: "朱校长已经离开了", en: "Principal Zhu has already left." },
+    { cn: "朱校长喜欢喝茶", en: "Principal Zhu likes drinking tea." },
+    { cn: "朱校长教我们英语", en: "Principal Zhu teaches us English." },
+    { cn: "朱校长住在学校附近", en: "Principal Zhu lives near the school." },
+    { cn: "朱教练昨天没来", en: "Coach Zhu did not come yesterday." },
+    { cn: "朱教练上周没来", en: "Coach Zhu did not come last week." },
+    { cn: "朱教练下周会来", en: "Coach Zhu will come next week." },
+    { cn: "朱教练下个月会来", en: "Coach Zhu will come next month." },
+    { cn: "朱教练正在讲课", en: "Coach Zhu is teaching a class." },
+    { cn: "朱教练昨天来了", en: "Coach Zhu came yesterday." },
+    { cn: "朱教练今天很忙", en: "Coach Zhu is very busy today." },
+    { cn: "朱教练明天会来", en: "Coach Zhu will come tomorrow." },
+    { cn: "朱教练已经离开了", en: "Coach Zhu has already left." },
+    { cn: "朱教练喜欢喝茶", en: "Coach Zhu likes drinking tea." },
+    { cn: "朱教练教我们英语", en: "Coach Zhu teaches us English." },
+    { cn: "朱教练住在学校附近", en: "Coach Zhu lives near the school." },
+    { cn: "胡老师昨天没来", en: "Teacher Hu did not come yesterday." },
+    { cn: "胡老师上周没来", en: "Teacher Hu did not come last week." },
+    { cn: "胡老师下周会来", en: "Teacher Hu will come next week." },
+    { cn: "胡老师下个月会来", en: "Teacher Hu will come next month." },
+    { cn: "胡老师正在讲课", en: "Teacher Hu is teaching a class." },
+    { cn: "胡老师昨天来了", en: "Teacher Hu came yesterday." },
+    { cn: "胡老师今天很忙", en: "Teacher Hu is very busy today." },
+    { cn: "胡老师明天会来", en: "Teacher Hu will come tomorrow." },
+    { cn: "胡老师已经离开了", en: "Teacher Hu has already left." },
+    { cn: "胡老师喜欢喝茶", en: "Teacher Hu likes drinking tea." },
+    { cn: "胡老师教我们英语", en: "Teacher Hu teaches us English." },
+    { cn: "胡老师住在学校附近", en: "Teacher Hu lives near the school." },
+    { cn: "胡医生昨天没来", en: "Doctor Hu did not come yesterday." },
+    { cn: "胡医生上周没来", en: "Doctor Hu did not come last week." },
+    { cn: "胡医生下周会来", en: "Doctor Hu will come next week." },
+    { cn: "胡医生下个月会来", en: "Doctor Hu will come next month." },
+    { cn: "胡医生正在讲课", en: "Doctor Hu is teaching a class." },
+    { cn: "胡医生昨天来了", en: "Doctor Hu came yesterday." },
+    { cn: "胡医生今天很忙", en: "Doctor Hu is very busy today." },
+    { cn: "胡医生明天会来", en: "Doctor Hu will come tomorrow." },
+    { cn: "胡医生已经离开了", en: "Doctor Hu has already left." },
+    { cn: "胡医生喜欢喝茶", en: "Doctor Hu likes drinking tea." },
+    { cn: "胡医生教我们英语", en: "Doctor Hu teaches us English." },
+    { cn: "胡医生住在学校附近", en: "Doctor Hu lives near the school." },
+    { cn: "胡教授昨天没来", en: "Professor Hu did not come yesterday." },
+    { cn: "胡教授上周没来", en: "Professor Hu did not come last week." },
+    { cn: "胡教授下周会来", en: "Professor Hu will come next week." },
+    { cn: "胡教授下个月会来", en: "Professor Hu will come next month." },
+    { cn: "胡教授正在讲课", en: "Professor Hu is teaching a class." },
+    { cn: "胡教授昨天来了", en: "Professor Hu came yesterday." },
+    { cn: "胡教授今天很忙", en: "Professor Hu is very busy today." },
+    { cn: "胡教授明天会来", en: "Professor Hu will come tomorrow." },
+    { cn: "胡教授已经离开了", en: "Professor Hu has already left." },
+    { cn: "胡教授喜欢喝茶", en: "Professor Hu likes drinking tea." },
+    { cn: "胡教授教我们英语", en: "Professor Hu teaches us English." },
+    { cn: "胡教授住在学校附近", en: "Professor Hu lives near the school." },
+    { cn: "胡先生昨天没来", en: "Mr. Hu did not come yesterday." },
+    { cn: "胡先生上周没来", en: "Mr. Hu did not come last week." },
+    { cn: "胡先生下周会来", en: "Mr. Hu will come next week." },
+    { cn: "胡先生下个月会来", en: "Mr. Hu will come next month." },
+    { cn: "胡先生正在讲课", en: "Mr. Hu is teaching a class." },
+    { cn: "胡先生昨天来了", en: "Mr. Hu came yesterday." },
+    { cn: "胡先生今天很忙", en: "Mr. Hu is very busy today." },
+    { cn: "胡先生明天会来", en: "Mr. Hu will come tomorrow." },
+    { cn: "胡先生已经离开了", en: "Mr. Hu has already left." },
+    { cn: "胡先生喜欢喝茶", en: "Mr. Hu likes drinking tea." },
+    { cn: "胡先生教我们英语", en: "Mr. Hu teaches us English." },
+    { cn: "胡先生住在学校附近", en: "Mr. Hu lives near the school." },
+    { cn: "胡同学昨天没来", en: "Hu did not come yesterday." },
+    { cn: "胡同学上周没来", en: "Hu did not come last week." },
+    { cn: "胡同学下周会来", en: "Hu will come next week." },
+    { cn: "胡同学下个月会来", en: "Hu will come next month." },
+    { cn: "胡同学正在讲课", en: "Hu is teaching a class." },
+    { cn: "胡同学昨天来了", en: "Hu came yesterday." },
+    { cn: "胡同学今天很忙", en: "Hu is very busy today." },
+    { cn: "胡同学明天会来", en: "Hu will come tomorrow." },
+    { cn: "胡同学已经离开了", en: "Hu has already left." },
+    { cn: "胡同学喜欢喝茶", en: "Hu likes drinking tea." },
+    { cn: "胡同学教我们英语", en: "Hu teaches us English." },
+    { cn: "胡同学住在学校附近", en: "Hu lives near the school." },
+    { cn: "胡师傅昨天没来", en: "Master Hu did not come yesterday." },
+    { cn: "胡师傅上周没来", en: "Master Hu did not come last week." },
+    { cn: "胡师傅下周会来", en: "Master Hu will come next week." },
+    { cn: "胡师傅下个月会来", en: "Master Hu will come next month." },
+    { cn: "胡师傅正在讲课", en: "Master Hu is teaching a class." },
+    { cn: "胡师傅昨天来了", en: "Master Hu came yesterday." },
+    { cn: "胡师傅今天很忙", en: "Master Hu is very busy today." },
+    { cn: "胡师傅明天会来", en: "Master Hu will come tomorrow." },
+    { cn: "胡师傅已经离开了", en: "Master Hu has already left." },
+    { cn: "胡师傅喜欢喝茶", en: "Master Hu likes drinking tea." },
+    { cn: "胡师傅教我们英语", en: "Master Hu teaches us English." },
+    { cn: "胡师傅住在学校附近", en: "Master Hu lives near the school." },
+    { cn: "胡经理昨天没来", en: "Manager Hu did not come yesterday." },
+    { cn: "胡经理上周没来", en: "Manager Hu did not come last week." },
+    { cn: "胡经理下周会来", en: "Manager Hu will come next week." },
+    { cn: "胡经理下个月会来", en: "Manager Hu will come next month." },
+    { cn: "胡经理正在讲课", en: "Manager Hu is teaching a class." },
+    { cn: "胡经理昨天来了", en: "Manager Hu came yesterday." },
+    { cn: "胡经理今天很忙", en: "Manager Hu is very busy today." },
+    { cn: "胡经理明天会来", en: "Manager Hu will come tomorrow." },
+    { cn: "胡经理已经离开了", en: "Manager Hu has already left." },
+    { cn: "胡经理喜欢喝茶", en: "Manager Hu likes drinking tea." },
+    { cn: "胡经理教我们英语", en: "Manager Hu teaches us English." },
+    { cn: "胡经理住在学校附近", en: "Manager Hu lives near the school." },
+    { cn: "胡校长昨天没来", en: "Principal Hu did not come yesterday." },
+    { cn: "胡校长上周没来", en: "Principal Hu did not come last week." },
+    { cn: "胡校长下周会来", en: "Principal Hu will come next week." },
+    { cn: "胡校长下个月会来", en: "Principal Hu will come next month." },
+    { cn: "胡校长正在讲课", en: "Principal Hu is teaching a class." },
+    { cn: "胡校长昨天来了", en: "Principal Hu came yesterday." },
+    { cn: "胡校长今天很忙", en: "Principal Hu is very busy today." },
+    { cn: "胡校长明天会来", en: "Principal Hu will come tomorrow." },
+    { cn: "胡校长已经离开了", en: "Principal Hu has already left." },
+    { cn: "胡校长喜欢喝茶", en: "Principal Hu likes drinking tea." },
+    { cn: "胡校长教我们英语", en: "Principal Hu teaches us English." },
+    { cn: "胡校长住在学校附近", en: "Principal Hu lives near the school." },
+    { cn: "胡教练昨天没来", en: "Coach Hu did not come yesterday." },
+    { cn: "胡教练上周没来", en: "Coach Hu did not come last week." },
+    { cn: "胡教练下周会来", en: "Coach Hu will come next week." },
+    { cn: "胡教练下个月会来", en: "Coach Hu will come next month." },
+    { cn: "胡教练正在讲课", en: "Coach Hu is teaching a class." },
+    { cn: "胡教练昨天来了", en: "Coach Hu came yesterday." },
+    { cn: "胡教练今天很忙", en: "Coach Hu is very busy today." },
+    { cn: "胡教练明天会来", en: "Coach Hu will come tomorrow." },
+    { cn: "胡教练已经离开了", en: "Coach Hu has already left." },
+    { cn: "胡教练喜欢喝茶", en: "Coach Hu likes drinking tea." },
+    { cn: "胡教练教我们英语", en: "Coach Hu teaches us English." },
+    { cn: "胡教练住在学校附近", en: "Coach Hu lives near the school." },
+    { cn: "郭老师昨天没来", en: "Teacher Guo did not come yesterday." },
+    { cn: "郭老师上周没来", en: "Teacher Guo did not come last week." },
+    { cn: "郭老师下周会来", en: "Teacher Guo will come next week." },
+    { cn: "郭老师下个月会来", en: "Teacher Guo will come next month." },
+    { cn: "郭老师正在讲课", en: "Teacher Guo is teaching a class." },
+    { cn: "郭老师昨天来了", en: "Teacher Guo came yesterday." },
+    { cn: "郭老师今天很忙", en: "Teacher Guo is very busy today." },
+    { cn: "郭老师明天会来", en: "Teacher Guo will come tomorrow." },
+    { cn: "郭老师已经离开了", en: "Teacher Guo has already left." },
+    { cn: "郭老师喜欢喝茶", en: "Teacher Guo likes drinking tea." },
+    { cn: "郭老师教我们英语", en: "Teacher Guo teaches us English." },
+    { cn: "郭老师住在学校附近", en: "Teacher Guo lives near the school." },
+    { cn: "郭医生昨天没来", en: "Doctor Guo did not come yesterday." },
+    { cn: "郭医生上周没来", en: "Doctor Guo did not come last week." },
+    { cn: "郭医生下周会来", en: "Doctor Guo will come next week." },
+    { cn: "郭医生下个月会来", en: "Doctor Guo will come next month." },
+    { cn: "郭医生正在讲课", en: "Doctor Guo is teaching a class." },
+    { cn: "郭医生昨天来了", en: "Doctor Guo came yesterday." },
+    { cn: "郭医生今天很忙", en: "Doctor Guo is very busy today." },
+    { cn: "郭医生明天会来", en: "Doctor Guo will come tomorrow." },
+    { cn: "郭医生已经离开了", en: "Doctor Guo has already left." },
+    { cn: "郭医生喜欢喝茶", en: "Doctor Guo likes drinking tea." },
+    { cn: "郭医生教我们英语", en: "Doctor Guo teaches us English." },
+    { cn: "郭医生住在学校附近", en: "Doctor Guo lives near the school." },
+    { cn: "郭教授昨天没来", en: "Professor Guo did not come yesterday." },
+    { cn: "郭教授上周没来", en: "Professor Guo did not come last week." },
+    { cn: "郭教授下周会来", en: "Professor Guo will come next week." },
+    { cn: "郭教授下个月会来", en: "Professor Guo will come next month." },
+    { cn: "郭教授正在讲课", en: "Professor Guo is teaching a class." },
+    { cn: "郭教授昨天来了", en: "Professor Guo came yesterday." },
+    { cn: "郭教授今天很忙", en: "Professor Guo is very busy today." },
+    { cn: "郭教授明天会来", en: "Professor Guo will come tomorrow." },
+    { cn: "郭教授已经离开了", en: "Professor Guo has already left." },
+    { cn: "郭教授喜欢喝茶", en: "Professor Guo likes drinking tea." },
+    { cn: "郭教授教我们英语", en: "Professor Guo teaches us English." },
+    { cn: "郭教授住在学校附近", en: "Professor Guo lives near the school." },
+    { cn: "郭先生昨天没来", en: "Mr. Guo did not come yesterday." },
+    { cn: "郭先生上周没来", en: "Mr. Guo did not come last week." },
+    { cn: "郭先生下周会来", en: "Mr. Guo will come next week." },
+    { cn: "郭先生下个月会来", en: "Mr. Guo will come next month." },
+    { cn: "郭先生正在讲课", en: "Mr. Guo is teaching a class." },
+    { cn: "郭先生昨天来了", en: "Mr. Guo came yesterday." },
+    { cn: "郭先生今天很忙", en: "Mr. Guo is very busy today." },
+    { cn: "郭先生明天会来", en: "Mr. Guo will come tomorrow." },
+    { cn: "郭先生已经离开了", en: "Mr. Guo has already left." },
+    { cn: "郭先生喜欢喝茶", en: "Mr. Guo likes drinking tea." },
+    { cn: "郭先生教我们英语", en: "Mr. Guo teaches us English." },
+    { cn: "郭先生住在学校附近", en: "Mr. Guo lives near the school." },
+    { cn: "郭同学昨天没来", en: "Guo did not come yesterday." },
+    { cn: "郭同学上周没来", en: "Guo did not come last week." },
+    { cn: "郭同学下周会来", en: "Guo will come next week." },
+    { cn: "郭同学下个月会来", en: "Guo will come next month." },
+    { cn: "郭同学正在讲课", en: "Guo is teaching a class." },
+    { cn: "郭同学昨天来了", en: "Guo came yesterday." },
+    { cn: "郭同学今天很忙", en: "Guo is very busy today." },
+    { cn: "郭同学明天会来", en: "Guo will come tomorrow." },
+    { cn: "郭同学已经离开了", en: "Guo has already left." },
+    { cn: "郭同学喜欢喝茶", en: "Guo likes drinking tea." },
+    { cn: "郭同学教我们英语", en: "Guo teaches us English." },
+    { cn: "郭同学住在学校附近", en: "Guo lives near the school." },
+    { cn: "郭师傅昨天没来", en: "Master Guo did not come yesterday." },
+    { cn: "郭师傅上周没来", en: "Master Guo did not come last week." },
+    { cn: "郭师傅下周会来", en: "Master Guo will come next week." },
+    { cn: "郭师傅下个月会来", en: "Master Guo will come next month." },
+    { cn: "郭师傅正在讲课", en: "Master Guo is teaching a class." },
+    { cn: "郭师傅昨天来了", en: "Master Guo came yesterday." },
+    { cn: "郭师傅今天很忙", en: "Master Guo is very busy today." },
+    { cn: "郭师傅明天会来", en: "Master Guo will come tomorrow." },
+    { cn: "郭师傅已经离开了", en: "Master Guo has already left." },
+    { cn: "郭师傅喜欢喝茶", en: "Master Guo likes drinking tea." },
+    { cn: "郭师傅教我们英语", en: "Master Guo teaches us English." },
+    { cn: "郭师傅住在学校附近", en: "Master Guo lives near the school." },
+    { cn: "郭经理昨天没来", en: "Manager Guo did not come yesterday." },
+    { cn: "郭经理上周没来", en: "Manager Guo did not come last week." },
+    { cn: "郭经理下周会来", en: "Manager Guo will come next week." },
+    { cn: "郭经理下个月会来", en: "Manager Guo will come next month." },
+    { cn: "郭经理正在讲课", en: "Manager Guo is teaching a class." },
+    { cn: "郭经理昨天来了", en: "Manager Guo came yesterday." },
+    { cn: "郭经理今天很忙", en: "Manager Guo is very busy today." },
+    { cn: "郭经理明天会来", en: "Manager Guo will come tomorrow." },
+    { cn: "郭经理已经离开了", en: "Manager Guo has already left." },
+    { cn: "郭经理喜欢喝茶", en: "Manager Guo likes drinking tea." },
+    { cn: "郭经理教我们英语", en: "Manager Guo teaches us English." },
+    { cn: "郭经理住在学校附近", en: "Manager Guo lives near the school." },
+    { cn: "郭校长昨天没来", en: "Principal Guo did not come yesterday." },
+    { cn: "郭校长上周没来", en: "Principal Guo did not come last week." },
+    { cn: "郭校长下周会来", en: "Principal Guo will come next week." },
+    { cn: "郭校长下个月会来", en: "Principal Guo will come next month." },
+    { cn: "郭校长正在讲课", en: "Principal Guo is teaching a class." },
+    { cn: "郭校长昨天来了", en: "Principal Guo came yesterday." },
+    { cn: "郭校长今天很忙", en: "Principal Guo is very busy today." },
+    { cn: "郭校长明天会来", en: "Principal Guo will come tomorrow." },
+    { cn: "郭校长已经离开了", en: "Principal Guo has already left." },
+    { cn: "郭校长喜欢喝茶", en: "Principal Guo likes drinking tea." },
+    { cn: "郭校长教我们英语", en: "Principal Guo teaches us English." },
+    { cn: "郭校长住在学校附近", en: "Principal Guo lives near the school." },
+    { cn: "郭教练昨天没来", en: "Coach Guo did not come yesterday." },
+    { cn: "郭教练上周没来", en: "Coach Guo did not come last week." },
+    { cn: "郭教练下周会来", en: "Coach Guo will come next week." },
+    { cn: "郭教练下个月会来", en: "Coach Guo will come next month." },
+    { cn: "郭教练正在讲课", en: "Coach Guo is teaching a class." },
+    { cn: "郭教练昨天来了", en: "Coach Guo came yesterday." },
+    { cn: "郭教练今天很忙", en: "Coach Guo is very busy today." },
+    { cn: "郭教练明天会来", en: "Coach Guo will come tomorrow." },
+    { cn: "郭教练已经离开了", en: "Coach Guo has already left." },
+    { cn: "郭教练喜欢喝茶", en: "Coach Guo likes drinking tea." },
+    { cn: "郭教练教我们英语", en: "Coach Guo teaches us English." },
+    { cn: "郭教练住在学校附近", en: "Coach Guo lives near the school." },
+    { cn: "欧阳老师昨天没来", en: "Teacher Ouyang did not come yesterday." },
+    { cn: "欧阳老师上周没来", en: "Teacher Ouyang did not come last week." },
+    { cn: "欧阳老师下周会来", en: "Teacher Ouyang will come next week." },
+    { cn: "欧阳老师下个月会来", en: "Teacher Ouyang will come next month." },
+    { cn: "欧阳老师正在讲课", en: "Teacher Ouyang is teaching a class." },
+    { cn: "欧阳老师已经离开了", en: "Teacher Ouyang has already left." },
+    { cn: "欧阳同学昨天没来", en: "Ouyang did not come yesterday." },
+    { cn: "欧阳同学上周没来", en: "Ouyang did not come last week." },
+    { cn: "欧阳同学下周会来", en: "Ouyang will come next week." },
+    { cn: "欧阳同学下个月会来", en: "Ouyang will come next month." },
+    { cn: "欧阳同学正在讲课", en: "Ouyang is teaching a class." },
+    { cn: "欧阳同学已经离开了", en: "Ouyang has already left." },
+    { cn: "欧阳先生昨天没来", en: "Mr. Ouyang did not come yesterday." },
+    { cn: "欧阳先生上周没来", en: "Mr. Ouyang did not come last week." },
+    { cn: "欧阳先生下周会来", en: "Mr. Ouyang will come next week." },
+    { cn: "欧阳先生下个月会来", en: "Mr. Ouyang will come next month." },
+    { cn: "欧阳先生正在讲课", en: "Mr. Ouyang is teaching a class." },
+    { cn: "欧阳先生已经离开了", en: "Mr. Ouyang has already left." },
+    { cn: "欧阳教授昨天没来", en: "Professor Ouyang did not come yesterday." },
+    { cn: "欧阳教授上周没来", en: "Professor Ouyang did not come last week." },
+    { cn: "欧阳教授下周会来", en: "Professor Ouyang will come next week." },
+    { cn: "欧阳教授下个月会来", en: "Professor Ouyang will come next month." },
+    { cn: "欧阳教授正在讲课", en: "Professor Ouyang is teaching a class." },
+    { cn: "欧阳教授已经离开了", en: "Professor Ouyang has already left." },
+    { cn: "司马老师昨天没来", en: "Teacher Sima did not come yesterday." },
+    { cn: "司马老师上周没来", en: "Teacher Sima did not come last week." },
+    { cn: "司马老师下周会来", en: "Teacher Sima will come next week." },
+    { cn: "司马老师下个月会来", en: "Teacher Sima will come next month." },
+    { cn: "司马老师正在讲课", en: "Teacher Sima is teaching a class." },
+    { cn: "司马老师已经离开了", en: "Teacher Sima has already left." },
+    { cn: "司马同学昨天没来", en: "Sima did not come yesterday." },
+    { cn: "司马同学上周没来", en: "Sima did not come last week." },
+    { cn: "司马同学下周会来", en: "Sima will come next week." },
+    { cn: "司马同学下个月会来", en: "Sima will come next month." },
+    { cn: "司马同学正在讲课", en: "Sima is teaching a class." },
+    { cn: "司马同学已经离开了", en: "Sima has already left." },
+    { cn: "司马先生昨天没来", en: "Mr. Sima did not come yesterday." },
+    { cn: "司马先生上周没来", en: "Mr. Sima did not come last week." },
+    { cn: "司马先生下周会来", en: "Mr. Sima will come next week." },
+    { cn: "司马先生下个月会来", en: "Mr. Sima will come next month." },
+    { cn: "司马先生正在讲课", en: "Mr. Sima is teaching a class." },
+    { cn: "司马先生已经离开了", en: "Mr. Sima has already left." },
+    { cn: "司马教授昨天没来", en: "Professor Sima did not come yesterday." },
+    { cn: "司马教授上周没来", en: "Professor Sima did not come last week." },
+    { cn: "司马教授下周会来", en: "Professor Sima will come next week." },
+    { cn: "司马教授下个月会来", en: "Professor Sima will come next month." },
+    { cn: "司马教授正在讲课", en: "Professor Sima is teaching a class." },
+    { cn: "司马教授已经离开了", en: "Professor Sima has already left." },
+    { cn: "诸葛老师昨天没来", en: "Teacher Zhuge did not come yesterday." },
+    { cn: "诸葛老师上周没来", en: "Teacher Zhuge did not come last week." },
+    { cn: "诸葛老师下周会来", en: "Teacher Zhuge will come next week." },
+    { cn: "诸葛老师下个月会来", en: "Teacher Zhuge will come next month." },
+    { cn: "诸葛老师正在讲课", en: "Teacher Zhuge is teaching a class." },
+    { cn: "诸葛老师已经离开了", en: "Teacher Zhuge has already left." },
+    { cn: "诸葛同学昨天没来", en: "Zhuge did not come yesterday." },
+    { cn: "诸葛同学上周没来", en: "Zhuge did not come last week." },
+    { cn: "诸葛同学下周会来", en: "Zhuge will come next week." },
+    { cn: "诸葛同学下个月会来", en: "Zhuge will come next month." },
+    { cn: "诸葛同学正在讲课", en: "Zhuge is teaching a class." },
+    { cn: "诸葛同学已经离开了", en: "Zhuge has already left." },
+    { cn: "诸葛先生昨天没来", en: "Mr. Zhuge did not come yesterday." },
+    { cn: "诸葛先生上周没来", en: "Mr. Zhuge did not come last week." },
+    { cn: "诸葛先生下周会来", en: "Mr. Zhuge will come next week." },
+    { cn: "诸葛先生下个月会来", en: "Mr. Zhuge will come next month." },
+    { cn: "诸葛先生正在讲课", en: "Mr. Zhuge is teaching a class." },
+    { cn: "诸葛先生已经离开了", en: "Mr. Zhuge has already left." },
+    { cn: "诸葛教授昨天没来", en: "Professor Zhuge did not come yesterday." },
+    { cn: "诸葛教授上周没来", en: "Professor Zhuge did not come last week." },
+    { cn: "诸葛教授下周会来", en: "Professor Zhuge will come next week." },
+    { cn: "诸葛教授下个月会来", en: "Professor Zhuge will come next month." },
+    { cn: "诸葛教授正在讲课", en: "Professor Zhuge is teaching a class." },
+    { cn: "诸葛教授已经离开了", en: "Professor Zhuge has already left." },
+    { cn: "上官老师昨天没来", en: "Teacher Shangguan did not come yesterday." },
+    { cn: "上官老师上周没来", en: "Teacher Shangguan did not come last week." },
+    { cn: "上官老师下周会来", en: "Teacher Shangguan will come next week." },
+    { cn: "上官老师下个月会来", en: "Teacher Shangguan will come next month." },
+    { cn: "上官老师正在讲课", en: "Teacher Shangguan is teaching a class." },
+    { cn: "上官老师已经离开了", en: "Teacher Shangguan has already left." },
+    { cn: "上官同学昨天没来", en: "Shangguan did not come yesterday." },
+    { cn: "上官同学上周没来", en: "Shangguan did not come last week." },
+    { cn: "上官同学下周会来", en: "Shangguan will come next week." },
+    { cn: "上官同学下个月会来", en: "Shangguan will come next month." },
+    { cn: "上官同学正在讲课", en: "Shangguan is teaching a class." },
+    { cn: "上官同学已经离开了", en: "Shangguan has already left." },
+    { cn: "上官先生昨天没来", en: "Mr. Shangguan did not come yesterday." },
+    { cn: "上官先生上周没来", en: "Mr. Shangguan did not come last week." },
+    { cn: "上官先生下周会来", en: "Mr. Shangguan will come next week." },
+    { cn: "上官先生下个月会来", en: "Mr. Shangguan will come next month." },
+    { cn: "上官先生正在讲课", en: "Mr. Shangguan is teaching a class." },
+    { cn: "上官先生已经离开了", en: "Mr. Shangguan has already left." },
+    { cn: "上官教授昨天没来", en: "Professor Shangguan did not come yesterday." },
+    { cn: "上官教授上周没来", en: "Professor Shangguan did not come last week." },
+    { cn: "上官教授下周会来", en: "Professor Shangguan will come next week." },
+    { cn: "上官教授下个月会来", en: "Professor Shangguan will come next month." },
+    { cn: "上官教授正在讲课", en: "Professor Shangguan is teaching a class." },
+    { cn: "上官教授已经离开了", en: "Professor Shangguan has already left." },
+    { cn: "慕容老师昨天没来", en: "Teacher Murong did not come yesterday." },
+    { cn: "慕容老师上周没来", en: "Teacher Murong did not come last week." },
+    { cn: "慕容老师下周会来", en: "Teacher Murong will come next week." },
+    { cn: "慕容老师下个月会来", en: "Teacher Murong will come next month." },
+    { cn: "慕容老师正在讲课", en: "Teacher Murong is teaching a class." },
+    { cn: "慕容老师已经离开了", en: "Teacher Murong has already left." },
+    { cn: "慕容同学昨天没来", en: "Murong did not come yesterday." },
+    { cn: "慕容同学上周没来", en: "Murong did not come last week." },
+    { cn: "慕容同学下周会来", en: "Murong will come next week." },
+    { cn: "慕容同学下个月会来", en: "Murong will come next month." },
+    { cn: "慕容同学正在讲课", en: "Murong is teaching a class." },
+    { cn: "慕容同学已经离开了", en: "Murong has already left." },
+    { cn: "慕容先生昨天没来", en: "Mr. Murong did not come yesterday." },
+    { cn: "慕容先生上周没来", en: "Mr. Murong did not come last week." },
+    { cn: "慕容先生下周会来", en: "Mr. Murong will come next week." },
+    { cn: "慕容先生下个月会来", en: "Mr. Murong will come next month." },
+    { cn: "慕容先生正在讲课", en: "Mr. Murong is teaching a class." },
+    { cn: "慕容先生已经离开了", en: "Mr. Murong has already left." },
+    { cn: "慕容教授昨天没来", en: "Professor Murong did not come yesterday." },
+    { cn: "慕容教授上周没来", en: "Professor Murong did not come last week." },
+    { cn: "慕容教授下周会来", en: "Professor Murong will come next week." },
+    { cn: "慕容教授下个月会来", en: "Professor Murong will come next month." },
+    { cn: "慕容教授正在讲课", en: "Professor Murong is teaching a class." },
+    { cn: "慕容教授已经离开了", en: "Professor Murong has already left." },
+    { cn: "司徒老师昨天没来", en: "Teacher Situ did not come yesterday." },
+    { cn: "司徒老师上周没来", en: "Teacher Situ did not come last week." },
+    { cn: "司徒老师下周会来", en: "Teacher Situ will come next week." },
+    { cn: "司徒老师下个月会来", en: "Teacher Situ will come next month." },
+    { cn: "司徒老师正在讲课", en: "Teacher Situ is teaching a class." },
+    { cn: "司徒老师已经离开了", en: "Teacher Situ has already left." },
+    { cn: "司徒同学昨天没来", en: "Situ did not come yesterday." },
+    { cn: "司徒同学上周没来", en: "Situ did not come last week." },
+    { cn: "司徒同学下周会来", en: "Situ will come next week." },
+    { cn: "司徒同学下个月会来", en: "Situ will come next month." },
+    { cn: "司徒同学正在讲课", en: "Situ is teaching a class." },
+    { cn: "司徒同学已经离开了", en: "Situ has already left." },
+    { cn: "司徒先生昨天没来", en: "Mr. Situ did not come yesterday." },
+    { cn: "司徒先生上周没来", en: "Mr. Situ did not come last week." },
+    { cn: "司徒先生下周会来", en: "Mr. Situ will come next week." },
+    { cn: "司徒先生下个月会来", en: "Mr. Situ will come next month." },
+    { cn: "司徒先生正在讲课", en: "Mr. Situ is teaching a class." },
+    { cn: "司徒先生已经离开了", en: "Mr. Situ has already left." },
+    { cn: "司徒教授昨天没来", en: "Professor Situ did not come yesterday." },
+    { cn: "司徒教授上周没来", en: "Professor Situ did not come last week." },
+    { cn: "司徒教授下周会来", en: "Professor Situ will come next week." },
+    { cn: "司徒教授下个月会来", en: "Professor Situ will come next month." },
+    { cn: "司徒教授正在讲课", en: "Professor Situ is teaching a class." },
+    { cn: "司徒教授已经离开了", en: "Professor Situ has already left." },
+    { cn: "我昨天正在看书", en: "I was reading a book yesterday." },
+    { cn: "昨天我正在看书", en: "I was reading a book yesterday." },
+    { cn: "我昨天正在写信", en: "I was writing a letter yesterday." },
+    { cn: "昨天我正在写信", en: "I was writing a letter yesterday." },
+    { cn: "我昨天正在做饭", en: "I was cooking yesterday." },
+    { cn: "昨天我正在做饭", en: "I was cooking yesterday." },
+    { cn: "我昨天正在听音乐", en: "I was listening to music yesterday." },
+    { cn: "昨天我正在听音乐", en: "I was listening to music yesterday." },
+    { cn: "我昨天正在打球", en: "I was playing ball yesterday." },
+    { cn: "昨天我正在打球", en: "I was playing ball yesterday." },
+    { cn: "我昨天正在工作", en: "I was working yesterday." },
+    { cn: "昨天我正在工作", en: "I was working yesterday." },
+    { cn: "你昨天正在看书", en: "You were reading a book yesterday." },
+    { cn: "昨天你正在看书", en: "You were reading a book yesterday." },
+    { cn: "你昨天正在写信", en: "You were writing a letter yesterday." },
+    { cn: "昨天你正在写信", en: "You were writing a letter yesterday." },
+    { cn: "你昨天正在做饭", en: "You were cooking yesterday." },
+    { cn: "昨天你正在做饭", en: "You were cooking yesterday." },
+    { cn: "你昨天正在听音乐", en: "You were listening to music yesterday." },
+    { cn: "昨天你正在听音乐", en: "You were listening to music yesterday." },
+    { cn: "你昨天正在打球", en: "You were playing ball yesterday." },
+    { cn: "昨天你正在打球", en: "You were playing ball yesterday." },
+    { cn: "你昨天正在工作", en: "You were working yesterday." },
+    { cn: "昨天你正在工作", en: "You were working yesterday." },
+    { cn: "他昨天正在看书", en: "He was reading a book yesterday." },
+    { cn: "昨天他正在看书", en: "He was reading a book yesterday." },
+    { cn: "他昨天正在写信", en: "He was writing a letter yesterday." },
+    { cn: "昨天他正在写信", en: "He was writing a letter yesterday." },
+    { cn: "他昨天正在做饭", en: "He was cooking yesterday." },
+    { cn: "昨天他正在做饭", en: "He was cooking yesterday." },
+    { cn: "他昨天正在听音乐", en: "He was listening to music yesterday." },
+    { cn: "昨天他正在听音乐", en: "He was listening to music yesterday." },
+    { cn: "他昨天正在打球", en: "He was playing ball yesterday." },
+    { cn: "昨天他正在打球", en: "He was playing ball yesterday." },
+    { cn: "他昨天正在工作", en: "He was working yesterday." },
+    { cn: "昨天他正在工作", en: "He was working yesterday." },
+    { cn: "她昨天正在看书", en: "She was reading a book yesterday." },
+    { cn: "昨天她正在看书", en: "She was reading a book yesterday." },
+    { cn: "她昨天正在写信", en: "She was writing a letter yesterday." },
+    { cn: "昨天她正在写信", en: "She was writing a letter yesterday." },
+    { cn: "她昨天正在做饭", en: "She was cooking yesterday." },
+    { cn: "昨天她正在做饭", en: "She was cooking yesterday." },
+    { cn: "她昨天正在听音乐", en: "She was listening to music yesterday." },
+    { cn: "昨天她正在听音乐", en: "She was listening to music yesterday." },
+    { cn: "她昨天正在打球", en: "She was playing ball yesterday." },
+    { cn: "昨天她正在打球", en: "She was playing ball yesterday." },
+    { cn: "她昨天正在工作", en: "She was working yesterday." },
+    { cn: "昨天她正在工作", en: "She was working yesterday." },
+    { cn: "我们昨天正在看书", en: "We were reading a book yesterday." },
+    { cn: "昨天我们正在看书", en: "We were reading a book yesterday." },
+    { cn: "我们昨天正在写信", en: "We were writing a letter yesterday." },
+    { cn: "昨天我们正在写信", en: "We were writing a letter yesterday." },
+    { cn: "我们昨天正在做饭", en: "We were cooking yesterday." },
+    { cn: "昨天我们正在做饭", en: "We were cooking yesterday." },
+    { cn: "我们昨天正在听音乐", en: "We were listening to music yesterday." },
+    { cn: "昨天我们正在听音乐", en: "We were listening to music yesterday." },
+    { cn: "我们昨天正在打球", en: "We were playing ball yesterday." },
+    { cn: "昨天我们正在打球", en: "We were playing ball yesterday." },
+    { cn: "我们昨天正在工作", en: "We were working yesterday." },
+    { cn: "昨天我们正在工作", en: "We were working yesterday." },
+    { cn: "他们昨天正在看书", en: "They were reading a book yesterday." },
+    { cn: "昨天他们正在看书", en: "They were reading a book yesterday." },
+    { cn: "他们昨天正在写信", en: "They were writing a letter yesterday." },
+    { cn: "昨天他们正在写信", en: "They were writing a letter yesterday." },
+    { cn: "他们昨天正在做饭", en: "They were cooking yesterday." },
+    { cn: "昨天他们正在做饭", en: "They were cooking yesterday." },
+    { cn: "他们昨天正在听音乐", en: "They were listening to music yesterday." },
+    { cn: "昨天他们正在听音乐", en: "They were listening to music yesterday." },
+    { cn: "他们昨天正在打球", en: "They were playing ball yesterday." },
+    { cn: "昨天他们正在打球", en: "They were playing ball yesterday." },
+    { cn: "他们昨天正在工作", en: "They were working yesterday." },
+    { cn: "昨天他们正在工作", en: "They were working yesterday." },
+    { cn: "我刚吃完晚饭", en: "I have just eaten dinner." },
+    { cn: "我已经吃完晚饭", en: "I have already eaten dinner." },
+    { cn: "我刚做完作业", en: "I have just finished homework." },
+    { cn: "我已经做完作业", en: "I have already finished homework." },
+    { cn: "我刚看完这本书", en: "I have just read this book." },
+    { cn: "我已经看完这本书", en: "I have already read this book." },
+    { cn: "我刚离开", en: "I have just left." },
+    { cn: "我已经离开", en: "I have already left." },
+    { cn: "我刚到", en: "I have just arrived." },
+    { cn: "我已经到", en: "I have already arrived." },
+    { cn: "你刚吃完晚饭", en: "You have just eaten dinner." },
+    { cn: "你已经吃完晚饭", en: "You have already eaten dinner." },
+    { cn: "你刚做完作业", en: "You have just finished homework." },
+    { cn: "你已经做完作业", en: "You have already finished homework." },
+    { cn: "你刚看完这本书", en: "You have just read this book." },
+    { cn: "你已经看完这本书", en: "You have already read this book." },
+    { cn: "你刚离开", en: "You have just left." },
+    { cn: "你已经离开", en: "You have already left." },
+    { cn: "你刚到", en: "You have just arrived." },
+    { cn: "你已经到", en: "You have already arrived." },
+    { cn: "他刚吃完晚饭", en: "He has just eaten dinner." },
+    { cn: "他已经吃完晚饭", en: "He has already eaten dinner." },
+    { cn: "他刚做完作业", en: "He has just finished homework." },
+    { cn: "他已经做完作业", en: "He has already finished homework." },
+    { cn: "他刚看完这本书", en: "He has just read this book." },
+    { cn: "他已经看完这本书", en: "He has already read this book." },
+    { cn: "他刚离开", en: "He has just left." },
+    { cn: "他已经离开", en: "He has already left." },
+    { cn: "他刚到", en: "He has just arrived." },
+    { cn: "他已经到", en: "He has already arrived." },
+    { cn: "她刚吃完晚饭", en: "She has just eaten dinner." },
+    { cn: "她已经吃完晚饭", en: "She has already eaten dinner." },
+    { cn: "她刚做完作业", en: "She has just finished homework." },
+    { cn: "她已经做完作业", en: "She has already finished homework." },
+    { cn: "她刚看完这本书", en: "She has just read this book." },
+    { cn: "她已经看完这本书", en: "She has already read this book." },
+    { cn: "她刚离开", en: "She has just left." },
+    { cn: "她已经离开", en: "She has already left." },
+    { cn: "她刚到", en: "She has just arrived." },
+    { cn: "她已经到", en: "She has already arrived." },
+    { cn: "我们刚吃完晚饭", en: "We have just eaten dinner." },
+    { cn: "我们已经吃完晚饭", en: "We have already eaten dinner." },
+    { cn: "我们刚做完作业", en: "We have just finished homework." },
+    { cn: "我们已经做完作业", en: "We have already finished homework." },
+    { cn: "我们刚看完这本书", en: "We have just read this book." },
+    { cn: "我们已经看完这本书", en: "We have already read this book." },
+    { cn: "我们刚离开", en: "We have just left." },
+    { cn: "我们已经离开", en: "We have already left." },
+    { cn: "我们刚到", en: "We have just arrived." },
+    { cn: "我们已经到", en: "We have already arrived." },
+    { cn: "他们刚吃完晚饭", en: "They have just eaten dinner." },
+    { cn: "他们已经吃完晚饭", en: "They have already eaten dinner." },
+    { cn: "他们刚做完作业", en: "They have just finished homework." },
+    { cn: "他们已经做完作业", en: "They have already finished homework." },
+    { cn: "他们刚看完这本书", en: "They have just read this book." },
+    { cn: "他们已经看完这本书", en: "They have already read this book." },
+    { cn: "他们刚离开", en: "They have just left." },
+    { cn: "他们已经离开", en: "They have already left." },
+    { cn: "他们刚到", en: "They have just arrived." },
+    { cn: "他们已经到", en: "They have already arrived." },
+    { cn: "我明天会回来", en: "I will come back tomorrow." },
+    { cn: "我明天会出发", en: "I will set off tomorrow." },
+    { cn: "我明天会下雪", en: "I will snow tomorrow." },
+    { cn: "我明天会结束", en: "I will finish tomorrow." },
+    { cn: "我下周会回来", en: "I will come back next week." },
+    { cn: "我下周会出发", en: "I will set off next week." },
+    { cn: "我下周会下雪", en: "I will snow next week." },
+    { cn: "我下周会结束", en: "I will finish next week." },
+    { cn: "我明年会回来", en: "I will come back next year." },
+    { cn: "我明年会出发", en: "I will set off next year." },
+    { cn: "我明年会下雪", en: "I will snow next year." },
+    { cn: "我明年会结束", en: "I will finish next year." },
+    { cn: "我下个月会回来", en: "I will come back next month." },
+    { cn: "我下个月会出发", en: "I will set off next month." },
+    { cn: "我下个月会下雪", en: "I will snow next month." },
+    { cn: "我下个月会结束", en: "I will finish next month." },
+    { cn: "我下下周会回来", en: "I will come back the week after next." },
+    { cn: "我下下周会出发", en: "I will set off the week after next." },
+    { cn: "我下下周会下雪", en: "I will snow the week after next." },
+    { cn: "我下下周会开始", en: "I will start the week after next." },
+    { cn: "我下下周会结束", en: "I will finish the week after next." },
+    { cn: "你明天会回来", en: "You will come back tomorrow." },
+    { cn: "你明天会出发", en: "You will set off tomorrow." },
+    { cn: "你明天会下雪", en: "You will snow tomorrow." },
+    { cn: "你明天会结束", en: "You will finish tomorrow." },
+    { cn: "你下周会回来", en: "You will come back next week." },
+    { cn: "你下周会出发", en: "You will set off next week." },
+    { cn: "你下周会下雪", en: "You will snow next week." },
+    { cn: "你下周会结束", en: "You will finish next week." },
+    { cn: "你明年会回来", en: "You will come back next year." },
+    { cn: "你明年会出发", en: "You will set off next year." },
+    { cn: "你明年会下雪", en: "You will snow next year." },
+    { cn: "你明年会结束", en: "You will finish next year." },
+    { cn: "你下个月会回来", en: "You will come back next month." },
+    { cn: "你下个月会出发", en: "You will set off next month." },
+    { cn: "你下个月会下雪", en: "You will snow next month." },
+    { cn: "你下个月会结束", en: "You will finish next month." },
+    { cn: "你下下周会回来", en: "You will come back the week after next." },
+    { cn: "你下下周会出发", en: "You will set off the week after next." },
+    { cn: "你下下周会下雪", en: "You will snow the week after next." },
+    { cn: "你下下周会开始", en: "You will start the week after next." },
+    { cn: "你下下周会结束", en: "You will finish the week after next." },
+    { cn: "他明天会回来", en: "He will come back tomorrow." },
+    { cn: "他明天会出发", en: "He will set off tomorrow." },
+    { cn: "他明天会下雪", en: "He will snow tomorrow." },
+    { cn: "他明天会结束", en: "He will finish tomorrow." },
+    { cn: "他下周会回来", en: "He will come back next week." },
+    { cn: "他下周会出发", en: "He will set off next week." },
+    { cn: "他下周会下雪", en: "He will snow next week." },
+    { cn: "他下周会结束", en: "He will finish next week." },
+    { cn: "他明年会回来", en: "He will come back next year." },
+    { cn: "他明年会出发", en: "He will set off next year." },
+    { cn: "他明年会下雪", en: "He will snow next year." },
+    { cn: "他明年会结束", en: "He will finish next year." },
+    { cn: "他下个月会回来", en: "He will come back next month." },
+    { cn: "他下个月会出发", en: "He will set off next month." },
+    { cn: "他下个月会下雪", en: "He will snow next month." },
+    { cn: "他下个月会结束", en: "He will finish next month." },
+    { cn: "他下下周会回来", en: "He will come back the week after next." },
+    { cn: "他下下周会出发", en: "He will set off the week after next." },
+    { cn: "他下下周会下雪", en: "He will snow the week after next." },
+    { cn: "他下下周会开始", en: "He will start the week after next." },
+    { cn: "他下下周会结束", en: "He will finish the week after next." },
+    { cn: "她明天会回来", en: "She will come back tomorrow." },
+    { cn: "她明天会出发", en: "She will set off tomorrow." },
+    { cn: "她明天会下雪", en: "She will snow tomorrow." },
+    { cn: "她明天会结束", en: "She will finish tomorrow." },
+    { cn: "她下周会回来", en: "She will come back next week." },
+    { cn: "她下周会出发", en: "She will set off next week." },
+    { cn: "她下周会下雪", en: "She will snow next week." },
+    { cn: "她下周会结束", en: "She will finish next week." },
+    { cn: "她明年会回来", en: "She will come back next year." },
+    { cn: "她明年会出发", en: "She will set off next year." },
+    { cn: "她明年会下雪", en: "She will snow next year." },
+    { cn: "她明年会结束", en: "She will finish next year." },
+    { cn: "她下个月会回来", en: "She will come back next month." },
+    { cn: "她下个月会出发", en: "She will set off next month." },
+    { cn: "她下个月会下雪", en: "She will snow next month." },
+    { cn: "她下个月会结束", en: "She will finish next month." },
+    { cn: "她下下周会回来", en: "She will come back the week after next." },
+    { cn: "她下下周会出发", en: "She will set off the week after next." },
+    { cn: "她下下周会下雪", en: "She will snow the week after next." },
+    { cn: "她下下周会开始", en: "She will start the week after next." },
+    { cn: "她下下周会结束", en: "She will finish the week after next." },
+    { cn: "明天下午会下雪", en: "It will snow tomorrow afternoon." },
+    { cn: "下下周会下雪", en: "It will snow the week after next." },
+    { cn: "闫妮是我的同学", en: "Yan Ni is my classmate." },
+    { cn: "闫妮很喜欢咖啡", en: "Yan Ni likes coffee very much." },
+    { cn: "闫妮下周会来", en: "Yan Ni will come next week." },
+    { cn: "闫妮去年住在北京", en: "Yan Ni lived in Beijing last year." },
+    { cn: "闫妮正在看书", en: "Yan Ni is reading a book." },
+    { cn: "闫妮明天会来", en: "Yan Ni will come tomorrow." },
+    { cn: "闫妮昨天来了", en: "Yan Ni came yesterday." },
+    { cn: "闫妮今天很忙", en: "Yan Ni is very busy today." },
+    { cn: "闫妮喜欢喝茶", en: "Yan Ni likes drinking tea." },
+    { cn: "闫妮是我的老师", en: "Yan Ni is my teacher." },
+    { cn: "闫妮是我的朋友", en: "Yan Ni is my friend." },
+    { cn: "闫妮正在讲课", en: "Yan Ni is teaching a class." },
+    { cn: "闫妮正在看病", en: "Yan Ni is seeing a patient." },
+    { cn: "我昨天见了闫妮", en: "I met Yan Ni yesterday." },
+    { cn: "我见了闫妮", en: "I met Yan Ni." },
+    { cn: "请把这本书给闫妮", en: "Please give this book to Yan Ni." },
+    { cn: "小明和闫妮一起走了", en: "Xiaoming and Yan Ni left together." },
+    { cn: "王老师在等闫妮", en: "Teacher Wang is waiting for Yan Ni." },
+    { cn: "这是闫妮的书", en: "This is Yan Ni's book." },
+    { cn: "闫妮和我是朋友", en: "Yan Ni and I are friends." },
+    { cn: "我认识闫妮", en: "I know Yan Ni." },
+    { cn: "闫妮在哪里", en: "Where is Yan Ni?" },
+    { cn: "闫妮很喜欢这本书", en: "Yan Ni likes this book very much." },
+    { cn: "我明天去见闫妮", en: "I will meet Yan Ni tomorrow." },
+    { cn: "闫妮昨天去了上海", en: "Yan Ni went to Shanghai yesterday." },
+    { cn: "闫妮正在做饭", en: "Yan Ni is cooking dinner." },
+    { cn: "闫妮已经吃过了", en: "Yan Ni has already eaten." },
+    { cn: "闫妮的书很有意思", en: "Yan Ni's book is very interesting." },
+    { cn: "张沐辰是我的同学", en: "Zhang Mu Chen is my classmate." },
+    { cn: "张沐辰很喜欢咖啡", en: "Zhang Mu Chen likes coffee very much." },
+    { cn: "张沐辰下周会来", en: "Zhang Mu Chen will come next week." },
+    { cn: "张沐辰去年住在北京", en: "Zhang Mu Chen lived in Beijing last year." },
+    { cn: "张沐辰正在看书", en: "Zhang Mu Chen is reading a book." },
+    { cn: "张沐辰明天会来", en: "Zhang Mu Chen will come tomorrow." },
+    { cn: "张沐辰昨天来了", en: "Zhang Mu Chen came yesterday." },
+    { cn: "张沐辰今天很忙", en: "Zhang Mu Chen is very busy today." },
+    { cn: "张沐辰喜欢喝茶", en: "Zhang Mu Chen likes drinking tea." },
+    { cn: "张沐辰是我的老师", en: "Zhang Mu Chen is my teacher." },
+    { cn: "张沐辰是我的朋友", en: "Zhang Mu Chen is my friend." },
+    { cn: "张沐辰正在讲课", en: "Zhang Mu Chen is teaching a class." },
+    { cn: "张沐辰正在看病", en: "Zhang Mu Chen is seeing a patient." },
+    { cn: "我昨天见了张沐辰", en: "I met Zhang Mu Chen yesterday." },
+    { cn: "我见了张沐辰", en: "I met Zhang Mu Chen." },
+    { cn: "请把这本书给张沐辰", en: "Please give this book to Zhang Mu Chen." },
+    { cn: "小明和张沐辰一起走了", en: "Xiaoming and Zhang Mu Chen left together." },
+    { cn: "王老师在等张沐辰", en: "Teacher Wang is waiting for Zhang Mu Chen." },
+    { cn: "这是张沐辰的书", en: "This is Zhang Mu Chen's book." },
+    { cn: "张沐辰和我是朋友", en: "Zhang Mu Chen and I are friends." },
+    { cn: "我认识张沐辰", en: "I know Zhang Mu Chen." },
+    { cn: "张沐辰在哪里", en: "Where is Zhang Mu Chen?" },
+    { cn: "张沐辰很喜欢这本书", en: "Zhang Mu Chen likes this book very much." },
+    { cn: "我明天去见张沐辰", en: "I will meet Zhang Mu Chen tomorrow." },
+    { cn: "张沐辰昨天去了上海", en: "Zhang Mu Chen went to Shanghai yesterday." },
+    { cn: "张沐辰正在做饭", en: "Zhang Mu Chen is cooking dinner." },
+    { cn: "张沐辰已经吃过了", en: "Zhang Mu Chen has already eaten." },
+    { cn: "张沐辰的书很有意思", en: "Zhang Mu Chen's book is very interesting." },
+    { cn: "林知远是我的同学", en: "Lin Zhi Yuan is my classmate." },
+    { cn: "林知远很喜欢咖啡", en: "Lin Zhi Yuan likes coffee very much." },
+    { cn: "林知远下周会来", en: "Lin Zhi Yuan will come next week." },
+    { cn: "林知远去年住在北京", en: "Lin Zhi Yuan lived in Beijing last year." },
+    { cn: "林知远正在看书", en: "Lin Zhi Yuan is reading a book." },
+    { cn: "林知远明天会来", en: "Lin Zhi Yuan will come tomorrow." },
+    { cn: "林知远昨天来了", en: "Lin Zhi Yuan came yesterday." },
+    { cn: "林知远今天很忙", en: "Lin Zhi Yuan is very busy today." },
+    { cn: "林知远喜欢喝茶", en: "Lin Zhi Yuan likes drinking tea." },
+    { cn: "林知远是我的老师", en: "Lin Zhi Yuan is my teacher." },
+    { cn: "林知远是我的朋友", en: "Lin Zhi Yuan is my friend." },
+    { cn: "林知远正在讲课", en: "Lin Zhi Yuan is teaching a class." },
+    { cn: "林知远正在看病", en: "Lin Zhi Yuan is seeing a patient." },
+    { cn: "我昨天见了林知远", en: "I met Lin Zhi Yuan yesterday." },
+    { cn: "我见了林知远", en: "I met Lin Zhi Yuan." },
+    { cn: "请把这本书给林知远", en: "Please give this book to Lin Zhi Yuan." },
+    { cn: "小明和林知远一起走了", en: "Xiaoming and Lin Zhi Yuan left together." },
+    { cn: "王老师在等林知远", en: "Teacher Wang is waiting for Lin Zhi Yuan." },
+    { cn: "这是林知远的书", en: "This is Lin Zhi Yuan's book." },
+    { cn: "林知远和我是朋友", en: "Lin Zhi Yuan and I are friends." },
+    { cn: "我认识林知远", en: "I know Lin Zhi Yuan." },
+    { cn: "林知远在哪里", en: "Where is Lin Zhi Yuan?" },
+    { cn: "林知远很喜欢这本书", en: "Lin Zhi Yuan likes this book very much." },
+    { cn: "我明天去见林知远", en: "I will meet Lin Zhi Yuan tomorrow." },
+    { cn: "林知远昨天去了上海", en: "Lin Zhi Yuan went to Shanghai yesterday." },
+    { cn: "林知远正在做饭", en: "Lin Zhi Yuan is cooking dinner." },
+    { cn: "林知远已经吃过了", en: "Lin Zhi Yuan has already eaten." },
+    { cn: "林知远的书很有意思", en: "Lin Zhi Yuan's book is very interesting." },
+    { cn: "欧阳明是我的同学", en: "Ouyang Ming is my classmate." },
+    { cn: "欧阳明很喜欢咖啡", en: "Ouyang Ming likes coffee very much." },
+    { cn: "欧阳明下周会来", en: "Ouyang Ming will come next week." },
+    { cn: "欧阳明去年住在北京", en: "Ouyang Ming lived in Beijing last year." },
+    { cn: "欧阳明正在看书", en: "Ouyang Ming is reading a book." },
+    { cn: "欧阳明明天会来", en: "Ouyang Ming will come tomorrow." },
+    { cn: "欧阳明昨天来了", en: "Ouyang Ming came yesterday." },
+    { cn: "欧阳明今天很忙", en: "Ouyang Ming is very busy today." },
+    { cn: "欧阳明喜欢喝茶", en: "Ouyang Ming likes drinking tea." },
+    { cn: "欧阳明是我的老师", en: "Ouyang Ming is my teacher." },
+    { cn: "欧阳明是我的朋友", en: "Ouyang Ming is my friend." },
+    { cn: "欧阳明正在讲课", en: "Ouyang Ming is teaching a class." },
+    { cn: "欧阳明正在看病", en: "Ouyang Ming is seeing a patient." },
+    { cn: "我昨天见了欧阳明", en: "I met Ouyang Ming yesterday." },
+    { cn: "我见了欧阳明", en: "I met Ouyang Ming." },
+    { cn: "请把这本书给欧阳明", en: "Please give this book to Ouyang Ming." },
+    { cn: "小明和欧阳明一起走了", en: "Xiaoming and Ouyang Ming left together." },
+    { cn: "王老师在等欧阳明", en: "Teacher Wang is waiting for Ouyang Ming." },
+    { cn: "这是欧阳明的书", en: "This is Ouyang Ming's book." },
+    { cn: "欧阳明和我是朋友", en: "Ouyang Ming and I are friends." },
+    { cn: "我认识欧阳明", en: "I know Ouyang Ming." },
+    { cn: "欧阳明在哪里", en: "Where is Ouyang Ming?" },
+    { cn: "欧阳明很喜欢这本书", en: "Ouyang Ming likes this book very much." },
+    { cn: "我明天去见欧阳明", en: "I will meet Ouyang Ming tomorrow." },
+    { cn: "欧阳明昨天去了上海", en: "Ouyang Ming went to Shanghai yesterday." },
+    { cn: "欧阳明正在做饭", en: "Ouyang Ming is cooking dinner." },
+    { cn: "欧阳明已经吃过了", en: "Ouyang Ming has already eaten." },
+    { cn: "欧阳明的书很有意思", en: "Ouyang Ming's book is very interesting." },
+    { cn: "奚教授是我的同学", en: "Professor Xi is my classmate." },
+    { cn: "奚教授很喜欢咖啡", en: "Professor Xi likes coffee very much." },
+    { cn: "奚教授下周会来", en: "Professor Xi will come next week." },
+    { cn: "奚教授去年住在北京", en: "Professor Xi lived in Beijing last year." },
+    { cn: "奚教授正在看书", en: "Professor Xi is reading a book." },
+    { cn: "奚教授明天会来", en: "Professor Xi will come tomorrow." },
+    { cn: "奚教授昨天来了", en: "Professor Xi came yesterday." },
+    { cn: "奚教授今天很忙", en: "Professor Xi is very busy today." },
+    { cn: "奚教授喜欢喝茶", en: "Professor Xi likes drinking tea." },
+    { cn: "奚教授是我的老师", en: "Professor Xi is my teacher." },
+    { cn: "奚教授是我的朋友", en: "Professor Xi is my friend." },
+    { cn: "奚教授正在讲课", en: "Professor Xi is teaching a class." },
+    { cn: "奚教授正在看病", en: "Professor Xi is seeing a patient." },
+    { cn: "我昨天见了奚教授", en: "I met Professor Xi yesterday." },
+    { cn: "我见了奚教授", en: "I met Professor Xi." },
+    { cn: "请把这本书给奚教授", en: "Please give this book to Professor Xi." },
+    { cn: "小明和奚教授一起走了", en: "Xiaoming and Professor Xi left together." },
+    { cn: "王老师在等奚教授", en: "Teacher Wang is waiting for Professor Xi." },
+    { cn: "这是奚教授的书", en: "This is Professor Xi's book." },
+    { cn: "奚教授和我是朋友", en: "Professor Xi and I are friends." },
+    { cn: "我认识奚教授", en: "I know Professor Xi." },
+    { cn: "奚教授在哪里", en: "Where is Professor Xi?" },
+    { cn: "奚教授很喜欢这本书", en: "Professor Xi likes this book very much." },
+    { cn: "我明天去见奚教授", en: "I will meet Professor Xi tomorrow." },
+    { cn: "奚教授昨天去了上海", en: "Professor Xi went to Shanghai yesterday." },
+    { cn: "奚教授正在做饭", en: "Professor Xi is cooking dinner." },
+    { cn: "奚教授已经吃过了", en: "Professor Xi has already eaten." },
+    { cn: "奚教授的书很有意思", en: "Professor Xi's book is very interesting." },
+    { cn: "苏念安是我的同学", en: "Su Nian An is my classmate." },
+    { cn: "苏念安很喜欢咖啡", en: "Su Nian An likes coffee very much." },
+    { cn: "苏念安下周会来", en: "Su Nian An will come next week." },
+    { cn: "苏念安去年住在北京", en: "Su Nian An lived in Beijing last year." },
+    { cn: "苏念安正在看书", en: "Su Nian An is reading a book." },
+    { cn: "苏念安明天会来", en: "Su Nian An will come tomorrow." },
+    { cn: "苏念安昨天来了", en: "Su Nian An came yesterday." },
+    { cn: "苏念安今天很忙", en: "Su Nian An is very busy today." },
+    { cn: "苏念安喜欢喝茶", en: "Su Nian An likes drinking tea." },
+    { cn: "苏念安是我的老师", en: "Su Nian An is my teacher." },
+    { cn: "苏念安是我的朋友", en: "Su Nian An is my friend." },
+    { cn: "苏念安正在讲课", en: "Su Nian An is teaching a class." },
+    { cn: "苏念安正在看病", en: "Su Nian An is seeing a patient." },
+    { cn: "我昨天见了苏念安", en: "I met Su Nian An yesterday." },
+    { cn: "我见了苏念安", en: "I met Su Nian An." },
+    { cn: "请把这本书给苏念安", en: "Please give this book to Su Nian An." },
+    { cn: "小明和苏念安一起走了", en: "Xiaoming and Su Nian An left together." },
+    { cn: "王老师在等苏念安", en: "Teacher Wang is waiting for Su Nian An." },
+    { cn: "这是苏念安的书", en: "This is Su Nian An's book." },
+    { cn: "苏念安和我是朋友", en: "Su Nian An and I are friends." },
+    { cn: "我认识苏念安", en: "I know Su Nian An." },
+    { cn: "苏念安在哪里", en: "Where is Su Nian An?" },
+    { cn: "苏念安很喜欢这本书", en: "Su Nian An likes this book very much." },
+    { cn: "我明天去见苏念安", en: "I will meet Su Nian An tomorrow." },
+    { cn: "苏念安昨天去了上海", en: "Su Nian An went to Shanghai yesterday." },
+    { cn: "苏念安正在做饭", en: "Su Nian An is cooking dinner." },
+    { cn: "苏念安已经吃过了", en: "Su Nian An has already eaten." },
+    { cn: "苏念安的书很有意思", en: "Su Nian An's book is very interesting." },
+    { cn: "沈亦舟是我的同学", en: "Shen Yi Zhou is my classmate." },
+    { cn: "沈亦舟很喜欢咖啡", en: "Shen Yi Zhou likes coffee very much." },
+    { cn: "沈亦舟下周会来", en: "Shen Yi Zhou will come next week." },
+    { cn: "沈亦舟去年住在北京", en: "Shen Yi Zhou lived in Beijing last year." },
+    { cn: "沈亦舟正在看书", en: "Shen Yi Zhou is reading a book." },
+    { cn: "沈亦舟明天会来", en: "Shen Yi Zhou will come tomorrow." },
+    { cn: "沈亦舟昨天来了", en: "Shen Yi Zhou came yesterday." },
+    { cn: "沈亦舟今天很忙", en: "Shen Yi Zhou is very busy today." },
+    { cn: "沈亦舟喜欢喝茶", en: "Shen Yi Zhou likes drinking tea." },
+    { cn: "沈亦舟是我的老师", en: "Shen Yi Zhou is my teacher." },
+    { cn: "沈亦舟是我的朋友", en: "Shen Yi Zhou is my friend." },
+    { cn: "沈亦舟正在讲课", en: "Shen Yi Zhou is teaching a class." },
+    { cn: "沈亦舟正在看病", en: "Shen Yi Zhou is seeing a patient." },
+    { cn: "我昨天见了沈亦舟", en: "I met Shen Yi Zhou yesterday." },
+    { cn: "我见了沈亦舟", en: "I met Shen Yi Zhou." },
+    { cn: "请把这本书给沈亦舟", en: "Please give this book to Shen Yi Zhou." },
+    { cn: "小明和沈亦舟一起走了", en: "Xiaoming and Shen Yi Zhou left together." },
+    { cn: "王老师在等沈亦舟", en: "Teacher Wang is waiting for Shen Yi Zhou." },
+    { cn: "这是沈亦舟的书", en: "This is Shen Yi Zhou's book." },
+    { cn: "沈亦舟和我是朋友", en: "Shen Yi Zhou and I are friends." },
+    { cn: "我认识沈亦舟", en: "I know Shen Yi Zhou." },
+    { cn: "沈亦舟在哪里", en: "Where is Shen Yi Zhou?" },
+    { cn: "沈亦舟很喜欢这本书", en: "Shen Yi Zhou likes this book very much." },
+    { cn: "我明天去见沈亦舟", en: "I will meet Shen Yi Zhou tomorrow." },
+    { cn: "沈亦舟昨天去了上海", en: "Shen Yi Zhou went to Shanghai yesterday." },
+    { cn: "沈亦舟正在做饭", en: "Shen Yi Zhou is cooking dinner." },
+    { cn: "沈亦舟已经吃过了", en: "Shen Yi Zhou has already eaten." },
+    { cn: "沈亦舟的书很有意思", en: "Shen Yi Zhou's book is very interesting." },
+    { cn: "崔老师是我的同学", en: "Teacher Cui is my classmate." },
+    { cn: "崔老师很喜欢咖啡", en: "Teacher Cui likes coffee very much." },
+    { cn: "崔老师下周会来", en: "Teacher Cui will come next week." },
+    { cn: "崔老师去年住在北京", en: "Teacher Cui lived in Beijing last year." },
+    { cn: "崔老师正在看书", en: "Teacher Cui is reading a book." },
+    { cn: "崔老师明天会来", en: "Teacher Cui will come tomorrow." },
+    { cn: "崔老师昨天来了", en: "Teacher Cui came yesterday." },
+    { cn: "崔老师今天很忙", en: "Teacher Cui is very busy today." },
+    { cn: "崔老师喜欢喝茶", en: "Teacher Cui likes drinking tea." },
+    { cn: "崔老师是我的老师", en: "Teacher Cui is my teacher." },
+    { cn: "崔老师是我的朋友", en: "Teacher Cui is my friend." },
+    { cn: "崔老师正在讲课", en: "Teacher Cui is teaching a class." },
+    { cn: "崔老师正在看病", en: "Teacher Cui is seeing a patient." },
+    { cn: "我昨天见了崔老师", en: "I met Teacher Cui yesterday." },
+    { cn: "我见了崔老师", en: "I met Teacher Cui." },
+    { cn: "请把这本书给崔老师", en: "Please give this book to Teacher Cui." },
+    { cn: "小明和崔老师一起走了", en: "Xiaoming and Teacher Cui left together." },
+    { cn: "王老师在等崔老师", en: "Teacher Wang is waiting for Teacher Cui." },
+    { cn: "这是崔老师的书", en: "This is Teacher Cui's book." },
+    { cn: "崔老师和我是朋友", en: "Teacher Cui and I are friends." },
+    { cn: "我认识崔老师", en: "I know Teacher Cui." },
+    { cn: "崔老师在哪里", en: "Where is Teacher Cui?" },
+    { cn: "崔老师很喜欢这本书", en: "Teacher Cui likes this book very much." },
+    { cn: "我明天去见崔老师", en: "I will meet Teacher Cui tomorrow." },
+    { cn: "崔老师昨天去了上海", en: "Teacher Cui went to Shanghai yesterday." },
+    { cn: "崔老师正在做饭", en: "Teacher Cui is cooking dinner." },
+    { cn: "崔老师已经吃过了", en: "Teacher Cui has already eaten." },
+    { cn: "崔老师的书很有意思", en: "Teacher Cui's book is very interesting." },
+    { cn: "邱泽是我的同学", en: "Qiu Ze is my classmate." },
+    { cn: "邱泽很喜欢咖啡", en: "Qiu Ze likes coffee very much." },
+    { cn: "邱泽下周会来", en: "Qiu Ze will come next week." },
+    { cn: "邱泽去年住在北京", en: "Qiu Ze lived in Beijing last year." },
+    { cn: "邱泽正在看书", en: "Qiu Ze is reading a book." },
+    { cn: "邱泽明天会来", en: "Qiu Ze will come tomorrow." },
+    { cn: "邱泽昨天来了", en: "Qiu Ze came yesterday." },
+    { cn: "邱泽今天很忙", en: "Qiu Ze is very busy today." },
+    { cn: "邱泽喜欢喝茶", en: "Qiu Ze likes drinking tea." },
+    { cn: "邱泽是我的老师", en: "Qiu Ze is my teacher." },
+    { cn: "邱泽是我的朋友", en: "Qiu Ze is my friend." },
+    { cn: "邱泽正在讲课", en: "Qiu Ze is teaching a class." },
+    { cn: "邱泽正在看病", en: "Qiu Ze is seeing a patient." },
+    { cn: "我昨天见了邱泽", en: "I met Qiu Ze yesterday." },
+    { cn: "我见了邱泽", en: "I met Qiu Ze." },
+    { cn: "请把这本书给邱泽", en: "Please give this book to Qiu Ze." },
+    { cn: "小明和邱泽一起走了", en: "Xiaoming and Qiu Ze left together." },
+    { cn: "王老师在等邱泽", en: "Teacher Wang is waiting for Qiu Ze." },
+    { cn: "这是邱泽的书", en: "This is Qiu Ze's book." },
+    { cn: "邱泽和我是朋友", en: "Qiu Ze and I are friends." },
+    { cn: "我认识邱泽", en: "I know Qiu Ze." },
+    { cn: "邱泽在哪里", en: "Where is Qiu Ze?" },
+    { cn: "邱泽很喜欢这本书", en: "Qiu Ze likes this book very much." },
+    { cn: "我明天去见邱泽", en: "I will meet Qiu Ze tomorrow." },
+    { cn: "邱泽昨天去了上海", en: "Qiu Ze went to Shanghai yesterday." },
+    { cn: "邱泽正在做饭", en: "Qiu Ze is cooking dinner." },
+    { cn: "邱泽已经吃过了", en: "Qiu Ze has already eaten." },
+    { cn: "邱泽的书很有意思", en: "Qiu Ze's book is very interesting." },
+    { cn: "程潇是我的同学", en: "Cheng Xiao is my classmate." },
+    { cn: "程潇很喜欢咖啡", en: "Cheng Xiao likes coffee very much." },
+    { cn: "程潇下周会来", en: "Cheng Xiao will come next week." },
+    { cn: "程潇去年住在北京", en: "Cheng Xiao lived in Beijing last year." },
+    { cn: "程潇正在看书", en: "Cheng Xiao is reading a book." },
+    { cn: "程潇明天会来", en: "Cheng Xiao will come tomorrow." },
+    { cn: "程潇昨天来了", en: "Cheng Xiao came yesterday." },
+    { cn: "程潇今天很忙", en: "Cheng Xiao is very busy today." },
+    { cn: "程潇喜欢喝茶", en: "Cheng Xiao likes drinking tea." },
+    { cn: "程潇是我的老师", en: "Cheng Xiao is my teacher." },
+    { cn: "程潇是我的朋友", en: "Cheng Xiao is my friend." },
+    { cn: "程潇正在讲课", en: "Cheng Xiao is teaching a class." },
+    { cn: "程潇正在看病", en: "Cheng Xiao is seeing a patient." },
+    { cn: "我昨天见了程潇", en: "I met Cheng Xiao yesterday." },
+    { cn: "我见了程潇", en: "I met Cheng Xiao." },
+    { cn: "请把这本书给程潇", en: "Please give this book to Cheng Xiao." },
+    { cn: "小明和程潇一起走了", en: "Xiaoming and Cheng Xiao left together." },
+    { cn: "王老师在等程潇", en: "Teacher Wang is waiting for Cheng Xiao." },
+    { cn: "这是程潇的书", en: "This is Cheng Xiao's book." },
+    { cn: "程潇和我是朋友", en: "Cheng Xiao and I are friends." },
+    { cn: "我认识程潇", en: "I know Cheng Xiao." },
+    { cn: "程潇在哪里", en: "Where is Cheng Xiao?" },
+    { cn: "程潇很喜欢这本书", en: "Cheng Xiao likes this book very much." },
+    { cn: "我明天去见程潇", en: "I will meet Cheng Xiao tomorrow." },
+    { cn: "程潇昨天去了上海", en: "Cheng Xiao went to Shanghai yesterday." },
+    { cn: "程潇正在做饭", en: "Cheng Xiao is cooking dinner." },
+    { cn: "程潇已经吃过了", en: "Cheng Xiao has already eaten." },
+    { cn: "程潇的书很有意思", en: "Cheng Xiao's book is very interesting." },
+    { cn: "上官婉是我的同学", en: "Shangguan Wan is my classmate." },
+    { cn: "上官婉很喜欢咖啡", en: "Shangguan Wan likes coffee very much." },
+    { cn: "上官婉下周会来", en: "Shangguan Wan will come next week." },
+    { cn: "上官婉去年住在北京", en: "Shangguan Wan lived in Beijing last year." },
+    { cn: "上官婉正在看书", en: "Shangguan Wan is reading a book." },
+    { cn: "上官婉明天会来", en: "Shangguan Wan will come tomorrow." },
+    { cn: "上官婉昨天来了", en: "Shangguan Wan came yesterday." },
+    { cn: "上官婉今天很忙", en: "Shangguan Wan is very busy today." },
+    { cn: "上官婉喜欢喝茶", en: "Shangguan Wan likes drinking tea." },
+    { cn: "上官婉是我的老师", en: "Shangguan Wan is my teacher." },
+    { cn: "上官婉是我的朋友", en: "Shangguan Wan is my friend." },
+    { cn: "上官婉正在讲课", en: "Shangguan Wan is teaching a class." },
+    { cn: "上官婉正在看病", en: "Shangguan Wan is seeing a patient." },
+    { cn: "我昨天见了上官婉", en: "I met Shangguan Wan yesterday." },
+    { cn: "我见了上官婉", en: "I met Shangguan Wan." },
+    { cn: "请把这本书给上官婉", en: "Please give this book to Shangguan Wan." },
+    { cn: "小明和上官婉一起走了", en: "Xiaoming and Shangguan Wan left together." },
+    { cn: "王老师在等上官婉", en: "Teacher Wang is waiting for Shangguan Wan." },
+    { cn: "这是上官婉的书", en: "This is Shangguan Wan's book." },
+    { cn: "上官婉和我是朋友", en: "Shangguan Wan and I are friends." },
+    { cn: "我认识上官婉", en: "I know Shangguan Wan." },
+    { cn: "上官婉在哪里", en: "Where is Shangguan Wan?" },
+    { cn: "上官婉很喜欢这本书", en: "Shangguan Wan likes this book very much." },
+    { cn: "我明天去见上官婉", en: "I will meet Shangguan Wan tomorrow." },
+    { cn: "上官婉昨天去了上海", en: "Shangguan Wan went to Shanghai yesterday." },
+    { cn: "上官婉正在做饭", en: "Shangguan Wan is cooking dinner." },
+    { cn: "上官婉已经吃过了", en: "Shangguan Wan has already eaten." },
+    { cn: "上官婉的书很有意思", en: "Shangguan Wan's book is very interesting." },
+    { cn: "蒲医生是我的同学", en: "Doctor Pu is my classmate." },
+    { cn: "蒲医生很喜欢咖啡", en: "Doctor Pu likes coffee very much." },
+    { cn: "蒲医生下周会来", en: "Doctor Pu will come next week." },
+    { cn: "蒲医生去年住在北京", en: "Doctor Pu lived in Beijing last year." },
+    { cn: "蒲医生正在看书", en: "Doctor Pu is reading a book." },
+    { cn: "蒲医生明天会来", en: "Doctor Pu will come tomorrow." },
+    { cn: "蒲医生昨天来了", en: "Doctor Pu came yesterday." },
+    { cn: "蒲医生今天很忙", en: "Doctor Pu is very busy today." },
+    { cn: "蒲医生喜欢喝茶", en: "Doctor Pu likes drinking tea." },
+    { cn: "蒲医生是我的老师", en: "Doctor Pu is my teacher." },
+    { cn: "蒲医生是我的朋友", en: "Doctor Pu is my friend." },
+    { cn: "蒲医生正在讲课", en: "Doctor Pu is teaching a class." },
+    { cn: "蒲医生正在看病", en: "Doctor Pu is seeing a patient." },
+    { cn: "我昨天见了蒲医生", en: "I met Doctor Pu yesterday." },
+    { cn: "我见了蒲医生", en: "I met Doctor Pu." },
+    { cn: "请把这本书给蒲医生", en: "Please give this book to Doctor Pu." },
+    { cn: "小明和蒲医生一起走了", en: "Xiaoming and Doctor Pu left together." },
+    { cn: "王老师在等蒲医生", en: "Teacher Wang is waiting for Doctor Pu." },
+    { cn: "这是蒲医生的书", en: "This is Doctor Pu's book." },
+    { cn: "蒲医生和我是朋友", en: "Doctor Pu and I are friends." },
+    { cn: "我认识蒲医生", en: "I know Doctor Pu." },
+    { cn: "蒲医生在哪里", en: "Where is Doctor Pu?" },
+    { cn: "蒲医生很喜欢这本书", en: "Doctor Pu likes this book very much." },
+    { cn: "我明天去见蒲医生", en: "I will meet Doctor Pu tomorrow." },
+    { cn: "蒲医生昨天去了上海", en: "Doctor Pu went to Shanghai yesterday." },
+    { cn: "蒲医生正在做饭", en: "Doctor Pu is cooking dinner." },
+    { cn: "蒲医生已经吃过了", en: "Doctor Pu has already eaten." },
+    { cn: "蒲医生的书很有意思", en: "Doctor Pu's book is very interesting." },
+    { cn: "慕容雪是我的同学", en: "Murong Xue is my classmate." },
+    { cn: "慕容雪很喜欢咖啡", en: "Murong Xue likes coffee very much." },
+    { cn: "慕容雪下周会来", en: "Murong Xue will come next week." },
+    { cn: "慕容雪去年住在北京", en: "Murong Xue lived in Beijing last year." },
+    { cn: "慕容雪正在看书", en: "Murong Xue is reading a book." },
+    { cn: "慕容雪明天会来", en: "Murong Xue will come tomorrow." },
+    { cn: "慕容雪昨天来了", en: "Murong Xue came yesterday." },
+    { cn: "慕容雪今天很忙", en: "Murong Xue is very busy today." },
+    { cn: "慕容雪喜欢喝茶", en: "Murong Xue likes drinking tea." },
+    { cn: "慕容雪是我的老师", en: "Murong Xue is my teacher." },
+    { cn: "慕容雪是我的朋友", en: "Murong Xue is my friend." },
+    { cn: "慕容雪正在讲课", en: "Murong Xue is teaching a class." },
+    { cn: "慕容雪正在看病", en: "Murong Xue is seeing a patient." },
+    { cn: "我昨天见了慕容雪", en: "I met Murong Xue yesterday." },
+    { cn: "我见了慕容雪", en: "I met Murong Xue." },
+    { cn: "请把这本书给慕容雪", en: "Please give this book to Murong Xue." },
+    { cn: "小明和慕容雪一起走了", en: "Xiaoming and Murong Xue left together." },
+    { cn: "王老师在等慕容雪", en: "Teacher Wang is waiting for Murong Xue." },
+    { cn: "这是慕容雪的书", en: "This is Murong Xue's book." },
+    { cn: "慕容雪和我是朋友", en: "Murong Xue and I are friends." },
+    { cn: "我认识慕容雪", en: "I know Murong Xue." },
+    { cn: "慕容雪在哪里", en: "Where is Murong Xue?" },
+    { cn: "慕容雪很喜欢这本书", en: "Murong Xue likes this book very much." },
+    { cn: "我明天去见慕容雪", en: "I will meet Murong Xue tomorrow." },
+    { cn: "慕容雪昨天去了上海", en: "Murong Xue went to Shanghai yesterday." },
+    { cn: "慕容雪正在做饭", en: "Murong Xue is cooking dinner." },
+    { cn: "慕容雪已经吃过了", en: "Murong Xue has already eaten." },
+    { cn: "慕容雪的书很有意思", en: "Murong Xue's book is very interesting." },
+    { cn: "张伟是我的同学", en: "Zhang Wei is my classmate." },
+    { cn: "张伟很喜欢咖啡", en: "Zhang Wei likes coffee very much." },
+    { cn: "张伟下周会来", en: "Zhang Wei will come next week." },
+    { cn: "张伟去年住在北京", en: "Zhang Wei lived in Beijing last year." },
+    { cn: "张伟昨天来了", en: "Zhang Wei came yesterday." },
+    { cn: "张伟今天很忙", en: "Zhang Wei is very busy today." },
+    { cn: "张伟喜欢喝茶", en: "Zhang Wei likes drinking tea." },
+    { cn: "张伟是我的老师", en: "Zhang Wei is my teacher." },
+    { cn: "张伟正在讲课", en: "Zhang Wei is teaching a class." },
+    { cn: "张伟正在看病", en: "Zhang Wei is seeing a patient." },
+    { cn: "我昨天见了张伟", en: "I met Zhang Wei yesterday." },
+    { cn: "我见了张伟", en: "I met Zhang Wei." },
+    { cn: "请把这本书给张伟", en: "Please give this book to Zhang Wei." },
+    { cn: "小明和张伟一起走了", en: "Xiaoming and Zhang Wei left together." },
+    { cn: "王老师在等张伟", en: "Teacher Wang is waiting for Zhang Wei." },
+    { cn: "这是张伟的书", en: "This is Zhang Wei's book." },
+    { cn: "张伟和我是朋友", en: "Zhang Wei and I are friends." },
+    { cn: "我认识张伟", en: "I know Zhang Wei." },
+    { cn: "张伟在哪里", en: "Where is Zhang Wei?" },
+    { cn: "张伟很喜欢这本书", en: "Zhang Wei likes this book very much." },
+    { cn: "我明天去见张伟", en: "I will meet Zhang Wei tomorrow." },
+    { cn: "张伟正在做饭", en: "Zhang Wei is cooking dinner." },
+    { cn: "张伟已经吃过了", en: "Zhang Wei has already eaten." },
+    { cn: "张伟的书很有意思", en: "Zhang Wei's book is very interesting." },
+    { cn: "小明是我的同学", en: "Xiaoming is my classmate." },
+    { cn: "小明很喜欢咖啡", en: "Xiaoming likes coffee very much." },
+    { cn: "小明下周会来", en: "Xiaoming will come next week." },
+    { cn: "小明去年住在北京", en: "Xiaoming lived in Beijing last year." },
+    { cn: "小明昨天来了", en: "Xiaoming came yesterday." },
+    { cn: "小明今天很忙", en: "Xiaoming is very busy today." },
+    { cn: "小明喜欢喝茶", en: "Xiaoming likes drinking tea." },
+    { cn: "小明是我的老师", en: "Xiaoming is my teacher." },
+    { cn: "小明正在讲课", en: "Xiaoming is teaching a class." },
+    { cn: "小明正在看病", en: "Xiaoming is seeing a patient." },
+    { cn: "我昨天见了小明", en: "I met Xiaoming yesterday." },
+    { cn: "我见了小明", en: "I met Xiaoming." },
+    { cn: "请把这本书给小明", en: "Please give this book to Xiaoming." },
+    { cn: "小明和小明一起走了", en: "Xiaoming and Xiaoming left together." },
+    { cn: "王老师在等小明", en: "Teacher Wang is waiting for Xiaoming." },
+    { cn: "这是小明的书", en: "This is Xiaoming's book." },
+    { cn: "小明和我是朋友", en: "Xiaoming and I are friends." },
+    { cn: "我认识小明", en: "I know Xiaoming." },
+    { cn: "小明在哪里", en: "Where is Xiaoming?" },
+    { cn: "小明很喜欢这本书", en: "Xiaoming likes this book very much." },
+    { cn: "我明天去见小明", en: "I will meet Xiaoming tomorrow." },
+    { cn: "小明正在做饭", en: "Xiaoming is cooking dinner." },
+    { cn: "小明已经吃过了", en: "Xiaoming has already eaten." },
+    { cn: "小明的书很有意思", en: "Xiaoming's book is very interesting." },
+    { cn: "王老师是我的同学", en: "Teacher Wang is my classmate." },
+    { cn: "王老师很喜欢咖啡", en: "Teacher Wang likes coffee very much." },
+    { cn: "王老师去年住在北京", en: "Teacher Wang lived in Beijing last year." },
+    { cn: "王老师正在看书", en: "Teacher Wang is reading a book." },
+    { cn: "王老师是我的老师", en: "Teacher Wang is my teacher." },
+    { cn: "王老师是我的朋友", en: "Teacher Wang is my friend." },
+    { cn: "王老师正在看病", en: "Teacher Wang is seeing a patient." },
+    { cn: "我昨天见了王老师", en: "I met Teacher Wang yesterday." },
+    { cn: "我见了王老师", en: "I met Teacher Wang." },
+    { cn: "请把这本书给王老师", en: "Please give this book to Teacher Wang." },
+    { cn: "小明和王老师一起走了", en: "Xiaoming and Teacher Wang left together." },
+    { cn: "王老师在等王老师", en: "Teacher Wang is waiting for Teacher Wang." },
+    { cn: "这是王老师的书", en: "This is Teacher Wang's book." },
+    { cn: "王老师和我是朋友", en: "Teacher Wang and I are friends." },
+    { cn: "我认识王老师", en: "I know Teacher Wang." },
+    { cn: "王老师在哪里", en: "Where is Teacher Wang?" },
+    { cn: "王老师很喜欢这本书", en: "Teacher Wang likes this book very much." },
+    { cn: "我明天去见王老师", en: "I will meet Teacher Wang tomorrow." },
+    { cn: "王老师昨天去了上海", en: "Teacher Wang went to Shanghai yesterday." },
+    { cn: "王老师正在做饭", en: "Teacher Wang is cooking dinner." },
+    { cn: "王老师已经吃过了", en: "Teacher Wang has already eaten." },
+    { cn: "王老师的书很有意思", en: "Teacher Wang's book is very interesting." },
+    { cn: "李雷是我的同学", en: "Li Lei is my classmate." },
+    { cn: "李雷很喜欢咖啡", en: "Li Lei likes coffee very much." },
+    { cn: "李雷下周会来", en: "Li Lei will come next week." },
+    { cn: "李雷去年住在北京", en: "Li Lei lived in Beijing last year." },
+    { cn: "李雷昨天来了", en: "Li Lei came yesterday." },
+    { cn: "李雷今天很忙", en: "Li Lei is very busy today." },
+    { cn: "李雷喜欢喝茶", en: "Li Lei likes drinking tea." },
+    { cn: "李雷是我的老师", en: "Li Lei is my teacher." },
+    { cn: "李雷正在讲课", en: "Li Lei is teaching a class." },
+    { cn: "李雷正在看病", en: "Li Lei is seeing a patient." },
+    { cn: "我昨天见了李雷", en: "I met Li Lei yesterday." },
+    { cn: "我见了李雷", en: "I met Li Lei." },
+    { cn: "请把这本书给李雷", en: "Please give this book to Li Lei." },
+    { cn: "小明和李雷一起走了", en: "Xiaoming and Li Lei left together." },
+    { cn: "王老师在等李雷", en: "Teacher Wang is waiting for Li Lei." },
+    { cn: "这是李雷的书", en: "This is Li Lei's book." },
+    { cn: "李雷和我是朋友", en: "Li Lei and I are friends." },
+    { cn: "我认识李雷", en: "I know Li Lei." },
+    { cn: "李雷在哪里", en: "Where is Li Lei?" },
+    { cn: "李雷很喜欢这本书", en: "Li Lei likes this book very much." },
+    { cn: "我明天去见李雷", en: "I will meet Li Lei tomorrow." },
+    { cn: "李雷正在做饭", en: "Li Lei is cooking dinner." },
+    { cn: "李雷已经吃过了", en: "Li Lei has already eaten." },
+    { cn: "李雷的书很有意思", en: "Li Lei's book is very interesting." },
+    { cn: "韩梅梅是我的同学", en: "Han Meimei is my classmate." },
+    { cn: "韩梅梅很喜欢咖啡", en: "Han Meimei likes coffee very much." },
+    { cn: "韩梅梅下周会来", en: "Han Meimei will come next week." },
+    { cn: "韩梅梅去年住在北京", en: "Han Meimei lived in Beijing last year." },
+    { cn: "韩梅梅昨天来了", en: "Han Meimei came yesterday." },
+    { cn: "韩梅梅今天很忙", en: "Han Meimei is very busy today." },
+    { cn: "韩梅梅喜欢喝茶", en: "Han Meimei likes drinking tea." },
+    { cn: "韩梅梅是我的老师", en: "Han Meimei is my teacher." },
+    { cn: "韩梅梅正在讲课", en: "Han Meimei is teaching a class." },
+    { cn: "韩梅梅正在看病", en: "Han Meimei is seeing a patient." },
+    { cn: "我昨天见了韩梅梅", en: "I met Han Meimei yesterday." },
+    { cn: "我见了韩梅梅", en: "I met Han Meimei." },
+    { cn: "请把这本书给韩梅梅", en: "Please give this book to Han Meimei." },
+    { cn: "小明和韩梅梅一起走了", en: "Xiaoming and Han Meimei left together." },
+    { cn: "王老师在等韩梅梅", en: "Teacher Wang is waiting for Han Meimei." },
+    { cn: "这是韩梅梅的书", en: "This is Han Meimei's book." },
+    { cn: "韩梅梅和我是朋友", en: "Han Meimei and I are friends." },
+    { cn: "我认识韩梅梅", en: "I know Han Meimei." },
+    { cn: "韩梅梅在哪里", en: "Where is Han Meimei?" },
+    { cn: "韩梅梅很喜欢这本书", en: "Han Meimei likes this book very much." },
+    { cn: "我明天去见韩梅梅", en: "I will meet Han Meimei tomorrow." },
+    { cn: "韩梅梅正在做饭", en: "Han Meimei is cooking dinner." },
+    { cn: "韩梅梅已经吃过了", en: "Han Meimei has already eaten." },
+    { cn: "韩梅梅的书很有意思", en: "Han Meimei's book is very interesting." },
+    { cn: "李医生是我的同学", en: "Doctor Li is my classmate." },
+    { cn: "李医生很喜欢咖啡", en: "Doctor Li likes coffee very much." },
+    { cn: "李医生去年住在北京", en: "Doctor Li lived in Beijing last year." },
+    { cn: "李医生正在看书", en: "Doctor Li is reading a book." },
+    { cn: "李医生是我的老师", en: "Doctor Li is my teacher." },
+    { cn: "李医生是我的朋友", en: "Doctor Li is my friend." },
+    { cn: "我昨天见了李医生", en: "I met Doctor Li yesterday." },
+    { cn: "我见了李医生", en: "I met Doctor Li." },
+    { cn: "请把这本书给李医生", en: "Please give this book to Doctor Li." },
+    { cn: "小明和李医生一起走了", en: "Xiaoming and Doctor Li left together." },
+    { cn: "王老师在等李医生", en: "Teacher Wang is waiting for Doctor Li." },
+    { cn: "这是李医生的书", en: "This is Doctor Li's book." },
+    { cn: "李医生和我是朋友", en: "Doctor Li and I are friends." },
+    { cn: "我认识李医生", en: "I know Doctor Li." },
+    { cn: "李医生在哪里", en: "Where is Doctor Li?" },
+    { cn: "李医生很喜欢这本书", en: "Doctor Li likes this book very much." },
+    { cn: "我明天去见李医生", en: "I will meet Doctor Li tomorrow." },
+    { cn: "李医生昨天去了上海", en: "Doctor Li went to Shanghai yesterday." },
+    { cn: "李医生正在做饭", en: "Doctor Li is cooking dinner." },
+    { cn: "李医生已经吃过了", en: "Doctor Li has already eaten." },
+    { cn: "李医生的书很有意思", en: "Doctor Li's book is very interesting." },
+    { cn: "张先生是我的同学", en: "Mr. Zhang is my classmate." },
+    { cn: "张先生很喜欢咖啡", en: "Mr. Zhang likes coffee very much." },
+    { cn: "张先生去年住在北京", en: "Mr. Zhang lived in Beijing last year." },
+    { cn: "张先生正在看书", en: "Mr. Zhang is reading a book." },
+    { cn: "张先生是我的老师", en: "Mr. Zhang is my teacher." },
+    { cn: "张先生是我的朋友", en: "Mr. Zhang is my friend." },
+    { cn: "张先生正在看病", en: "Mr. Zhang is seeing a patient." },
+    { cn: "我昨天见了张先生", en: "I met Mr. Zhang yesterday." },
+    { cn: "我见了张先生", en: "I met Mr. Zhang." },
+    { cn: "请把这本书给张先生", en: "Please give this book to Mr. Zhang." },
+    { cn: "小明和张先生一起走了", en: "Xiaoming and Mr. Zhang left together." },
+    { cn: "王老师在等张先生", en: "Teacher Wang is waiting for Mr. Zhang." },
+    { cn: "这是张先生的书", en: "This is Mr. Zhang's book." },
+    { cn: "张先生和我是朋友", en: "Mr. Zhang and I are friends." },
+    { cn: "我认识张先生", en: "I know Mr. Zhang." },
+    { cn: "张先生在哪里", en: "Where is Mr. Zhang?" },
+    { cn: "张先生很喜欢这本书", en: "Mr. Zhang likes this book very much." },
+    { cn: "我明天去见张先生", en: "I will meet Mr. Zhang tomorrow." },
+    { cn: "张先生昨天去了上海", en: "Mr. Zhang went to Shanghai yesterday." },
+    { cn: "张先生正在做饭", en: "Mr. Zhang is cooking dinner." },
+    { cn: "张先生已经吃过了", en: "Mr. Zhang has already eaten." },
+    { cn: "张先生的书很有意思", en: "Mr. Zhang's book is very interesting." },
+    { cn: "王芳是我的同学", en: "Wang Fang is my classmate." },
+    { cn: "王芳很喜欢咖啡", en: "Wang Fang likes coffee very much." },
+    { cn: "王芳下周会来", en: "Wang Fang will come next week." },
+    { cn: "王芳去年住在北京", en: "Wang Fang lived in Beijing last year." },
+    { cn: "王芳昨天来了", en: "Wang Fang came yesterday." },
+    { cn: "王芳今天很忙", en: "Wang Fang is very busy today." },
+    { cn: "王芳喜欢喝茶", en: "Wang Fang likes drinking tea." },
+    { cn: "王芳是我的老师", en: "Wang Fang is my teacher." },
+    { cn: "王芳正在讲课", en: "Wang Fang is teaching a class." },
+    { cn: "王芳正在看病", en: "Wang Fang is seeing a patient." },
+    { cn: "我昨天见了王芳", en: "I met Wang Fang yesterday." },
+    { cn: "我见了王芳", en: "I met Wang Fang." },
+    { cn: "请把这本书给王芳", en: "Please give this book to Wang Fang." },
+    { cn: "小明和王芳一起走了", en: "Xiaoming and Wang Fang left together." },
+    { cn: "王老师在等王芳", en: "Teacher Wang is waiting for Wang Fang." },
+    { cn: "这是王芳的书", en: "This is Wang Fang's book." },
+    { cn: "王芳和我是朋友", en: "Wang Fang and I are friends." },
+    { cn: "我认识王芳", en: "I know Wang Fang." },
+    { cn: "王芳在哪里", en: "Where is Wang Fang?" },
+    { cn: "王芳很喜欢这本书", en: "Wang Fang likes this book very much." },
+    { cn: "我明天去见王芳", en: "I will meet Wang Fang tomorrow." },
+    { cn: "王芳正在做饭", en: "Wang Fang is cooking dinner." },
+    { cn: "王芳已经吃过了", en: "Wang Fang has already eaten." },
+    { cn: "王芳的书很有意思", en: "Wang Fang's book is very interesting." },
+    { cn: "李明是我的同学", en: "Li Ming is my classmate." },
+    { cn: "李明很喜欢咖啡", en: "Li Ming likes coffee very much." },
+    { cn: "李明下周会来", en: "Li Ming will come next week." },
+    { cn: "李明去年住在北京", en: "Li Ming lived in Beijing last year." },
+    { cn: "李明正在看书", en: "Li Ming is reading a book." },
+    { cn: "李明明天会来", en: "Li Ming will come tomorrow." },
+    { cn: "李明昨天来了", en: "Li Ming came yesterday." },
+    { cn: "李明今天很忙", en: "Li Ming is very busy today." },
+    { cn: "李明喜欢喝茶", en: "Li Ming likes drinking tea." },
+    { cn: "李明是我的老师", en: "Li Ming is my teacher." },
+    { cn: "李明是我的朋友", en: "Li Ming is my friend." },
+    { cn: "李明正在讲课", en: "Li Ming is teaching a class." },
+    { cn: "李明正在看病", en: "Li Ming is seeing a patient." },
+    { cn: "我昨天见了李明", en: "I met Li Ming yesterday." },
+    { cn: "我见了李明", en: "I met Li Ming." },
+    { cn: "请把这本书给李明", en: "Please give this book to Li Ming." },
+    { cn: "小明和李明一起走了", en: "Xiaoming and Li Ming left together." },
+    { cn: "王老师在等李明", en: "Teacher Wang is waiting for Li Ming." },
+    { cn: "这是李明的书", en: "This is Li Ming's book." },
+    { cn: "李明和我是朋友", en: "Li Ming and I are friends." },
+    { cn: "我认识李明", en: "I know Li Ming." },
+    { cn: "李明在哪里", en: "Where is Li Ming?" },
+    { cn: "李明很喜欢这本书", en: "Li Ming likes this book very much." },
+    { cn: "我明天去见李明", en: "I will meet Li Ming tomorrow." },
+    { cn: "李明昨天去了上海", en: "Li Ming went to Shanghai yesterday." },
+    { cn: "李明正在做饭", en: "Li Ming is cooking dinner." },
+    { cn: "李明已经吃过了", en: "Li Ming has already eaten." },
+    { cn: "李明的书很有意思", en: "Li Ming's book is very interesting." },
+    { cn: "陈静是我的同学", en: "Chen Jing is my classmate." },
+    { cn: "陈静很喜欢咖啡", en: "Chen Jing likes coffee very much." },
+    { cn: "陈静下周会来", en: "Chen Jing will come next week." },
+    { cn: "陈静去年住在北京", en: "Chen Jing lived in Beijing last year." },
+    { cn: "陈静昨天来了", en: "Chen Jing came yesterday." },
+    { cn: "陈静今天很忙", en: "Chen Jing is very busy today." },
+    { cn: "陈静喜欢喝茶", en: "Chen Jing likes drinking tea." },
+    { cn: "陈静是我的老师", en: "Chen Jing is my teacher." },
+    { cn: "陈静正在讲课", en: "Chen Jing is teaching a class." },
+    { cn: "陈静正在看病", en: "Chen Jing is seeing a patient." },
+    { cn: "我昨天见了陈静", en: "I met Chen Jing yesterday." },
+    { cn: "我见了陈静", en: "I met Chen Jing." },
+    { cn: "请把这本书给陈静", en: "Please give this book to Chen Jing." },
+    { cn: "小明和陈静一起走了", en: "Xiaoming and Chen Jing left together." },
+    { cn: "王老师在等陈静", en: "Teacher Wang is waiting for Chen Jing." },
+    { cn: "这是陈静的书", en: "This is Chen Jing's book." },
+    { cn: "陈静和我是朋友", en: "Chen Jing and I are friends." },
+    { cn: "我认识陈静", en: "I know Chen Jing." },
+    { cn: "陈静在哪里", en: "Where is Chen Jing?" },
+    { cn: "陈静很喜欢这本书", en: "Chen Jing likes this book very much." },
+    { cn: "我明天去见陈静", en: "I will meet Chen Jing tomorrow." },
+    { cn: "陈静正在做饭", en: "Chen Jing is cooking dinner." },
+    { cn: "陈静已经吃过了", en: "Chen Jing has already eaten." },
+    { cn: "陈静的书很有意思", en: "Chen Jing's book is very interesting." },
+    { cn: "赵磊是我的同学", en: "Zhao Lei is my classmate." },
+    { cn: "赵磊很喜欢咖啡", en: "Zhao Lei likes coffee very much." },
+    { cn: "赵磊下周会来", en: "Zhao Lei will come next week." },
+    { cn: "赵磊去年住在北京", en: "Zhao Lei lived in Beijing last year." },
+    { cn: "赵磊正在看书", en: "Zhao Lei is reading a book." },
+    { cn: "赵磊明天会来", en: "Zhao Lei will come tomorrow." },
+    { cn: "赵磊昨天来了", en: "Zhao Lei came yesterday." },
+    { cn: "赵磊今天很忙", en: "Zhao Lei is very busy today." },
+    { cn: "赵磊喜欢喝茶", en: "Zhao Lei likes drinking tea." },
+    { cn: "赵磊是我的老师", en: "Zhao Lei is my teacher." },
+    { cn: "赵磊是我的朋友", en: "Zhao Lei is my friend." },
+    { cn: "赵磊正在讲课", en: "Zhao Lei is teaching a class." },
+    { cn: "赵磊正在看病", en: "Zhao Lei is seeing a patient." },
+    { cn: "我昨天见了赵磊", en: "I met Zhao Lei yesterday." },
+    { cn: "我见了赵磊", en: "I met Zhao Lei." },
+    { cn: "请把这本书给赵磊", en: "Please give this book to Zhao Lei." },
+    { cn: "小明和赵磊一起走了", en: "Xiaoming and Zhao Lei left together." },
+    { cn: "王老师在等赵磊", en: "Teacher Wang is waiting for Zhao Lei." },
+    { cn: "这是赵磊的书", en: "This is Zhao Lei's book." },
+    { cn: "赵磊和我是朋友", en: "Zhao Lei and I are friends." },
+    { cn: "我认识赵磊", en: "I know Zhao Lei." },
+    { cn: "赵磊在哪里", en: "Where is Zhao Lei?" },
+    { cn: "赵磊很喜欢这本书", en: "Zhao Lei likes this book very much." },
+    { cn: "我明天去见赵磊", en: "I will meet Zhao Lei tomorrow." },
+    { cn: "赵磊昨天去了上海", en: "Zhao Lei went to Shanghai yesterday." },
+    { cn: "赵磊正在做饭", en: "Zhao Lei is cooking dinner." },
+    { cn: "赵磊已经吃过了", en: "Zhao Lei has already eaten." },
+    { cn: "赵磊的书很有意思", en: "Zhao Lei's book is very interesting." },
+    { cn: "周杰是我的同学", en: "Zhou Jie is my classmate." },
+    { cn: "周杰很喜欢咖啡", en: "Zhou Jie likes coffee very much." },
+    { cn: "周杰下周会来", en: "Zhou Jie will come next week." },
+    { cn: "周杰去年住在北京", en: "Zhou Jie lived in Beijing last year." },
+    { cn: "周杰正在看书", en: "Zhou Jie is reading a book." },
+    { cn: "周杰明天会来", en: "Zhou Jie will come tomorrow." },
+    { cn: "周杰昨天来了", en: "Zhou Jie came yesterday." },
+    { cn: "周杰今天很忙", en: "Zhou Jie is very busy today." },
+    { cn: "周杰喜欢喝茶", en: "Zhou Jie likes drinking tea." },
+    { cn: "周杰是我的老师", en: "Zhou Jie is my teacher." },
+    { cn: "周杰是我的朋友", en: "Zhou Jie is my friend." },
+    { cn: "周杰正在讲课", en: "Zhou Jie is teaching a class." },
+    { cn: "周杰正在看病", en: "Zhou Jie is seeing a patient." },
+    { cn: "我昨天见了周杰", en: "I met Zhou Jie yesterday." },
+    { cn: "我见了周杰", en: "I met Zhou Jie." },
+    { cn: "请把这本书给周杰", en: "Please give this book to Zhou Jie." },
+    { cn: "小明和周杰一起走了", en: "Xiaoming and Zhou Jie left together." },
+    { cn: "王老师在等周杰", en: "Teacher Wang is waiting for Zhou Jie." },
+    { cn: "这是周杰的书", en: "This is Zhou Jie's book." },
+    { cn: "周杰和我是朋友", en: "Zhou Jie and I are friends." },
+    { cn: "我认识周杰", en: "I know Zhou Jie." },
+    { cn: "周杰在哪里", en: "Where is Zhou Jie?" },
+    { cn: "周杰很喜欢这本书", en: "Zhou Jie likes this book very much." },
+    { cn: "我明天去见周杰", en: "I will meet Zhou Jie tomorrow." },
+    { cn: "周杰昨天去了上海", en: "Zhou Jie went to Shanghai yesterday." },
+    { cn: "周杰正在做饭", en: "Zhou Jie is cooking dinner." },
+    { cn: "周杰已经吃过了", en: "Zhou Jie has already eaten." },
+    { cn: "周杰的书很有意思", en: "Zhou Jie's book is very interesting." },
+    { cn: "李华是我的同学", en: "Li Hua is my classmate." },
+    { cn: "李华很喜欢咖啡", en: "Li Hua likes coffee very much." },
+    { cn: "李华下周会来", en: "Li Hua will come next week." },
+    { cn: "李华去年住在北京", en: "Li Hua lived in Beijing last year." },
+    { cn: "李华昨天来了", en: "Li Hua came yesterday." },
+    { cn: "李华今天很忙", en: "Li Hua is very busy today." },
+    { cn: "李华喜欢喝茶", en: "Li Hua likes drinking tea." },
+    { cn: "李华是我的老师", en: "Li Hua is my teacher." },
+    { cn: "李华正在讲课", en: "Li Hua is teaching a class." },
+    { cn: "李华正在看病", en: "Li Hua is seeing a patient." },
+    { cn: "我昨天见了李华", en: "I met Li Hua yesterday." },
+    { cn: "我见了李华", en: "I met Li Hua." },
+    { cn: "请把这本书给李华", en: "Please give this book to Li Hua." },
+    { cn: "小明和李华一起走了", en: "Xiaoming and Li Hua left together." },
+    { cn: "王老师在等李华", en: "Teacher Wang is waiting for Li Hua." },
+    { cn: "这是李华的书", en: "This is Li Hua's book." },
+    { cn: "李华和我是朋友", en: "Li Hua and I are friends." },
+    { cn: "我认识李华", en: "I know Li Hua." },
+    { cn: "李华在哪里", en: "Where is Li Hua?" },
+    { cn: "李华很喜欢这本书", en: "Li Hua likes this book very much." },
+    { cn: "我明天去见李华", en: "I will meet Li Hua tomorrow." },
+    { cn: "李华正在做饭", en: "Li Hua is cooking dinner." },
+    { cn: "李华已经吃过了", en: "Li Hua has already eaten." },
+    { cn: "李华的书很有意思", en: "Li Hua's book is very interesting." },
+    { cn: "林青是我的同学", en: "Lin Qing is my classmate." },
+    { cn: "林青很喜欢咖啡", en: "Lin Qing likes coffee very much." },
+    { cn: "林青下周会来", en: "Lin Qing will come next week." },
+    { cn: "林青去年住在北京", en: "Lin Qing lived in Beijing last year." },
+    { cn: "林青正在看书", en: "Lin Qing is reading a book." },
+    { cn: "林青明天会来", en: "Lin Qing will come tomorrow." },
+    { cn: "林青昨天来了", en: "Lin Qing came yesterday." },
+    { cn: "林青今天很忙", en: "Lin Qing is very busy today." },
+    { cn: "林青喜欢喝茶", en: "Lin Qing likes drinking tea." },
+    { cn: "林青是我的老师", en: "Lin Qing is my teacher." },
+    { cn: "林青是我的朋友", en: "Lin Qing is my friend." },
+    { cn: "林青正在讲课", en: "Lin Qing is teaching a class." },
+    { cn: "林青正在看病", en: "Lin Qing is seeing a patient." },
+    { cn: "我昨天见了林青", en: "I met Lin Qing yesterday." },
+    { cn: "我见了林青", en: "I met Lin Qing." },
+    { cn: "请把这本书给林青", en: "Please give this book to Lin Qing." },
+    { cn: "小明和林青一起走了", en: "Xiaoming and Lin Qing left together." },
+    { cn: "王老师在等林青", en: "Teacher Wang is waiting for Lin Qing." },
+    { cn: "这是林青的书", en: "This is Lin Qing's book." },
+    { cn: "林青和我是朋友", en: "Lin Qing and I are friends." },
+    { cn: "我认识林青", en: "I know Lin Qing." },
+    { cn: "林青在哪里", en: "Where is Lin Qing?" },
+    { cn: "林青很喜欢这本书", en: "Lin Qing likes this book very much." },
+    { cn: "我明天去见林青", en: "I will meet Lin Qing tomorrow." },
+    { cn: "林青昨天去了上海", en: "Lin Qing went to Shanghai yesterday." },
+    { cn: "林青正在做饭", en: "Lin Qing is cooking dinner." },
+    { cn: "林青已经吃过了", en: "Lin Qing has already eaten." },
+    { cn: "林青的书很有意思", en: "Lin Qing's book is very interesting." },
+    { cn: "苏晓棠是我的同学", en: "Su Xiao Tang is my classmate." },
+    { cn: "苏晓棠很喜欢咖啡", en: "Su Xiao Tang likes coffee very much." },
+    { cn: "苏晓棠下周会来", en: "Su Xiao Tang will come next week." },
+    { cn: "苏晓棠去年住在北京", en: "Su Xiao Tang lived in Beijing last year." },
+    { cn: "苏晓棠正在看书", en: "Su Xiao Tang is reading a book." },
+    { cn: "苏晓棠明天会来", en: "Su Xiao Tang will come tomorrow." },
+    { cn: "苏晓棠昨天来了", en: "Su Xiao Tang came yesterday." },
+    { cn: "苏晓棠今天很忙", en: "Su Xiao Tang is very busy today." },
+    { cn: "苏晓棠喜欢喝茶", en: "Su Xiao Tang likes drinking tea." },
+    { cn: "苏晓棠是我的老师", en: "Su Xiao Tang is my teacher." },
+    { cn: "苏晓棠是我的朋友", en: "Su Xiao Tang is my friend." },
+    { cn: "苏晓棠正在讲课", en: "Su Xiao Tang is teaching a class." },
+    { cn: "苏晓棠正在看病", en: "Su Xiao Tang is seeing a patient." },
+    { cn: "我昨天见了苏晓棠", en: "I met Su Xiao Tang yesterday." },
+    { cn: "我见了苏晓棠", en: "I met Su Xiao Tang." },
+    { cn: "请把这本书给苏晓棠", en: "Please give this book to Su Xiao Tang." },
+    { cn: "小明和苏晓棠一起走了", en: "Xiaoming and Su Xiao Tang left together." },
+    { cn: "王老师在等苏晓棠", en: "Teacher Wang is waiting for Su Xiao Tang." },
+    { cn: "这是苏晓棠的书", en: "This is Su Xiao Tang's book." },
+    { cn: "苏晓棠和我是朋友", en: "Su Xiao Tang and I are friends." },
+    { cn: "我认识苏晓棠", en: "I know Su Xiao Tang." },
+    { cn: "苏晓棠在哪里", en: "Where is Su Xiao Tang?" },
+    { cn: "苏晓棠很喜欢这本书", en: "Su Xiao Tang likes this book very much." },
+    { cn: "我明天去见苏晓棠", en: "I will meet Su Xiao Tang tomorrow." },
+    { cn: "苏晓棠昨天去了上海", en: "Su Xiao Tang went to Shanghai yesterday." },
+    { cn: "苏晓棠正在做饭", en: "Su Xiao Tang is cooking dinner." },
+    { cn: "苏晓棠已经吃过了", en: "Su Xiao Tang has already eaten." },
+    { cn: "苏晓棠的书很有意思", en: "Su Xiao Tang's book is very interesting." },
+    { cn: "许知远是我的同学", en: "Xu Zhi Yuan is my classmate." },
+    { cn: "许知远很喜欢咖啡", en: "Xu Zhi Yuan likes coffee very much." },
+    { cn: "许知远下周会来", en: "Xu Zhi Yuan will come next week." },
+    { cn: "许知远去年住在北京", en: "Xu Zhi Yuan lived in Beijing last year." },
+    { cn: "许知远正在看书", en: "Xu Zhi Yuan is reading a book." },
+    { cn: "许知远明天会来", en: "Xu Zhi Yuan will come tomorrow." },
+    { cn: "许知远昨天来了", en: "Xu Zhi Yuan came yesterday." },
+    { cn: "许知远今天很忙", en: "Xu Zhi Yuan is very busy today." },
+    { cn: "许知远喜欢喝茶", en: "Xu Zhi Yuan likes drinking tea." },
+    { cn: "许知远是我的老师", en: "Xu Zhi Yuan is my teacher." },
+    { cn: "许知远是我的朋友", en: "Xu Zhi Yuan is my friend." },
+    { cn: "许知远正在讲课", en: "Xu Zhi Yuan is teaching a class." },
+    { cn: "许知远正在看病", en: "Xu Zhi Yuan is seeing a patient." },
+    { cn: "我昨天见了许知远", en: "I met Xu Zhi Yuan yesterday." },
+    { cn: "我见了许知远", en: "I met Xu Zhi Yuan." },
+    { cn: "请把这本书给许知远", en: "Please give this book to Xu Zhi Yuan." },
+    { cn: "小明和许知远一起走了", en: "Xiaoming and Xu Zhi Yuan left together." },
+    { cn: "王老师在等许知远", en: "Teacher Wang is waiting for Xu Zhi Yuan." },
+    { cn: "这是许知远的书", en: "This is Xu Zhi Yuan's book." },
+    { cn: "许知远和我是朋友", en: "Xu Zhi Yuan and I are friends." },
+    { cn: "我认识许知远", en: "I know Xu Zhi Yuan." },
+    { cn: "许知远在哪里", en: "Where is Xu Zhi Yuan?" },
+    { cn: "许知远很喜欢这本书", en: "Xu Zhi Yuan likes this book very much." },
+    { cn: "我明天去见许知远", en: "I will meet Xu Zhi Yuan tomorrow." },
+    { cn: "许知远昨天去了上海", en: "Xu Zhi Yuan went to Shanghai yesterday." },
+    { cn: "许知远正在做饭", en: "Xu Zhi Yuan is cooking dinner." },
+    { cn: "许知远已经吃过了", en: "Xu Zhi Yuan has already eaten." },
+    { cn: "许知远的书很有意思", en: "Xu Zhi Yuan's book is very interesting." },
+    { cn: "沈星是我的同学", en: "Shen Xing is my classmate." },
+    { cn: "沈星很喜欢咖啡", en: "Shen Xing likes coffee very much." },
+    { cn: "沈星下周会来", en: "Shen Xing will come next week." },
+    { cn: "沈星去年住在北京", en: "Shen Xing lived in Beijing last year." },
+    { cn: "沈星正在看书", en: "Shen Xing is reading a book." },
+    { cn: "沈星明天会来", en: "Shen Xing will come tomorrow." },
+    { cn: "沈星昨天来了", en: "Shen Xing came yesterday." },
+    { cn: "沈星今天很忙", en: "Shen Xing is very busy today." },
+    { cn: "沈星喜欢喝茶", en: "Shen Xing likes drinking tea." },
+    { cn: "沈星是我的老师", en: "Shen Xing is my teacher." },
+    { cn: "沈星是我的朋友", en: "Shen Xing is my friend." },
+    { cn: "沈星正在讲课", en: "Shen Xing is teaching a class." },
+    { cn: "沈星正在看病", en: "Shen Xing is seeing a patient." },
+    { cn: "我昨天见了沈星", en: "I met Shen Xing yesterday." },
+    { cn: "我见了沈星", en: "I met Shen Xing." },
+    { cn: "请把这本书给沈星", en: "Please give this book to Shen Xing." },
+    { cn: "小明和沈星一起走了", en: "Xiaoming and Shen Xing left together." },
+    { cn: "王老师在等沈星", en: "Teacher Wang is waiting for Shen Xing." },
+    { cn: "这是沈星的书", en: "This is Shen Xing's book." },
+    { cn: "沈星和我是朋友", en: "Shen Xing and I are friends." },
+    { cn: "我认识沈星", en: "I know Shen Xing." },
+    { cn: "沈星在哪里", en: "Where is Shen Xing?" },
+    { cn: "沈星很喜欢这本书", en: "Shen Xing likes this book very much." },
+    { cn: "我明天去见沈星", en: "I will meet Shen Xing tomorrow." },
+    { cn: "沈星昨天去了上海", en: "Shen Xing went to Shanghai yesterday." },
+    { cn: "沈星正在做饭", en: "Shen Xing is cooking dinner." },
+    { cn: "沈星已经吃过了", en: "Shen Xing has already eaten." },
+    { cn: "沈星的书很有意思", en: "Shen Xing's book is very interesting." },
+    { cn: "邱泽和程潇是朋友", en: "Qiu Ze and Cheng Xiao are friends." },
+    { cn: "邱泽和程潇一起走了", en: "Qiu Ze and Cheng Xiao left together." },
+    { cn: "我昨天见了邱泽和程潇", en: "I met Qiu Ze and Cheng Xiao yesterday." },
+    { cn: "邱泽在等程潇", en: "Qiu Ze is waiting for Cheng Xiao." },
+    { cn: "张伟和李雷是朋友", en: "Zhang Wei and Li Lei are friends." },
+    { cn: "张伟和李雷一起走了", en: "Zhang Wei and Li Lei left together." },
+    { cn: "我昨天见了张伟和李雷", en: "I met Zhang Wei and Li Lei yesterday." },
+    { cn: "张伟在等李雷", en: "Zhang Wei is waiting for Li Lei." },
+    { cn: "小明和韩梅梅是朋友", en: "Xiaoming and Han Meimei are friends." },
+    { cn: "我昨天见了小明和韩梅梅", en: "I met Xiaoming and Han Meimei yesterday." },
+    { cn: "小明在等韩梅梅", en: "Xiaoming is waiting for Han Meimei." },
+    { cn: "闫妮和苏念安是朋友", en: "Yan Ni and Su Nian An are friends." },
+    { cn: "闫妮和苏念安一起走了", en: "Yan Ni and Su Nian An left together." },
+    { cn: "我昨天见了闫妮和苏念安", en: "I met Yan Ni and Su Nian An yesterday." },
+    { cn: "闫妮在等苏念安", en: "Yan Ni is waiting for Su Nian An." },
+    { cn: "林知远和沈亦舟是朋友", en: "Lin Zhi Yuan and Shen Yi Zhou are friends." },
+    { cn: "林知远和沈亦舟一起走了", en: "Lin Zhi Yuan and Shen Yi Zhou left together." },
+    { cn: "我昨天见了林知远和沈亦舟", en: "I met Lin Zhi Yuan and Shen Yi Zhou yesterday." },
+    { cn: "林知远在等沈亦舟", en: "Lin Zhi Yuan is waiting for Shen Yi Zhou." },
+    { cn: "王子不见了", en: "The prince is missing." },
+    { cn: "江河很宽", en: "The river is very wide." },
+    { cn: "文章写完了", en: "The article is finished." },
+    { cn: "春天来了", en: "Spring is coming." },
+    { cn: "奚校长的妈妈来了", en: "Principal Xi's mother came." },
+    { cn: "这是奚校长的杯子", en: "This is Principal Xi's cup." },
+    { cn: "请把信给奚校长", en: "Please give the letter to Principal Xi." },
+    { cn: "我昨天和奚校长一起吃饭", en: "I had dinner with Principal Xi yesterday." },
+    { cn: "奚校长的妹妹很忙", en: "Principal Xi's sister is very busy." },
+    { cn: "奚校长明天会来吗", en: "Will Principal Xi come tomorrow?" },
+    { cn: "奚校长今天很忙", en: "Principal Xi is very busy today." },
+    { cn: "奚校长是我的同学", en: "Principal Xi is my classmate." },
+    { cn: "请把这本书给奚校长", en: "Please give this book to Principal Xi." },
+    { cn: "我明天去找奚校长", en: "I will meet Principal Xi tomorrow." },
+    { cn: "我认识奚校长", en: "I know Principal Xi." },
+    { cn: "奚校长很喜欢咖啡", en: "Principal Xi likes coffee very much." },
+    { cn: "东郭先生的妈妈来了", en: "Mr. Dongguo's mother came." },
+    { cn: "这是东郭先生的杯子", en: "This is Mr. Dongguo's cup." },
+    { cn: "请把信给东郭先生", en: "Please give the letter to Mr. Dongguo." },
+    { cn: "我昨天和东郭先生一起吃饭", en: "I had dinner with Mr. Dongguo yesterday." },
+    { cn: "东郭先生的妹妹很忙", en: "Mr. Dongguo's sister is very busy." },
+    { cn: "东郭先生明天会来吗", en: "Will Mr. Dongguo come tomorrow?" },
+    { cn: "东郭先生今天很忙", en: "Mr. Dongguo is very busy today." },
+    { cn: "东郭先生是我的同学", en: "Mr. Dongguo is my classmate." },
+    { cn: "请把这本书给东郭先生", en: "Please give this book to Mr. Dongguo." },
+    { cn: "我明天去找东郭先生", en: "I will meet Mr. Dongguo tomorrow." },
+    { cn: "我认识东郭先生", en: "I know Mr. Dongguo." },
+    { cn: "东郭先生很喜欢咖啡", en: "Mr. Dongguo likes coffee very much." },
+    { cn: "闻人阙的妈妈来了", en: "Wenren Que's mother came." },
+    { cn: "这是闻人阙的杯子", en: "This is Wenren Que's cup." },
+    { cn: "请把信给闻人阙", en: "Please give the letter to Wenren Que." },
+    { cn: "我昨天和闻人阙一起吃饭", en: "I had dinner with Wenren Que yesterday." },
+    { cn: "闻人阙的妹妹很忙", en: "Wenren Que's sister is very busy." },
+    { cn: "闻人阙明天会来吗", en: "Will Wenren Que come tomorrow?" },
+    { cn: "闻人阙今天很忙", en: "Wenren Que is very busy today." },
+    { cn: "闻人阙是我的同学", en: "Wenren Que is my classmate." },
+    { cn: "请把这本书给闻人阙", en: "Please give this book to Wenren Que." },
+    { cn: "我明天去找闻人阙", en: "I will meet Wenren Que tomorrow." },
+    { cn: "我认识闻人阙", en: "I know Wenren Que." },
+    { cn: "闻人阙很喜欢咖啡", en: "Wenren Que likes coffee very much." },
+    { cn: "濮琰的妈妈来了", en: "Pu Yan's mother came." },
+    { cn: "这是濮琰的杯子", en: "This is Pu Yan's cup." },
+    { cn: "请把信给濮琰", en: "Please give the letter to Pu Yan." },
+    { cn: "我昨天和濮琰一起吃饭", en: "I had dinner with Pu Yan yesterday." },
+    { cn: "濮琰的妹妹很忙", en: "Pu Yan's sister is very busy." },
+    { cn: "濮琰明天会来吗", en: "Will Pu Yan come tomorrow?" },
+    { cn: "濮琰今天很忙", en: "Pu Yan is very busy today." },
+    { cn: "濮琰是我的同学", en: "Pu Yan is my classmate." },
+    { cn: "请把这本书给濮琰", en: "Please give this book to Pu Yan." },
+    { cn: "我明天去找濮琰", en: "I will meet Pu Yan tomorrow." },
+    { cn: "我认识濮琰", en: "I know Pu Yan." },
+    { cn: "濮琰很喜欢咖啡", en: "Pu Yan likes coffee very much." },
+    { cn: "老林的妈妈来了", en: "Lin's mother came." },
+    { cn: "这是老林的杯子", en: "This is Lin's cup." },
+    { cn: "请把信给老林", en: "Please give the letter to Lin." },
+    { cn: "我昨天和老林一起吃饭", en: "I had dinner with Lin yesterday." },
+    { cn: "老林的妹妹很忙", en: "Lin's sister is very busy." },
+    { cn: "老林明天会来吗", en: "Will Lin come tomorrow?" },
+    { cn: "老林今天很忙", en: "Lin is very busy today." },
+    { cn: "老林是我的同学", en: "Lin is my classmate." },
+    { cn: "请把这本书给老林", en: "Please give this book to Lin." },
+    { cn: "我明天去找老林", en: "I will meet Lin tomorrow." },
+    { cn: "我认识老林", en: "I know Lin." },
+    { cn: "老林很喜欢咖啡", en: "Lin likes coffee very much." },
+    { cn: "高明的妈妈来了", en: "Gao Ming's mother came." },
+    { cn: "这是高明的杯子", en: "This is Gao Ming's cup." },
+    { cn: "请把信给高明", en: "Please give the letter to Gao Ming." },
+    { cn: "我昨天和高明一起吃饭", en: "I had dinner with Gao Ming yesterday." },
+    { cn: "高明的妹妹很忙", en: "Gao Ming's sister is very busy." },
+    { cn: "高明明天会来吗", en: "Will Gao Ming come tomorrow?" },
+    { cn: "高明今天很忙", en: "Gao Ming is very busy today." },
+    { cn: "高明是我的同学", en: "Gao Ming is my classmate." },
+    { cn: "请把这本书给高明", en: "Please give this book to Gao Ming." },
+    { cn: "我明天去找高明", en: "I will meet Gao Ming tomorrow." },
+    { cn: "我认识高明", en: "I know Gao Ming." },
+    { cn: "高明很喜欢咖啡", en: "Gao Ming likes coffee very much." },
+    { cn: "林琰的妈妈来了", en: "Lin Yan's mother came." },
+    { cn: "这是林琰的杯子", en: "This is Lin Yan's cup." },
+    { cn: "请把信给林琰", en: "Please give the letter to Lin Yan." },
+    { cn: "我昨天和林琰一起吃饭", en: "I had dinner with Lin Yan yesterday." },
+    { cn: "林琰的妹妹很忙", en: "Lin Yan's sister is very busy." },
+    { cn: "林琰明天会来吗", en: "Will Lin Yan come tomorrow?" },
+    { cn: "林琰今天很忙", en: "Lin Yan is very busy today." },
+    { cn: "林琰是我的同学", en: "Lin Yan is my classmate." },
+    { cn: "请把这本书给林琰", en: "Please give this book to Lin Yan." },
+    { cn: "我明天去找林琰", en: "I will meet Lin Yan tomorrow." },
+    { cn: "我认识林琰", en: "I know Lin Yan." },
+    { cn: "林琰很喜欢咖啡", en: "Lin Yan likes coffee very much." },
+    { cn: "苏洵的妈妈来了", en: "Su Xun's mother came." },
+    { cn: "这是苏洵的杯子", en: "This is Su Xun's cup." },
+    { cn: "请把信给苏洵", en: "Please give the letter to Su Xun." },
+    { cn: "我昨天和苏洵一起吃饭", en: "I had dinner with Su Xun yesterday." },
+    { cn: "苏洵的妹妹很忙", en: "Su Xun's sister is very busy." },
+    { cn: "苏洵明天会来吗", en: "Will Su Xun come tomorrow?" },
+    { cn: "苏洵今天很忙", en: "Su Xun is very busy today." },
+    { cn: "苏洵是我的同学", en: "Su Xun is my classmate." },
+    { cn: "请把这本书给苏洵", en: "Please give this book to Su Xun." },
+    { cn: "我明天去找苏洵", en: "I will meet Su Xun tomorrow." },
+    { cn: "我认识苏洵", en: "I know Su Xun." },
+    { cn: "苏洵很喜欢咖啡", en: "Su Xun likes coffee very much." },
+    { cn: "安宁的妈妈来了", en: "An Ning's mother came." },
+    { cn: "这是安宁的杯子", en: "This is An Ning's cup." },
+    { cn: "请把信给安宁", en: "Please give the letter to An Ning." },
+    { cn: "我昨天和安宁一起吃饭", en: "I had dinner with An Ning yesterday." },
+    { cn: "安宁的妹妹很忙", en: "An Ning's sister is very busy." },
+    { cn: "安宁明天会来吗", en: "Will An Ning come tomorrow?" },
+    { cn: "安宁今天很忙", en: "An Ning is very busy today." },
+    { cn: "安宁是我的同学", en: "An Ning is my classmate." },
+    { cn: "请把这本书给安宁", en: "Please give this book to An Ning." },
+    { cn: "我明天去找安宁", en: "I will meet An Ning tomorrow." },
+    { cn: "我认识安宁", en: "I know An Ning." },
+    { cn: "安宁很喜欢咖啡", en: "An Ning likes coffee very much." },
+    { cn: "乔璞的妈妈来了", en: "Qiao Pu's mother came." },
+    { cn: "这是乔璞的杯子", en: "This is Qiao Pu's cup." },
+    { cn: "请把信给乔璞", en: "Please give the letter to Qiao Pu." },
+    { cn: "我昨天和乔璞一起吃饭", en: "I had dinner with Qiao Pu yesterday." },
+    { cn: "乔璞的妹妹很忙", en: "Qiao Pu's sister is very busy." },
+    { cn: "乔璞明天会来吗", en: "Will Qiao Pu come tomorrow?" },
+    { cn: "乔璞今天很忙", en: "Qiao Pu is very busy today." },
+    { cn: "乔璞是我的同学", en: "Qiao Pu is my classmate." },
+    { cn: "请把这本书给乔璞", en: "Please give this book to Qiao Pu." },
+    { cn: "我明天去找乔璞", en: "I will meet Qiao Pu tomorrow." },
+    { cn: "我认识乔璞", en: "I know Qiao Pu." },
+    { cn: "乔璞很喜欢咖啡", en: "Qiao Pu likes coffee very much." },
+    { cn: "欧阳琰的妈妈来了", en: "Ouyang Yan's mother came." },
+    { cn: "这是欧阳琰的杯子", en: "This is Ouyang Yan's cup." },
+    { cn: "请把信给欧阳琰", en: "Please give the letter to Ouyang Yan." },
+    { cn: "我昨天和欧阳琰一起吃饭", en: "I had dinner with Ouyang Yan yesterday." },
+    { cn: "欧阳琰的妹妹很忙", en: "Ouyang Yan's sister is very busy." },
+    { cn: "欧阳琰明天会来吗", en: "Will Ouyang Yan come tomorrow?" },
+    { cn: "欧阳琰今天很忙", en: "Ouyang Yan is very busy today." },
+    { cn: "欧阳琰是我的同学", en: "Ouyang Yan is my classmate." },
+    { cn: "请把这本书给欧阳琰", en: "Please give this book to Ouyang Yan." },
+    { cn: "我明天去找欧阳琰", en: "I will meet Ouyang Yan tomorrow." },
+    { cn: "我认识欧阳琰", en: "I know Ouyang Yan." },
+    { cn: "欧阳琰很喜欢咖啡", en: "Ouyang Yan likes coffee very much." },
+    { cn: "崔晏的妈妈来了", en: "Cui Yan's mother came." },
+    { cn: "这是崔晏的杯子", en: "This is Cui Yan's cup." },
+    { cn: "请把信给崔晏", en: "Please give the letter to Cui Yan." },
+    { cn: "我昨天和崔晏一起吃饭", en: "I had dinner with Cui Yan yesterday." },
+    { cn: "崔晏的妹妹很忙", en: "Cui Yan's sister is very busy." },
+    { cn: "崔晏明天会来吗", en: "Will Cui Yan come tomorrow?" },
+    { cn: "崔晏今天很忙", en: "Cui Yan is very busy today." },
+    { cn: "崔晏是我的同学", en: "Cui Yan is my classmate." },
+    { cn: "请把这本书给崔晏", en: "Please give this book to Cui Yan." },
+    { cn: "我明天去找崔晏", en: "I will meet Cui Yan tomorrow." },
+    { cn: "我认识崔晏", en: "I know Cui Yan." },
+    { cn: "崔晏很喜欢咖啡", en: "Cui Yan likes coffee very much." },
+    { cn: "沈洵的妈妈来了", en: "Shen Xun's mother came." },
+    { cn: "这是沈洵的杯子", en: "This is Shen Xun's cup." },
+    { cn: "请把信给沈洵", en: "Please give the letter to Shen Xun." },
+    { cn: "我昨天和沈洵一起吃饭", en: "I had dinner with Shen Xun yesterday." },
+    { cn: "沈洵的妹妹很忙", en: "Shen Xun's sister is very busy." },
+    { cn: "沈洵明天会来吗", en: "Will Shen Xun come tomorrow?" },
+    { cn: "沈洵今天很忙", en: "Shen Xun is very busy today." },
+    { cn: "沈洵是我的同学", en: "Shen Xun is my classmate." },
+    { cn: "请把这本书给沈洵", en: "Please give this book to Shen Xun." },
+    { cn: "我明天去找沈洵", en: "I will meet Shen Xun tomorrow." },
+    { cn: "我认识沈洵", en: "I know Shen Xun." },
+    { cn: "沈洵很喜欢咖啡", en: "Shen Xun likes coffee very much." },
+    { cn: "西门先生的妈妈来了", en: "Mr. Ximen's mother came." },
+    { cn: "这是西门先生的杯子", en: "This is Mr. Ximen's cup." },
+    { cn: "请把信给西门先生", en: "Please give the letter to Mr. Ximen." },
+    { cn: "我昨天和西门先生一起吃饭", en: "I had dinner with Mr. Ximen yesterday." },
+    { cn: "西门先生的妹妹很忙", en: "Mr. Ximen's sister is very busy." },
+    { cn: "西门先生明天会来吗", en: "Will Mr. Ximen come tomorrow?" },
+    { cn: "西门先生今天很忙", en: "Mr. Ximen is very busy today." },
+    { cn: "西门先生是我的同学", en: "Mr. Ximen is my classmate." },
+    { cn: "请把这本书给西门先生", en: "Please give this book to Mr. Ximen." },
+    { cn: "我明天去找西门先生", en: "I will meet Mr. Ximen tomorrow." },
+    { cn: "我认识西门先生", en: "I know Mr. Ximen." },
+    { cn: "西门先生很喜欢咖啡", en: "Mr. Ximen likes coffee very much." },
+    { cn: "南门雪的妈妈来了", en: "Nanmen Xue's mother came." },
+    { cn: "这是南门雪的杯子", en: "This is Nanmen Xue's cup." },
+    { cn: "请把信给南门雪", en: "Please give the letter to Nanmen Xue." },
+    { cn: "我昨天和南门雪一起吃饭", en: "I had dinner with Nanmen Xue yesterday." },
+    { cn: "南门雪的妹妹很忙", en: "Nanmen Xue's sister is very busy." },
+    { cn: "南门雪明天会来吗", en: "Will Nanmen Xue come tomorrow?" },
+    { cn: "南门雪今天很忙", en: "Nanmen Xue is very busy today." },
+    { cn: "南门雪是我的同学", en: "Nanmen Xue is my classmate." },
+    { cn: "请把这本书给南门雪", en: "Please give this book to Nanmen Xue." },
+    { cn: "我明天去找南门雪", en: "I will meet Nanmen Xue tomorrow." },
+    { cn: "我认识南门雪", en: "I know Nanmen Xue." },
+    { cn: "南门雪很喜欢咖啡", en: "Nanmen Xue likes coffee very much." },
+    { cn: "奚校长下周会来", en: "Principal Xi will come next week." },
+    { cn: "慕容雪明天会来吗", en: "Will Murong Xue come tomorrow?" },
+    { cn: "高明很聪明", en: "Gao Ming is very clever." },
+    { cn: "老林来了", en: "Lin came." },
+    { cn: "蒲律师正在看书", en: "Lawyer Pu is reading a book." },
+    { cn: "约翰是我的朋友。", en: "John is my friend." },
+    { cn: "他是我的朋友。", en: "He is my friend." },
+    { cn: "她是医生。", en: "She is a doctor." },
+    { cn: "汤姆是学生。", en: "Tom is a student." },
+    { cn: "爱丽丝正在看书。", en: "Alice is reading a book." },
+    { cn: "林教授很忙。", en: "Professor Lin is very busy." },
+    { cn: "她很高兴。", en: "She is very happy." },
+    { cn: "这是一本书。", en: "This is a book." },
+    { cn: "我是学生。", en: "I am a student." },
+    { cn: "他是老师。", en: "He is a teacher." },
+    { cn: "王先生是我的老师。", en: "Mr. Wang is my teacher." },
+    { cn: "他今天很忙。", en: "He is very busy today." },
+    { cn: "他为人诚恳", en: "He is earnest." },
+    { cn: "她为人诚恳", en: "She is earnest." },
+    { cn: "他性格直率", en: "He is frank." },
+    { cn: "她性格直率", en: "She is frank." },
+    { cn: "他为人厚道", en: "He is honest." },
+    { cn: "他性格沉稳", en: "He is steady." },
+    { cn: "他沉默了很久", en: "He was silent for a long time." },
+    { cn: "她沉默了很久", en: "She was silent for a long time." },
+    { cn: "这位老人很和蔼", en: "This old man is very amiable." },
+    { cn: "那位老人很和蔼", en: "That old man is very amiable." },
+    { cn: "这位老人很慈祥", en: "This old man is very kindly." },
+    { cn: "那位老人很慈祥", en: "That old man is very kindly." },
+    { cn: "爷爷很慈祥", en: "The grandfather is very kindly." },
+    { cn: "奶奶很和蔼", en: "The grandmother is very amiable." },
+    { cn: "妈妈很慈爱", en: "My mother is very loving." },
+    { cn: "哥哥很沉稳", en: "My brother is very steady." },
+    { cn: "姐姐很淡定", en: "My sister is very calm." },
+    { cn: "爸爸很暴躁", en: "My father is very irritable." },
+    { cn: "奶奶很节俭", en: "My grandmother is very thrifty." },
+    { cn: "他很孝顺", en: "He is very filial." },
+    { cn: "爷爷很简朴", en: "The grandfather is very simple." },
+    { cn: "爷爷很厚道", en: "The grandfather is very honest." },
+    { cn: "叔叔很爽朗", en: "My uncle is very hearty." },
+    { cn: "小狗很机灵", en: "The small dog is very clever." },
   ]
+
+  var VERBSET = {"like":1,"love":1,"want":1,"need":1,"eat":1,"drink":1,"buy":1,"read":1,"write":1,"watch":1,"work":1,"live":1,"play":1,"know":1,"think":1,"say":1,"take":1,"make":1,"get":1,"come":1,"go":1,"see":1,"look":1,"feel":1,"find":1,"give":1,"put":1,"open":1,"close":1,"use":1,"keep":1,"help":1,"wait":1,"walk":1,"run":1,"speak":1,"teach":1,"learn":1,"study":1,"start":1,"finish":1,"arrive":1,"leave":1,"sleep":1,"sit":1,"stand":1,"swim":1,"drive":1,"cook":1,"clean":1,"wash":1,"call":1,"ask":1,"answer":1,"tell":1,"show":1,"bring":1,"try":1,"hope":1,"have":1,"do":1,"be":1,"sing":1,"dance":1,"draw":1,"chat":1,"meet":1,"rest":1,"travel":1,"visit":1,"exercise":1,"review":1,"graduate":1,"shop":1,"pay":1,"earn":1,"send":1,"receive":1,"brush":1,"discuss":1,"hold":1,"attend":1,"join":1,"prepare":1,"pack":1,"check":1,"return":1,"order":1,"book":1,"dress":1,"wake":1,"tidy":1,"water":1,"feed":1,"ride":1,"fly":1,"climb":1,"jump":1,"smile":1,"laugh":1,"cry":1,"shout":1,"listen":1}
 
   // 功能词权重：几乎不携带语义，却会把句向量拉平
   var FUNC = {
@@ -11914,8 +16110,55 @@ var VecMT = (function () {
     '段': 'Duan', '雷': 'Lei', '侯': 'Hou', '龙': 'Long', '史': 'Shi', '陶': 'Tao',
     '黎': 'Li', '贺': 'He', '顾': 'Gu', '毛': 'Mao', '郝': 'Hao', '龚': 'Gong',
     '邵': 'Shao', '万': 'Wan', '钱': 'Qian', '严': 'Yan', '武': 'Wu', '戴': 'Dai',
-    '莫': 'Mo', '孔': 'Kong', '向': 'Xiang', '汤': 'Tang', '常': 'Chang', '温': 'Wen'
+      '莫': 'Mo', '孔': 'Kong', '牛': 'Niu', '钱': 'Qian', '山': 'Shan', '向': 'Xiang', '汤': 'Tang', '常': 'Chang', '温': 'Wen',
+      '蒯': 'Kuai', '逄': 'Pang', '阚': 'Kan', '晁': 'Chao', '聂': 'Nie',
+      '佟': 'Tong', '訾': 'Zi', '易': 'Yi', '钟': 'Zhong', '丘': 'Qiu', '盖': 'Ge',
+      // v15：罕见单姓。缺姓氏锚点时向量层只能靠「全姓名用字」兜底，
+      // 生僻姓恰好也不在拼音表里，双重落空就会退化成句库近邻人名。
+      '芈': 'Mi', '雒': 'Luo', '禤': 'Xuan', '隗': 'Kui', '郗': 'Xi',
+      '缑': 'Gou', '郜': 'Gao', '蒲': 'Pu', '厍': 'She', '闾': 'Lü',
+      '亓': 'Qi', '冼': 'Xian', '甄': 'Zhen', '缪': 'Miao', '竺': 'Zhu',
+      '芮': 'Rui', '羿': 'Yi', '邬': 'Wu', '臧': 'Zang', '邴': 'Bing',
+      '郏': 'Jia', '邰': 'Tai', '郤': 'Xi', '璩': 'Qu', '桑': 'Sang',
+      '桂': 'Gui', '濮': 'Pu', '寿': 'Shou', '扈': 'Hu', '冀': 'Ji',
+      '栾': 'Luan', '牟': 'Mou', '佴': 'Nai', '逄': 'Pang', '谯': 'Qiao'
   };
+  // v10：二字复姓
+  var SURNAME2_PY = {
+    '欧阳':'Ouyang', '司马':'Sima', '诸葛':'Zhuge', '上官':'Shangguan',
+    '令狐':'Linghu', '慕容':'Murong', '司徒':'Situ', '东方':'Dongfang',
+    '独孤':'Dugu', '南宫':'Nangong', '夏侯':'Xiahou', '皇甫':'Huangfu',
+    '尉迟':'Yuchi', '公孙':'Gongsun', '轩辕':'Xuanyuan', '长孙':'Zhangsun',
+    '宇文':'Yuwen', '端木':'Duanmu', '钟离':'Zhongli', '百里':'Baili',
+    // v12：常见复姓，补齐后「闻人阙」「东郭先生」不再被拆成单字或抢先命中单姓
+    '闻人':'Wenren', '东郭':'Dongguo', '南门':'Nanmen', '西门':'Ximen',
+    '南郭':'Nanguo', '东门':'Dongmen', '公羊':'Gongyang', '漆雕':'Qidiao',
+    '拓跋':'Tuoba', '完颜':'Wanyan', '耶律':'Yelu', '乐正':'Yuezheng',
+    '公良':'Gongliang', '壤驷':'Rangsi', '梁丘':'Liangqiu', '左丘':'Zuoqiu',
+    '羊舌':'Yangshe', '微生':'Weisheng', '梁由':'Liangyou', '闾丘':'Lüqiu',
+    // v14：以数字 / 罕见字开头的复姓，连写会造成音译歧义，按音节分写
+    '第五':'Di Wu', '万俟':'Mo Qi', '亓官':'Qi Guan', '赫连':'Helian',
+    '澹台':'Tantai', '淳于':'Chunyu', '单于':'Chanyu', '太叔':'Taishu',
+    '申屠':'Shentu', '公西':'Gongxi', '巫马':'Wuma', '夹谷':'Jiagu',
+    '颛孙':'Zhuansun', '慕舆':'Muyu', '拓跋':'Tuoba',
+    // v15：史籍 / 北方民族常见复姓，连写可避免被单姓锚点切开
+    '呼延':'Huyan', '鲜于':'Xianyu', '即墨':'Jimo', '高堂':'Gaotang',
+    '钟山':'Zhongshan', '南荣':'Nanrong', '北堂':'Beitang', '东里':'Dongli',
+    '公叔':'Gongshu', '仲孙':'Zhongsun', '叔孙':'Shusun', '王孙':'Wangsun',
+    '羊角':'Yangjiao', '白石':'Baishi', '漆雕':'Qidiao'
+  };
+  // 「小张师傅 / 老王师傅」：小/老 + 姓 也算称呼
+  var NICK_XIAO = { '小张': 'Zhang', '小王': 'Wang', '小李': 'Li', '小刘': 'Liu',
+    '小陈': 'Chen', '小赵': 'Zhao', '老张': 'Zhang', '老王': 'Wang',
+    '老李': 'Li', '老刘': 'Liu' };
+  // v12：「老/小 + 姓」是开放的称呼，按姓氏表全组合生成，避免「老林」被切碎
+  (function () {
+    for (var nk in SURNAME_PY) {
+      if (!NICK_XIAO['小' + nk]) NICK_XIAO['小' + nk] = SURNAME_PY[nk];
+      if (!NICK_XIAO['老' + nk]) NICK_XIAO['老' + nk] = SURNAME_PY[nk];
+    }
+  })();
+
   // 称谓：'同学' 后面不跟职称，直接叫姓
   var TITLE_EN = {
     '老师': 'Teacher', '教师': 'Teacher', '医生': 'Doctor', '大夫': 'Doctor',
@@ -11925,7 +16168,10 @@ var VecMT = (function () {
     '院长': 'Dean', '队长': 'Captain', '教练': 'Coach', '师傅': 'Master',
     '工程师': 'Engineer', '警察': 'Officer', '阿姨': 'Aunt', '叔叔': 'Uncle',
     '爷爷': 'Grandpa', '奶奶': 'Grandma', '舅舅': 'Uncle', '姑姑': 'Aunt',
-    '伯伯': 'Uncle', '嫂子': 'Sister-in-law'
+    '伯伯': 'Uncle', '嫂子': 'Sister-in-law',
+    '会计': 'Accountant', '司机': 'Driver', '厨师': 'Chef', '班长': 'Monitor',
+    '书记': 'Secretary', '部长': 'Minister', '总监': 'Director', '主编': 'Editor',
+    '秘书': 'Secretary', '助教': 'Assistant', '讲师': 'Lecturer', '技师': 'Technician'
   };
   var NAME_GIVEN = {
     '小明': 'Xiaoming', '小红': 'Xiaohong', '小刚': 'Xiaogang', '小华': 'Xiaohua',
@@ -11942,12 +16188,381 @@ var VecMT = (function () {
     '何洁': 'He Jie', '高翔': 'Gao Xiang', '罗静': 'Luo Jing', '郑爽': 'Zheng Shuang',
     '谢娜': 'Xie Na', '韩雪': 'Han Xue', '唐嫣': 'Tang Yan', '李华': 'Li Hua',
     '王明': 'Wang Ming', '张丽': 'Zhang Li', '王磊': 'Wang Lei', '李明': 'Li Ming',
-    '李雷': 'Li Lei', '韩梅梅': 'Han Meimei'
+    '李雷': 'Li Lei', '韩梅梅': 'Han Meimei',
+    // 无汉姓锚点的少数民族音译名，「买」是动词不宜进姓名用字集
+    '买买提': 'Mai Mai Ti', '阿依古丽': 'A Yi Gu Li'
   };
+  // v10：姓 × 称谓 全组合注入专名表，避免「赵老师 / 林医生」被拆成普通名词
+  (function () {
+    for (var sk in SURNAME_PY) {
+      for (var tk in TITLE_EN) {
+        var nm = sk + tk;
+        if (!NAME_GIVEN[nm]) NAME_GIVEN[nm] = (TITLE_EN[tk] ? TITLE_EN[tk] + ' ' : '') + SURNAME_PY[sk];
+      }
+    }
+    for (var sk2 in SURNAME2_PY) {
+      for (var tk2 in TITLE_EN) {
+        var nm2 = sk2 + tk2;
+        if (!NAME_GIVEN[nm2]) NAME_GIVEN[nm2] = (TITLE_EN[tk2] ? TITLE_EN[tk2] + ' ' : '') + SURNAME2_PY[sk2];
+      }
+    }
+    // 「小/老 + 姓」也登记为固定称呼
+    for (var nk2 in NICK_XIAO) if (!NAME_GIVEN[nk2]) NAME_GIVEN[nk2] = NICK_XIAO[nk2];
+  })();
+
+  /* ===========================================================
+     向量专名层（v11）：让词向量参与「这是不是人名」的判断
+     -----------------------------------------------------------
+     v7–v10 靠字典穷举姓名：表里没有的姓、没有登记过的名，一概认不出。
+     v11 换用词向量本身的分布知识：
+       ① 专名原型向量：从词表里所有「人 + 称」轴显著的词求质心，得到
+          人名簇在 20 维空间里的方向；再用余弦相似度衡量候选离它多近。
+       ② 向量纯度：专名只点亮「人」「称」两轴，其余 18 轴近零；内容词
+          （高兴 / 白云 / 明天）在情、场、时、言等轴有明显负载。两轴能量
+          占比越高越像专名。
+       ③ 结构向量：未登录片段按字合成向量——姓名用字只贡献人、称两轴；
+          若某字在词表里有语义向量，则把那份语义负载叠加进来（消歧的关键）。
+       ④ 上下文场：人名常紧邻代词、引介词、称谓与社交动词；程度副词 +
+          形容词的组合则是否定证据。
+     判定为专名后只做音译，不进入语义检索：专名没有「词义」，只有指称。
+     =========================================================== */
+
+  // 常见姓名用字 → 拼音。既是音译资源，也是「专名用字集」的来源。
+  var PY_GROUPS = [
+    ['a','阿'], ['ai','爱艾'], ['an','安按岸'], ['ang','昂'],
+    ['ba','巴'], ['bai','柏佰败'], ['ban','班'], ['bang','邦'], ['bao','宝葆'],
+    ['bei','贝'], ['ben','本'], ['bi','毕'], ['bing','冰兵'], ['bo','博泊勃'],
+    ['bu','布'], ['cai','才材'], ['can','参'], ['cang','苍'], ['ce','策'],
+    ['cen','岑'], ['chang','常昶'], ['chao','超朝'], ['chen','辰晨陈忱'],
+    ['cheng','诚承成'], ['chi','驰'], ['chong','崇冲'], ['chu','楚初'],
+    ['chuan','川'], ['chun','纯淳'], ['ci','慈'], ['cong','聪丛'],
+    ['cui','崔萃'], ['da','达大'], ['dai','黛'], ['dan','丹'], ['dao','道'],
+    ['de','德'], ['deng','登'], ['di','迪'], ['dian','典'], ['ding','丁定'],
+    ['dong','东栋'], ['du','度'], ['duan','端'], ['dun','敦'], ['duo','朵'],
+    ['e','鄂'], ['en','恩'], ['er','尔儿'], ['fa','法'], ['fan','凡帆范'],
+    ['fang','方芳放'], ['fei','菲飞'], ['fen','芬'], ['feng','峰锋丰风凤'],
+    ['fu','福甫富复父'], ['gan','甘'], ['gang','刚港'], ['gao','皋'], ['ge','格盖'],
+    ['gen','根'], ['geng','庚'], ['gong','恭巩'], ['gou','构'], ['gu','谷固古'],
+    ['guan','关观'], ['guang','光广'], ['gui','桂'], ['guo','国果'],
+    ['hai','海'], ['han','涵翰含寒'], ['hang','航'], ['hao','浩昊豪'],
+    ['he','和合禾'], ['heng','恒衡'], ['hong','宏虹泓红'], ['hou','厚'],
+    ['hu','琥'], ['hua','华桦'], ['huai','怀'], ['huan','欢环'],
+    ['huang','璜'], ['hui','慧惠晖'], ['hun','浑'], ['huo','活'],
+    ['ji','姬吉继济'], ['jia','嘉佳家'], ['jian','健建鉴'], ['jiang','江蒋'],
+    ['jiao','娇'], ['jie','杰捷洁'], ['jin','金瑾津'], ['jing','静景敬镜'],
+    ['jiong','炯'], ['jiu','久'], ['ju','菊'], ['jun','君俊均军'],
+    ['kai','凯开'], ['kan','侃'], ['kang','康'], ['kao','考'], ['ke','可珂'],
+    ['kong','空'], ['kou','口'], ['ku','库'], ['kuang','匡'], ['kui','奎'],
+    ['kun','坤'], ['lai','来赖'], ['lan','兰岚'], ['lang','朗'], ['lao','劳'],
+    ['le','乐'], ['lei','蕾磊雷'], ['leng','冷'], ['li','丽莉立理礼里璃'],
+    ['lian','莲廉联'], ['liang','良亮梁'], ['liao','辽'], ['lie','烈'],
+    ['lin','琳林麟'], ['ling','玲凌灵'], ['liu','留琉'], ['long','珑'],
+    ['lou','娄'], ['lu','璐露鲁'], ['lun','伦'], ['luo','洛罗'],
+    ['lv','律'], ['ma','玛'], ['mai','麦买'], ['man','曼'], ['mao','茂'],
+    ['mei','梅美玫'], ['meng','萌孟蒙'], ['mi','米'], ['mian','勉'],
+    ['miao','苗妙'], ['min','敏民'], ['ming','明铭鸣'], ['mo','墨默'],
+    ['mu','沐慕牧'], ['na','娜纳'], ['nai','乃'], ['nan','南楠'],
+    ['nei','内'], ['ni','妮尼'], ['nian','念'], ['niang','娘'],
+    ['ning','宁凝'], ['niu','牛'], ['nong','农'], ['nu','努'],
+    ['ou','欧'], ['pan','盼'], ['pang','庞逄'], ['pei','培佩'],
+    ['peng','鹏澎'], ['pi','皮'], ['ping','平萍'], ['po','泊'],
+    ['pu','蒲璞濮'], ['qi','琪琦齐启奇祁期俟绮'], ['qian','谦乾茜千'], ['qiang','强蔷'],
+    ['qiao','乔巧'], ['qie','且'], ['qin','琴勤秦'], ['qing','清青晴庆'],
+    ['qiong','琼'], ['qiu','秋邱球求丘'], ['qu','曲'], ['quan','全泉'],
+    ['que','确阙雀'], ['ran','然冉'], ['nie','聂'], ['chao','晁巢'], ['rao','饶'], ['ren','仁任'],
+    ['ri','日'], ['rong','荣蓉融'], ['rou','柔'], ['ru','茹儒如'],
+    ['rui','瑞睿蕊'], ['run','润'], ['ruo','若'], ['san','三'],
+    ['se','色'], ['sen','森'], ['sha','莎'], ['shan','珊杉衫'],
+    ['shang','尚'], ['shao','韶少'], ['she','舍'], ['shen','申深莘'],
+    ['sheng','胜升'], ['shi','诗石实'], ['shou','寿'], ['shu','舒书淑'],
+    ['shuang','爽双'], ['shui','水'], ['shun','顺'], ['shuo','烁'],
+    ['si','思斯'], ['song','松颂'], ['su','苏素'], ['sui','遂'],
+    ['sun','孙荪'], ['suo','所'], ['ta','塔'], ['tai','泰'],
+    ['tan','潭谭'], ['tang','棠堂'], ['tao','涛韬桃'], ['te','特'],
+    ['teng','腾'], ['ti','提'], ['tian','恬添'], ['tiao','条'],
+    ['tie','铁'], ['ting','婷庭霆'], ['tong','桐同彤通'], ['tou','头'],
+    ['tu','图'], ['tuan','团'], ['tui','推'], ['tuo','拓'],
+    ['wan','婉莞'], ['wang','望'], ['wei','薇伟维玮蔚'], ['wen','温汶'],
+    ['weng','翁'], ['wo','沃'], ['wu','梧武舞'], ['xi','熙溪曦奚玺'],
+    ['xia','霞夏'], ['xian','贤先'], ['xiang','翔湘向相'], ['xiao','潇晓筱小'],
+    ['xie','谢燮卨'], ['xin','欣昕馨新'], ['xing','星行'], ['xiong','雄'],
+    ['xiu','秀修'], ['xu','旭絮许'], ['xuan','轩萱璇'], ['xue','雪学'],
+    ['xun','迅洵'], ['ya','雅娅'], ['yan','妍颜延严琰闫晏'], ['yang','洋扬阳烊'],
+    ['yao','瑶遥尧'], ['ye','叶晔'], ['yi','亦怡伊仪逸一依易宜'], ['yin','音茵'],
+    ['ying','颖莹莺'], ['yong','永咏'], ['you','友佑'], ['yu','雨语瑜宇玉昱'],
+    ['yuan','远源圆元'], ['yue','悦玥越月'], ['yun','芸耘'], ['zao','早'],
+    ['ze','泽择'], ['zeng','增'], ['zha','札'], ['zhai','斋'],
+    ['zhan','展'], ['zhang','璋'], ['zhao','昭钊'], ['zhe','哲喆'],
+    ['zhen','珍真臻'], ['zheng','正峥'], ['zhi','知芝志智'], ['zhong','忠中'],
+    ['zhou','舟洲'], ['zhu','珠竹'], ['zhuan','专'], ['zhuang','庄'],
+    ['zhui','追'], ['zhun','准'], ['zhuo','卓灼'], ['zi','梓紫訾子'],
+    ['zong','宗'], ['zou','邹'], ['zu','祖'], ['zuan','钻'],
+    ['zui','最'], ['zuo','佐'],
+    ['nie','聂'], ['chao','晁'], ['kan','阚'], ['kuai','蒯'], ['tong','佟'],
+    ['mie','灭'], ['chou','丑'], ['bo','勃'],
+    // v15：生僻名用字与少数民族音译名音节。缺一个字 → pinyinOf 返回 null
+    // → 整个候选被「宁缺勿滥」丢弃，随后句库近邻补上一个毫不相干的人名。
+    ['yao','垚'], ['yan','焱'], ['miao','淼'], ['yu','彧'], ['chong','翀'],
+    ['cheng','琤'], ['di','頔'], ['bian','昪卞'], ['ping','娉'], ['hu','瑚'],
+    ['wa','娃'], ['dan','旦'], ['wu','乌'], ['jue','觉'], ['pu','溥'],
+    ['jing','璟'], ['ying','瑛'], ['ji','霁'], ['xi','翕'], ['xuan','瑄'],
+    // 与内容字同形、但确实是姓名用字的字：补拼音后 pinyinOf 才能转写
+    ['bin','宾'], ['wang','王'], ['gu','骨'], ['da','打'], ['chang','长'],
+    ['yun','云'], ['shan','山'], ['gao','高'], ['guan','官'], ['xi','玺']
+  ];
+  var PY = {};
+  (function () {
+    for (var g = 0; g < PY_GROUPS.length; g++) {
+      var p = PY_GROUPS[g][0], cs = PY_GROUPS[g][1];
+      for (var q = 0; q < cs.length; q++) PY[cs.charAt(q)] = p;
+    }
+  })();
+  // 名用字集：拼音组覆盖的字，扣除在语义空间里负载过强的内容字。
+  // 「云 / 天 / 山 / 河 / 春 / 兴 / 白 / 文 / 章 / 子 / 高」等字一旦保留，
+  // 「白云」「春天」「王子」就会因全字命中而误判为专名。
+  var NAME_CHAR_EXCLUDE = '云天山河春兴白文章子高来去是很太不有会能要见写了着过得在上下里中比和跟与或书茶果水日口头上头活刚正才最新真一买';
+  var NAME_CHAR = {};
+  (function () {
+    for (var c in PY) if (NAME_CHAR_EXCLUDE.indexOf(c) < 0) NAME_CHAR[c] = 1;
+  })();
+
+  // 专名原型：从已有词向量里统计「人 + 称」簇的方向，再与理论轴融合
+  var NAME_PROTO = (function () {
+    var acc = new Array(DIMS.length), j;
+    for (j = 0; j < acc.length; j++) acc[j] = 0;
+    var n = 0;
+    for (var k in VOCAB) {
+      var v = VOCAB[k].v;
+      if (v[0] >= 0.8 && v[10] >= 0.4) { for (j = 0; j < acc.length; j++) acc[j] += v[j]; n++; }
+    }
+    var th = new Array(DIMS.length);
+    for (j = 0; j < th.length; j++) th[j] = 0;
+    th[0] = 1; th[10] = 1;
+    var mix = new Array(DIMS.length);
+    for (j = 0; j < mix.length; j++) mix[j] = 0.4 * (n ? acc[j] / n : th[j]) + 0.6 * th[j];
+    return unit(mix);
+  })();
+  var NAME_TH = 0.70;
+
+  // 上下文场：人名前后常出现代词、引介词、称谓、社交动词；程度副词是反证
+  var CTX_BEFORE = '我你他她您请给见等和跟找叫这是的昨今明把让向对被';
+  var CTX_AFTER  = '是的和跟来去说在做等找见给老师同学朋友医生教授书咖啡忙昨天今天明天下周很正在会能';
+  var CTX_NEG    = '很太非常真特别更最';
+
+  function contextNameEvidence(s, i, len) {
+    var before = s.slice(Math.max(0, i - 2), i), after = s.slice(i + len, i + len + 2);
+    var e = 0, q;
+    for (q = 0; q < before.length; q++) if (CTX_BEFORE.indexOf(before.charAt(q)) >= 0) e += 0.25;
+    for (q = 0; q < after.length; q++) if (CTX_AFTER.indexOf(after.charAt(q)) >= 0) e += 0.22;
+    for (q = 0; q < after.length; q++) if (CTX_NEG.indexOf(after.charAt(q)) >= 0) e -= 0.45;
+    return Math.max(0, Math.min(1, 0.35 + e));
+  }
+
+  // 候选片段的结构向量：姓名用字只点亮人、称；非姓名用字叠加其真实语义向量
+  function nameSignature(cand, forceStruct) {
+    var v = new Array(DIMS.length), j, q, ch, item;
+    for (j = 0; j < v.length; j++) v[j] = 0;
+    if (VOCAB[cand] && !forceStruct) { for (j = 0; j < v.length; j++) v[j] = VOCAB[cand].v[j]; return v; }
+    // v15：整串恰好是词表内容词（高山 / 白云）时，仍可按「姓 + 名」结构重算，
+    // 让上下文场有机会推翻词表先验
+    var anchored = !!(SURNAME2_PY[cand.substr(0, 2)] || SURNAME_PY[cand.charAt(0)] ||
+                      NAME_GIVEN[cand.substr(0, 3)] || NAME_GIVEN[cand.substr(0, 4)]);
+    // 「姓 + 称谓」里的称谓字本身是称轴证据，不是内容词
+    var lim = cand.length;
+    if (lim >= 3 && TITLE_EN[cand.substr(lim - 2, 2)] != null) {
+      v[10] += 1.5; v[0] += 0.5;
+      lim -= 2;
+    }
+    // 复姓/单姓是专名用字，不应因它恰好也是内容字而叠加语义负载
+    var start = 0;
+    if (SURNAME2_PY[cand.substr(0, 2)]) { v[0] += 2; v[10] += 2; start = 2; }
+    else if (SURNAME_PY[cand.charAt(0)]) { v[0] += 1; v[10] += 1; start = 1; }
+    for (q = start; q < lim; q++) {
+      ch = cand.charAt(q);
+      if (NAME_CHAR[ch] || (NAME_CHAR_ALLOW.indexOf(ch) >= 0 && q > 0) ||
+          (anchored && NAME_LOOSE.indexOf(ch) >= 0)) { v[0] += 1; v[10] += 1; }
+      else if (VOCAB[ch]) { item = VOCAB[ch].v; for (j = 0; j < v.length; j++) v[j] += item[j]; }
+      else v[9] += 0.35;
+    }
+    return v;
+  }
+
+  function vecNameScore(cand, s, i) {
+    var v = nameSignature(cand), u = unit(v), j;
+    var sim = cos(u, NAME_PROTO);
+    var e2 = dot(v, v) || 1;
+    var purity = (v[0] * v[0] + v[10] * v[10]) / e2;
+    var nnz = 0;
+    for (j = 0; j < v.length; j++) if (Math.abs(v[j]) > 0.05) nnz++;
+    var sparsity = 1 - nnz / v.length;
+    var ctx = contextNameEvidence(s, i, cand.length);
+    var known = VOCAB[cand];
+    if (known && !known.name) {
+      // 词表已赋予它语义（同学 / 老师 / 朋友），默认属于内容词而非专名。
+      // v15：但若整串以姓氏 / 复姓开头，且后一字是典型谓语起点（很 / 是 /
+      // 来 / 的 …），说明此处被当作人名主语。允许按「姓 + 名」结构向量
+      // 重算一次，再减去内容词先验惩罚，让上下文场有机会推翻词表先验。
+      var anch = !!(SURNAME_PY[cand.charAt(0)] || SURNAME2_PY[cand.substr(0, 2)]);
+      var nx = s.charAt(i + cand.length);
+      var predStart = /[很太非常真特别更最是的和与跟来去说做等找见给]/.test(nx);
+      /* 同形歧义消歧：只有后文出现「人」的线索（称谓、社交动词）才推翻
+         内容词先验。「白云在天上」「高山很高」是处所 / 纯形容词谓语，
+         仍按内容词处理；「白云是我的同学」「高山很喜欢书」才按人名转写。 */
+      var tail = s.slice(i + cand.length);
+      var humanCtx = /(同学|朋友|老师|医生|教授|经理|同事|邻居|师傅|先生|女士)/.test(tail) ||
+                     /[喜欢来去说做等找见给叫看喝茶唱歌忙]/.test(tail);
+      var locCtx = /^(在|上|里|下|中|旁边|附近|和|与|跟)/.test(tail);
+      if (anch && predStart && !locCtx && humanCtx && ctx >= 0.10) {
+        var sv = nameSignature(cand, true), su = unit(sv), eS = dot(sv, sv) || 1;
+        var sSim = cos(su, NAME_PROTO);
+        var sPur = (sv[0] * sv[0] + sv[10] * sv[10]) / eS;
+        var nnzS = 0;
+        for (j = 0; j < sv.length; j++) if (Math.abs(sv[j]) > 0.05) nnzS++;
+        var sSpa = 1 - nnzS / sv.length;
+        var sc2 = 0.40 * sSim + 0.25 * sPur + 0.15 * sSpa + 0.20 * ctx - 0.09;
+        return { score: sc2, sim: sSim, purity: sPur, sparsity: sSpa, ctx: ctx,
+                 reason: sc2 >= NAME_TH ? '锚点+谓语起点覆盖内容词先验' : '词表内容词先验占优' };
+      }
+      return { score: 0, sim: sim, purity: purity, sparsity: sparsity, ctx: ctx,
+               reason: '词表内容词，已有语义向量' };
+    }
+    var score = 0.40 * sim + 0.25 * purity + 0.15 * sparsity + 0.20 * ctx;
+    return { score: score, sim: sim, purity: purity, sparsity: sparsity, ctx: ctx,
+             reason: score >= NAME_TH ? '落入专名簇' : '向量证据不足' };
+  }
+
+  function pyWord(ch) {
+    var p = PY[ch] || (SURNAME_PY[ch] ? SURNAME_PY[ch].toLowerCase() : null);
+    return p ? p.charAt(0).toUpperCase() + p.slice(1) : null;
+  }
+
+  // 判定为专名后只做转写；无法转写的片段不认（宁缺勿滥）
+  function pinyinOf(cand) {
+    var L = cand.length, i, out = [], p, t;
+    if (NAME_GIVEN[cand]) return NAME_GIVEN[cand];
+    // 姓 / 复姓 + 称谓：Professor Xi / Teacher Wang
+    for (i = 2; i <= 3; i++) {
+      t = cand.substr(L - 2, 2);
+      if (L >= 3 && TITLE_EN[t] != null) {
+        var head = cand.substr(0, L - 2);
+        var ph = SURNAME2_PY[head] || (SURNAME_PY[head.charAt(0)] && head.length === 1 ? SURNAME_PY[head.charAt(0)] : null);
+        if (!ph) { ph = ''; for (var q = 0; q < head.length; q++) { var pc = pyWord(head.charAt(q)); if (!pc) return null; ph += (q ? ' ' : '') + pc; } }
+        return (TITLE_EN[t] ? TITLE_EN[t] + ' ' : '') + ph;
+      }
+      break;
+    }
+    if (SURNAME2_PY[cand.substr(0, 2)]) {
+      out.push(SURNAME2_PY[cand.substr(0, 2)]);
+      i = 2;
+    } else if (SURNAME_PY[cand.charAt(0)]) {
+      out.push(SURNAME_PY[cand.charAt(0)]); i = 1;
+    } else i = 0;
+    for (; i < L; i++) { p = pyWord(cand.charAt(i)); if (!p) return null; out.push(p); }
+    return out.length ? out.join(' ') : null;
+  }
+
+  // v14：4 字姓名（复姓 + 双名、单姓 + 三字名、少数民族长名）的边界保护。
+  // 末字若是常见功能 / 时间 / 程度字，说明这个 4 字片段已经吞进了谓语首字
+  // （「买买提明 + 天会来」），应回退到更短候选。
+  var NAME_TAIL_BLOCK = '明今昨天下周年月日很太真正会能在是的有来去说做等找见给和与跟把被让向对请叫喜欢忙书茶果水口头上活刚才最新';
+  // 「阚清子」「钟子期」的「子」是名字用字，不能因它在内容字黑名单里就否决
+  var NAME_CHAR_ALLOW = '子';
+  /* v15：长音译名 / 复姓长名的长度上限。4 字上限会把「阿依古丽娜」
+     「完颜阿骨打」截成两截，剩下的一半被当成普通名词进入语义检索。 */
+  var MAX_NAME_LEN = 6;
+  /* 音译名里允许出现、但被内容字黑名单拦下的字。只在「有姓氏 / 复姓 /
+     已知音译名前缀」的锚点下豁免，避免「我买书」「今天天气」被带偏。 */
+  var NAME_LOOSE = '才新乌高云山打骨长王官娃旦觉溥';
+
+  // 向量层扫描：字典层没命中的片段，交给词向量判断
+  function vecScan(s, i) {
+    var n = s.length, L, cand, q, anchor, allNameChar, ev, py, surAnchor, sur2, exempt;
+    var looseOK, translitLike, pre3, titleAnchor, nxT, funcHit, ch;
+    for (L = Math.min(MAX_NAME_LEN, n - i); L >= 2; L--) {
+      cand = s.substr(i, L);
+      if (!/^[\u4e00-\u9fa5]+$/.test(cand)) continue;
+      if (VOCAB[cand] && VOCAB[cand].name) return { len: L, en: VOCAB[cand].en };
+      // v15：所有长度都做尾字边界保护。末字落在功能 / 时间 / 程度字上，
+      // 说明这个候选已经把谓语首字吞进来了（「完颜阿骨打 + 很忙」）。
+      if (L >= 4 && NAME_TAIL_BLOCK.indexOf(cand.charAt(L - 1)) >= 0) {
+        nxT = s.charAt(i + L);
+        if (!(SURNAME2_PY[cand.substr(0, 2)] && /[很太真正是非常更最]/.test(nxT))) continue;
+      }
+      /* 三字候选末字若是时间字且与后一字构成时间词（李焱明 + 天会来），
+         说明吞进了「明天 / 今年 / 昨日」的首字，回退到更短候选。
+         「欧阳明 + 今天」的「明」是名字用字，不受影响。 */
+      if (L === 3 && /[明今昨]/.test(cand.charAt(2)) &&
+          /[天年月日周晚]/.test(s.charAt(i + L))) continue;
+      surAnchor = !!SURNAME_PY[cand.charAt(0)];
+      sur2 = !!SURNAME2_PY[cand.substr(0, 2)];
+      titleAnchor = L >= 3 && TITLE_EN[cand.substr(L - 2, 2)] != null;
+      exempt = sur2 || titleAnchor;
+      pre3 = NAME_GIVEN[cand.substr(0, 3)] || NAME_GIVEN[cand.substr(0, 4)];
+      // 长候选逐字可转写 → 视为音译名候选，即使没有汉姓锚点
+      translitLike = false;
+      if (L >= 4) {
+        translitLike = true;
+        for (q = 0; q < L; q++) if (!pyWord(cand.charAt(q))) { translitLike = false; break; }
+      }
+      looseOK = exempt || (L >= 4 && (surAnchor || sur2 || pre3 || translitLike)) ||
+                (surAnchor && L <= 3);
+      // 功能字不能进姓名：「邱泽和程」的「和」是连词，不是名的第三个字
+      if (!exempt) {
+        funcHit = false;
+        // 姓氏字本身可能在内容字黑名单里（高 / 白 / 文），作为锚点时应豁免
+        for (q = surAnchor ? 1 : 0; q < cand.length; q++) {
+          ch = cand.charAt(q);
+          if (NAME_CHAR_ALLOW.indexOf(ch) >= 0 && surAnchor && L >= 3) continue;
+          if (looseOK && NAME_LOOSE.indexOf(ch) >= 0) continue;
+          if (NAME_CHAR_EXCLUDE.indexOf(ch) >= 0) { funcHit = true; break; }
+        }
+        if (funcHit) continue;
+      }
+      anchor = !!(surAnchor || sur2 || titleAnchor || looseOK);
+      allNameChar = true;
+      for (q = 0; q < cand.length; q++) if (!NAME_CHAR[cand.charAt(q)]) { allNameChar = false; break; }
+      if (!anchor && !allNameChar) continue;
+      /* 同形歧义：恰好「姓 + 名用字」的两字串后接处所结构时，是内容词
+         （白云在天上），不是人名主语，不交给向量层。 */
+      if (L === 2 && surAnchor && NAME_LOOSE.indexOf(cand.charAt(1)) >= 0 &&
+          /^(在|上|里|下|中|旁边|附近)/.test(s.slice(i + L))) continue;
+      ev = vecNameScore(cand, s, i);
+      if (ev.score < (L >= 5 ? 0.80 : L === 4 ? 0.75 : NAME_TH)) continue;
+      py = pinyinOf(cand);
+      if (!py) continue;
+      return { len: L, en: py, ev: ev };
+    }
+    return null;
+  }
 
   // 运行期把识别到的专名写进词表（同名只写一次）
+  // 情态动词表：不能 / 会 / 能 / 想 参与句法判断
+  var MODAL = {
+    '能': 'can', '会': 'can', '可以': 'can', '应该': 'should', '必须': 'must',
+    '想': 'want to', '要': 'want to', '愿意': 'be willing to', '敢': 'dare to',
+    '不能': 'cannot', '不会': 'cannot', '不可以': 'cannot', '不想': 'do not want to',
+    '不要': 'do not want to', '不用': 'do not need to', '不必': 'do not need to',
+    '不应该': 'should not', '不必': 'do not need to'
+  };
+
+  // 称谓单独也能成词（「我伯伯」「张叔叔」）：写进词表，DP 才不会切碎
+  (function () {
+    var T2 = { '伯伯': 'uncle', '舅舅': 'uncle', '姑姑': 'aunt', '阿姨': 'aunt',
+      '叔叔': 'uncle', '爷爷': 'grandfather', '奶奶': 'grandmother', '外公': 'grandfather',
+      '外婆': 'grandmother', '婶婶': 'aunt', '姨夫': 'uncle', '姑父': 'uncle',
+      '伯父': 'uncle', '叔父': 'uncle', '嫂子': 'sister-in-law', '舅舅': 'uncle' };
+    for (var k in T2) {
+      if (VOCAB[k]) continue;
+      var v = new Array(DIMS.length), i;
+      for (i = 0; i < v.length; i++) v[i] = 0;
+      v[0] = 1; v[10] = 1;
+      VOCAB[k] = { en: T2[k], v: v };
+    }
+  })();
+
   function declareName(cn, en) {
-    if (!cn || VOCAB[cn]) return;
+    if (!cn || !en) return;
+    if (VOCAB[cn] && VOCAB[cn].name) return;
     var v = new Array(DIMS.length), i;
     for (i = 0; i < v.length; i++) v[i] = 0;
     v[0] = 1;    // 人
@@ -11959,10 +16574,43 @@ var VecMT = (function () {
     var n = s.length, i = 0, l, hit;
     while (i < n) {
       hit = 0;
+      // ①a 小张师傅 / 老王师傅：必须排在固定姓名之前，
+      //    否则「小张」会先被 ① 吃掉，「师傅」单独剩下
+      if (i + 4 <= n && NICK_XIAO[s.substr(i, 2)] != null) {
+        var t4 = s.substr(i + 2, 2);
+        if (TITLE_EN[t4] != null) {
+          declareName(s.substr(i, 4), (TITLE_EN[t4] ? TITLE_EN[t4] + ' ' : '') + NICK_XIAO[s.substr(i, 2)]);
+          hit = 4;
+        }
+      }
       // ① 固定姓名：先试 4 字（韩梅梅），再 3 字，再 2 字
-      for (l = Math.min(4, n - i); l >= 2; l--) {
+      if (!hit) for (l = Math.min(4, n - i); l >= 2; l--) {
         var cand = s.substr(i, l);
-        if (NAME_GIVEN[cand]) { declareName(cand, NAME_GIVEN[cand]); hit = l; break; }
+        if (NAME_GIVEN[cand]) {
+          /* v15：固定音译名（阿依古丽 / 买买提）后面还能再跟 1–2 个音节。
+             原来 ① 命中就锁死长度，长名剩下的字被当成普通名词进入检索。 */
+          var ext = 0, ex, ec, full, fp;
+          if (l >= 3) for (ex = 1; ex <= 2 && i + l + ex <= n; ex++) {
+            ec = s.charAt(i + l + ex - 1);
+            if (!pyWord(ec) || NAME_TAIL_BLOCK.indexOf(ec) >= 0) break;
+            ext = ex;
+          }
+          if (ext) {
+            full = s.substr(i, l + ext);
+            fp = pinyinOf(full);
+            if (fp) { declareName(full, fp); hit = l + ext; break; }
+          }
+          declareName(cand, NAME_GIVEN[cand]); hit = l; break;
+        }
+      }
+      // ②a 复姓 + 称谓：欧阳同学 / 司马老师 / 诸葛先生
+      if (!hit && i + 2 <= n && SURNAME2_PY[s.substr(i, 2)]) {
+        var sur2 = SURNAME2_PY[s.substr(i, 2)], t2b = s.substr(i + 2, 2);
+        if (TITLE_EN[t2b] != null) {
+          declareName(s.substr(i, 4), (TITLE_EN[t2b] ? TITLE_EN[t2b] + ' ' : '') + sur2);
+          hit = 4;
+        }
+        // 复姓后跟的是名字（欧阳明）时不再单独声明复姓，交给向量层取完整姓名
       }
       // ② 姓 + 称谓：王老师 / 李医生 / 张先生
       if (!hit && SURNAME_PY[s.charAt(i)] && i + 3 <= n) {
@@ -11972,6 +16620,11 @@ var VecMT = (function () {
           declareName(s.substr(i, 3), (TITLE_EN[t2] ? TITLE_EN[t2] + ' ' : '') + sur);
           hit = 3;
         }
+      }
+      // ③ 向量判别层：字典没覆盖的开放姓名，由词向量决定是否算专名
+      if (!hit) {
+        var vh = vecScan(s, i);
+        if (vh) { declareName(s.substr(i, vh.len), vh.en); hit = vh.len; }
       }
       i += (hit || 1);
     }
@@ -12160,8 +16813,12 @@ var VecMT = (function () {
     '为什么': 'why', '怎么': 'how', '怎么样': 'how', '多少': 'howmuch', '几': 'howmany',
     '哪个': 'which', '哪种': 'which', '几个': 'howmany'
   };
-  var PAST = { '昨天': 1, '去年': 1, '刚才': 1, '以前': 1, '上个月': 1, '上周': 1 };
-  var FUT = { '明天': 1, '明年': 1, '下周': 1, '下个月': 1, '以后': 1, '将来': 1 };
+  var PAST = { '昨天': 1, '去年': 1, '刚才': 1, '以前': 1, '上个月': 1, '上周': 1,
+               '前天': 1, '昨晚': 1, '那天': 1, '当时': 1, '曾经': 1, '刚刚': 1,
+               '昨夜': 1, '上周日': 1, '刚': 1, '方才': 1 };
+  var FUT = { '明天': 1, '明年': 1, '下周': 1, '下个月': 1, '以后': 1, '将来': 1,
+              '后天': 1, '待会': 1, '一会儿': 1, '马上': 1, '快要': 1, '就要': 1,
+              '下下周': 1, '下周一起': 1 };
 
   function features(tk) {
     var f = { neg: false, negWord: '', q: false, qw: '', qwEn: '', past: false, future: false,
@@ -12175,7 +16832,7 @@ var VecMT = (function () {
       if (FUT[t.w]) f.future = true;
       if (t.w === '很' || t.w === '非常' || t.w === '太' || t.w === '真' || t.w === '特别') f.emph = true;
       if (t.w === '在' || t.w === '正在') { /* 进行体只在动词前成立，下面用上下文判断 */ }
-      if (t.w === '了') f.perfect = true;
+      if (t.w === '了' || t.w === '过' || t.w === '已经' || t.w === '曾经' || t.w === '刚') f.perfect = true;
     });
     // “正在 / 在 + 动词” → 进行体
     for (var i = 1; i < tk.length; i++) {
@@ -12301,7 +16958,7 @@ var VecMT = (function () {
      \w），根本没有词边界，于是 "I don't like this" 会被当成肯定句再加一个
      do not，变成 "I don't do not like this"。 */
   function hasNeg(en) {
-    return /\bnot\b|n't\b|\bno\b|\bnever\b|\bnothing\b|\bnobody\b/i.test(String(en));
+    return /\bnot\b|\bn't\b|\bcannot\b|\bcan't\b|\bno\b|\bnever\b|\bnothing\b|\bnobody\b/i.test(String(en));
   }
 
   // 把肯定句改成否定
@@ -12349,6 +17006,8 @@ var VecMT = (function () {
   // 否定句 → 肯定
   function denegate(en) {
     var s = en;
+    // 词条自带否定（cannot understand / can't swim）：否定已经在句子里，别再动手
+    if (/\b(cannot|can't)\b/i.test(s)) return s;
     // don't / doesn't / didn't + 动词原形
     var m = /\b(do|does|did)\s+not\b|\b(don't|doesn't|didn't)\b/i.exec(s);
     if (m) {
@@ -12569,6 +17228,7 @@ var VecMT = (function () {
   var KIN_EN = {
     '妈妈': 'mother', '母亲': 'mother', '爸爸': 'father', '父亲': 'father',
     '哥哥': 'brother', '弟弟': 'brother', '姐姐': 'sister', '妹妹': 'sister',
+    '伯父': 'uncle', '叔父': 'uncle', '婶婶': 'aunt', '姑父': 'uncle', '姨夫': 'uncle',
     '爷爷': 'grandfather', '奶奶': 'grandmother', '外公': 'grandfather',
     '外婆': 'grandmother', '叔叔': 'uncle', '阿姨': 'aunt', '舅舅': 'uncle',
     '姑姑': 'aunt', '表哥': 'cousin', '表姐': 'cousin', '堂哥': 'cousin',
@@ -12592,7 +17252,7 @@ var VecMT = (function () {
     '妈妈': 1, '母亲': 1, '爸爸': 1, '父亲': 1, '哥哥': 1, '弟弟': 1, '姐姐': 1, '妹妹': 1,
     '爷爷': 1, '奶奶': 1, '外公': 1, '外婆': 1, '叔叔': 1, '阿姨': 1, '舅舅': 1, '姑姑': 1,
     '儿子': 1, '女儿': 1, '丈夫': 1, '妻子': 1, '朋友': 1, '家人': 1, '父母': 1, '男朋友': 1,
-    '女朋友': 1, '表哥': 1, '表姐': 1
+    '女朋友': 1, '表哥': 1, '表姐': 1, '伯父': 1, '叔父': 1, '婶婶': 1, '姑父': 1, '姨夫': 1
   };
 
   function beForSubj(subj, past) {
@@ -12620,6 +17280,12 @@ var VecMT = (function () {
     }
     if (DEMON[s]) {
       return { cn: s, en: DEMON[s], third: !/^(These|Those)$/.test(DEMON[s]), name: false };
+    }
+    // 专名直接跟亲属（小明妈妈 / 王阿姨的儿子）：英语按所有格处理
+    var mc = /^([\u4e00-\u9fa5]{2,4})(表哥|表姐|妈妈|爸爸|哥哥|姐姐|弟弟|妹妹|阿姨|叔叔|爷爷|奶奶|儿子|女儿)$/.exec(s);
+    if (mc && VOCAB[mc[1]] && VOCAB[mc[1]].name) {
+      return { cn: s, en: VOCAB[mc[1]].en + "'s " + (KIN_EN[mc[2]] || mc[2]),
+               third: true, name: true };
     }
     // 人名 + 的 + 亲属（小明的妈妈 → Xiaoming's mother）
     var mn = /^([\u4e00-\u9fa5]{2,4})的(.+)$/.exec(s);
@@ -12720,6 +17386,14 @@ var VecMT = (function () {
     if (sp.subj.toLowerCase() === String(cand.en).toLowerCase()) return en;
     // This / That 只是限定词（「这个咖啡」不是「这个」），不能顶掉整段主语
     if (/^(This|That|These|Those)$/i.test(cand.en)) return en;
+    // 疑问句的英文主语对得上但代词不一致（他→她）：按 SUBJ_WORDS 换
+    if (cand && SUBJ_WORDS[cand.cn] && /^(Who|Why|When|Where|What|How)\b/.test(en)) {
+      var wantQ = SUBJ_WORDS[cand.cn][0];
+      var mq = /\b(am|is|are|was|were|do|does|did|have|has|had|can|will|would|should|must|may)\s+(I|you|he|she|it|we|they)\b/i.exec(en);
+      if (mq && mq[2].toLowerCase() !== wantQ.toLowerCase() && !/^I$/.test(wantQ)) {
+        return en.slice(0, mq.index) + mq[1] + ' ' + wantQ.toLowerCase() + en.slice(mq.index + mq[0].length);
+      }
+    }
     if (!SUBJ_OK.test(sp.subj) && !(cand.name && /^[A-Z][a-z]+$/.test(sp.subj))) return en;
 
     var rest = sp.rest, w0 = rest.split(/\s+/)[0] || '', lw = w0.toLowerCase();
@@ -12777,12 +17451,26 @@ var VecMT = (function () {
     '哪个': 'Which', '哪种': 'Which'
   };
 
+  // 国外 / 海外 / 境内 这类「方位名词」，不加冠词
+  var ABROAD_N = { abroad: 1, overseas: 1, downtown: 1, upstairs: 1, downstairs: 1 };
+  function placePrep2(en) {
+    if (ABROAD_N[en]) return en;
+    return placePrep(en);
+  }
+
+  // 前半句是否已经「做完」（洗完 / 吃完 / 写完 / …完）：决定连动句用过去时
+  function hasPrevPart(x) {
+    return /完|好|罢/.test(x) || /了/.test(x);
+  }
+
   // 城市 / 国家名前不加冠词，介词用 in
   var PROPER_PLACE = { Beijing: 1, Shanghai: 1, Guangzhou: 1, Shenzhen: 1, Hangzhou: 1,
     Nanjing: 1, Chengdu: 1, Wuhan: 1, Xian: 1, Tianjin: 1, Chongqing: 1, 'Hong Kong': 1,
     China: 1, America: 1, England: 1, France: 1, Japan: 1, Germany: 1, Korea: 1,
     Russia: 1, Canada: 1, Australia: 1, London: 1, Paris: 1, 'New York': 1, Tokyo: 1 };
   function placePrep(en) {
+    // 「在家 / 在学校」的词条英文本身就带介词，别再叠一层
+    if (/^(at|in|on)\s/i.test(en)) return en;
     if (PROPER_PLACE[en]) return 'in ' + en;
     // home / school / work 这类活动场所不加冠词
     if (/^(home|school|church|bed|work|class|uni\w*)$/i.test(en)) return 'at ' + en;
@@ -12858,7 +17546,12 @@ var VecMT = (function () {
   }
 
   // 尝试把整句按骨架生成英文；返回 null 表示没命中
+  var _SKEL_DEBUG = {};
   function skeleton(s, tk, ft) {
+    try { var r0 = _skeleton(s, tk, ft); _SKEL_DEBUG[s] = r0 || '(null)'; return r0; }
+    catch (e) { _SKEL_DEBUG[s] = 'ERR ' + e.message + ' @ ' + (e.stack || '').split('\n')[1]; return null; }
+  }
+  function _skeleton(s, tk, ft) {
     var ws = [];
     tk.forEach(function (t) { if (!FUNC[t.w] || t.w === '在' || t.w === '给') ws.push(t.w); });
     var raw = s.replace(/[\s，。！？、,.!?；;：:""''""''（）()]/g, '');
@@ -13015,6 +17708,20 @@ var VecMT = (function () {
       }
     }
 
+    /* 0.75) 别 + 单字动词/形容词（别担心 / 别急 / 别哭） */
+    if ((m = /^(别|不要)([\u4e00-\u9fa5]{1,3})$/.exec(raw))) {
+      var ndE = VOCAB[m[2]] ? VOCAB[m[2]].en : '';
+      if (ndE) {
+        var nd0 = baseForm(ndE.split(' ')[0]);
+        if (VERBS[nd0]) return "Don't " + ndE + '.';
+        // 形容词（担心 → worried 这类）：Don't be …
+        var adjE = ADJ_EN[ndE] || (/anxious|angry|sad|afraid|worried|nervous|shy|lazy|careless|stupid|silly|rude|noisy|late|slow|upset|proud|greedy/.test(ndE) ? ndE : '');
+        if (adjE) return "Don't be " + adjE + '.';
+        // 剩下的（afraid / glad 这种词表里是形容词、但不在上表）也按形容词处理
+        if (!INTRANS[nd0]) return "Don't be " + ndE + '.';
+      }
+    }
+
     /* 0.8) 请 + 动词（请坐下 / 请开门） */
     if ((m = /^请([\u4e00-\u9fa5]{1,6})$/.exec(raw))) {
       var pvE = VOCAB[m[1]] ? VOCAB[m[1]].en : '';
@@ -13155,7 +17862,7 @@ var VecMT = (function () {
       var v6 = VOCAB[m[3]] && VOCAB[m[3]].en;
       if (subj6 && pl6 && v6 && VERBS[baseForm(v6.split(' ')[0])]) {
         return subj6.en + ' ' + tenseOf(v6.split(' ')[0], subj6.en, ft) + v6.slice(v6.split(' ')[0].length) +
-          ' ' + placePrep(pl6) + '.';
+          ' ' + placePrep2(pl6) + '.';
       }
     }
 
@@ -13168,7 +17875,7 @@ var VecMT = (function () {
         for (var l65 = Math.min(5, tail65.length - 1); l65 >= 2; l65--) {
           var ph65 = tail65.substr(0, l65), rest65 = tail65.slice(l65);
           var prepPh = VOCAB[ph65] ? VOCAB[ph65].en : '';
-          if (!prepPh && VOCAB[ph65.slice(1)]) prepPh = placePrep(VOCAB[ph65.slice(1)].en);
+          if (!prepPh && VOCAB[ph65.slice(1)]) prepPh = placePrep2(VOCAB[ph65.slice(1)].en);
           var vE = rest65 && VOCAB[rest65] ? VOCAB[rest65].en : '';
           if (!prepPh || !vE) continue;
           var vs6 = vE.split(' ')[0];
@@ -13209,13 +17916,23 @@ var VecMT = (function () {
     })();
     if (out55) return out55;
 
-    /* 6.6) 主语 + 正在 + 动词（他正在睡觉） */
-    if ((m = /^(.+?)(正在|在)([\u4e00-\u9fa5]{2,4})$/.exec(raw))) {
+    /* 6.6) 主语 + 正在 + 动词（他正在睡觉）
+           末尾若是人称代词，按宾格处理：我在等他 → I am waiting for him */
+    if ((m = /^(.+?)(正在|在)(.+)$/.exec(raw))) {
+      var obP6 = '';
+      var vp6 = m[3];
+      var pc6 = /^(.*?)(他|她|我|你|他们|她们|我们|你们)$/.exec(vp6);
+      if (pc6 && pc6[1] && VOCAB[pc6[1]]) { vp6 = pc6[1]; obP6 = OBJ_CN[pc6[2]] || pc6[2]; }
       var subjP = coreSubject([m[1]]);
-      var vP = VOCAB[m[3]] && VOCAB[m[3]].en;
+      var vP = VOCAB[vp6] && VOCAB[vp6].en;
       var bP = vP ? baseForm(vP.split(' ')[0]) : '';
       // 「在学校」的 school 是名词，不能变成 is schooling；必须是实义动词
       if (subjP && vP && VERBS[bP]) {
+        if (obP6) {
+          // wait for / look at / listen to：不及物动词要补介词
+          var pr6 = /^wait$/.test(bP) ? ' for ' : (/^look$/.test(bP) ? ' at ' : ' ');
+          return subjP.en + ' ' + beOf(subjP.en, ft) + ' ' + ingOf(bP) + pr6 + obP6 + '.';
+        }
         return subjP.en + ' ' + beOf(subjP.en, ft) + ' ' + ingOf(bP) +
           vP.slice(vP.split(' ')[0].length) + '.';
       }
@@ -13234,14 +17951,42 @@ var VecMT = (function () {
       }
     }
 
+    /* 6.91) 人物主语 + 在 + 动词 + 人（我在等他 / 王秘书在等客户）
+           代词作宾语要用宾格 him / her / them，不能照抄主格。 */
+    if ((m = /^(.+?)(?:正在|在)([\u4e00-\u9fa5]{1,3})(他|她|我|你|他们|她们|我们|你们)$/.exec(raw))) {
+      var ps691 = parseSubjCn(m[1]);
+      var v691 = VOCAB[m[2]] && VOCAB[m[2]].en;
+      var b691 = v691 ? baseForm(v691.split(' ')[0]) : '';
+      if (ps691 && b691 && VERBS[b691]) {
+        return cap(ps691.en) + ' ' + beForSubj(ps691.en, !!ft.past) + ' '
+             + ingOf(b691) + ' ' + (OBJ_CN[m[3]] || 'him') + '.';
+      }
+    }
+
+    /* 6.9) 人物主语 + 在 + 单字动词（王秘书在等 / 他在看）
+           单字动词同时也是名词（等 = etc），规则 7 会把它当场所，
+           所以必须先在这里拦住：主语是人 → 在 + 动词 = 正在做。 */
+    if ((m = /^(.+?)在([\u4e00-\u9fa5])$/.exec(raw))) {
+      var ps69 = parseSubjCn(m[1]);
+      var v69 = VOCAB[m[2]] && VOCAB[m[2]].en;
+      var b69 = v69 ? baseForm(v69.split(' ')[0]) : '';
+      if (ps69 && ps69.third && b69 && VERBS[b69]) {
+        return cap(ps69.en) + ' ' + beForSubj(ps69.en, !!ft.past) + ' ' + ingOf(b69) + '.';
+      }
+    }
+
     /* 7) 主语 + 在 + 场所（他在家 / 我在医院 / 小明在学校） */
     if ((m = /^(.+?)在(.+)$/.exec(raw)) && VOCAB[m[2]]) {
       var subj7 = coreSubject([m[1]]);
       var pl7 = VOCAB[m[2]].en;
       if (subj7 && pl7) {
-        // school / home / work 这类「活动场所」不加冠词；城市名用 in
+        // 「在家 / 在学校」的英文本身就带介词（at home / at school），直接用
+        if (/^(at|in|on)\s/i.test(pl7)) return subj7.en + ' ' + beOf(subj7.en, ft) + ' ' + pl7 + '.';
+        // 城市 / 国家名用 in，不加冠词
         if (PROPER_PLACE[pl7]) return subj7.en + ' ' + beOf(subj7.en, ft) + ' in ' + pl7 + '.';
-        var pa7 = /^(home|school|church|bed|work|class)$/i.test(pl7) ? '' : 'the ';
+        if (ABROAD_N[pl7]) return subj7.en + ' ' + beOf(subj7.en, ft) + ' ' + pl7 + '.';
+        // home / school 这类活动场所用固定搭配（at home / at school），不加冠词
+        var pa7 = /^(home|school|church|bed|work|class|university|college)$/i.test(pl7) ? '' : 'the ';
         return subj7.en + ' ' + beOf(subj7.en, ft) + ' at ' + pa7 + pl7 + '.';
       }
     }
@@ -13446,6 +18191,126 @@ var VecMT = (function () {
       if (ps86) return cap(ps86.en) + ' ' + beForSubj(ps86.en, !!ft.past) + ' out of power.';
     }
 
+    /* 8.64) 主语 + 别 + 单字动词（你别哭 / 你别走） */
+    if ((m = /^(.+?)(别|不要)([\u4e00-\u9fa5])$/.exec(raw))) {
+      var subj864 = coreSubject([m[1]]);
+      var v864 = VOCAB[m[3]] && VOCAB[m[3]].en;
+      if (subj864 && v864) return "Don't " + v864 + '.';
+    }
+
+    /* 8.65) 主语 + 别/不要 + 动词（你别哭 / 你不要走） */
+    if ((m = /^(.+?)(别|不要)([\u4e00-\u9fa5]{2,4})$/.exec(raw)) && m[1].length >= 1) {
+      var subj86 = coreSubject([m[1]]);
+      var v86 = VOCAB[m[3]] && VOCAB[m[3]].en;
+      if (subj86 && v86 && VERBS[baseForm(v86.split(' ')[0])]) {
+        return "Don't " + v86 + '.';
+      }
+    }
+
+    /* 8.66) 人物主语 + 在 + 单字动词（王秘书在等 / 学生在看）
+           单字动词单独成词时信息量太低，句库常把它当助词；
+           这里按「主语是人的时候，在+动词 = 正在做」直接补成 be + V-ing。 */
+    if ((m = /^(.+?)在([\u4e00-\u9fa5])$/.exec(raw))) {
+      var ps866 = parseSubjCn(m[1]);
+      var v866 = VOCAB[m[2]] && VOCAB[m[2]].en;
+      if (ps866 && ps866.third && v866 && VERBS[baseForm(v866.split(' ')[0])]) {
+        var b866 = baseForm(v866.split(' ')[0]);
+        var ing866 = (/e$/.test(b866) ? b866.slice(0, -1) : b866) + 'ing';
+        return cap(ps866.en) + ' ' + beForSubj(ps866.en, !!ft.past) + ' ' + ing866;
+      }
+    }
+
+    /* 8.05) 主语 + 一串动词（他起床洗脸刷牙 / 我们开会讨论问题）
+            中文连动不带连接词，英文用逗号 + and 串起来：
+            逐个查词表，只要全部是实义动词就拼成 V1, V2 and V3。 */
+    var out805 = (function () {
+      var subj805 = null, rest805 = '';
+      var subjList805 = ['我们', '你们', '他们', '她们', '我', '你', '他', '她'];
+      for (var q = 0; q < subjList805.length; q++) {
+        if (raw.indexOf(subjList805[q]) === 0) { subj805 = subjList805[q]; rest805 = raw.slice(subjList805[q].length); break; }
+      }
+      if (!subj805) {
+        var nm805 = /^([\u4e00-\u9fa5]{2,3})(?=[\u4e00-\u9fa5]{2,})/.exec(raw);
+        if (nm805 && VOCAB[nm805[1]] && VOCAB[nm805[1]].name) { subj805 = nm805[1]; rest805 = raw.slice(nm805[1].length); }
+      }
+      if (!subj805 || rest805.length < 4) return null;
+      // 从长到短贪心切开，每段都必须是词表里的实义动词
+      var acts805 = [], p = 0;
+      function isV805(seg) {
+        var ev = VOCAB[seg] && VOCAB[seg].en;
+        if (!ev) return false;
+        var b = String(ev).split(' ')[0].toLowerCase();
+        return !!(VERBSET[b] || VERBS[baseForm(b)]);
+      }
+      // 动态规划切分：主体必须是动词，末尾允许一个名词宾语
+      // （「开会 | 讨论 | 问题」优于「开会 | 讨论 | 问 | 题」这种碎片）
+      var rest = rest805, N = rest.length;
+      var best805 = null;
+      (function walk(pos, acc) {
+        if (best805 && acc.length >= best805.length) return;   // 已有更短方案
+        if (pos >= N) {
+          if (!best805 || acc.length < best805.length) best805 = acc.slice();
+          return;
+        }
+        for (var L = Math.min(4, N - pos); L >= 1; L--) {
+          var seg = rest.substr(pos, L);
+          if (isV805(seg)) { acc.push({ w: seg, obj: '' }); walk(pos + L, acc); acc.pop(); }
+        }
+        // 末尾收一个名词宾语：只剩这一段且前面有动词
+        var tail = rest.substr(pos);
+        if (acc.length && !isV805(tail) && VOCAB[tail] && isNounObj(tail)) {
+          acc[acc.length - 1] = { w: acc[acc.length - 1].w, obj: tail };
+          if (!best805 || acc.length < best805.length) best805 = acc.slice();
+        }
+      })(0, []);
+      if (!best805 || best805.length < 2) return null;
+      var subjE805 = (SUBJ_WORDS[subj805] ? SUBJ_WORDS[subj805][0] : VOCAB[subj805].en);
+      var eps805 = best805.map(function (a) {
+        var cn = a.w;
+        var ev = VOCAB[cn].en, eb = baseForm(ev.split(' ')[0]);
+        var past = ft.past || hadLe;
+        var f = past ? ((IRREG[eb] && IRREG[eb][1]) || eb + 'ed') : tenseOf(ev.split(' ')[0], subjE805, ft);
+        var tailEn = a.obj ? ' ' + nounPhraseEn(a.obj) : '';
+        return f + ev.slice(ev.split(' ')[0].length) + tailEn;
+      });
+      var last805 = eps805.pop();
+      return cap(subjE805) + ' ' + eps805.join(', ') + (eps805.length ? ', and ' : ' ') + last805 + '.';
+    })();
+    if (out805) return out805;
+
+    /* 8.1) 主语 + 动词短语 + 就 + 动词短语（他吃完饭就走了）
+           中文靠「就」连接两个动作，英文用 and then。 */
+    if ((m = /^(.+?)就(.+)$/.exec(raw)) && !/^(我|你|他|她)$/.test(m[1]) && !/[？?]$/.test(raw)) {
+      var subj81 = coreSubject([m[1].replace(/[\u4e00-\u9fa5]{1,3}$/, '')]);
+      var mid81 = m[1].slice(subj81 ? subj81.cn.length : 0).replace(/了$/, '');
+      var vp81 = VOCAB[mid81] && VOCAB[mid81].en;
+      var rest81 = m[2].replace(/了$/, '');
+      var vp81b = VOCAB[rest81] && VOCAB[rest81].en;
+      if (subj81 && vp81 && vp81b && VERBS[baseForm(vp81.split(' ')[0])] && VERBS[baseForm(vp81b.split(' ')[0])]) {
+        var prev81 = hasPrevPart(m[1]);
+        var pr81 = (ft.past || hadLe || prev81) ? ' past' : '';
+        var t81 = function (v) {
+          var b = baseForm(v.split(' ')[0]);
+          var f = pr81 ? ((IRREG[b] && IRREG[b][1]) || b + 'ed') : (isThird(subj81.en) ? ((IRREG[b] && IRREG[b][0]) || b + 's') : b);
+          return f + v.slice(v.split(' ')[0].length);
+        };
+        var s81 = subj81.en.charAt(0).toUpperCase() + subj81.en.slice(1);
+        return s81 + ' ' + t81(vp81) + ', and then ' + t81(vp81b) + '.';
+      }
+    }
+
+    /* 8.7) 主语 + 别/不 + 形容词（你别着急 / 他不高兴） */
+    if ((m = /^(.+?)(别|不要|不)([\u4e00-\u9fa5]{2,4})$/.exec(raw))) {
+      var subjA8 = coreSubject([m[1]]);
+      var ad8 = ADJ_EN[m[3]] || (VOCAB[m[3]] && VOCAB[m[3]].en && /anxious|angry|sad|happy|afraid|tired|hungry|busy|worried|nervous|shy|proud|lazy|brave|silly|stupid|careless|serious|quiet|noisy|polite|rude|kind|friendly|honest|patient|careful|curious|calm|gentle|strict/.test(VOCAB[m[3]].en) ? VOCAB[m[3]].en : '');
+      if (subjA8 && ad8) {
+        var neg8 = m[2] === '别' || m[2] === '不要';
+        var be8 = /^I$/.test(subjA8.en) ? 'am' : (isThird(subjA8.en) ? 'is' : 'are');
+        if (neg8) return "Don't be " + ad8 + '.';
+        return subjA8.en + ' ' + be8 + ' not ' + ad8 + '.';
+      }
+    }
+
     /* 9) 主语 + 否定 + 动词短语（我不喜欢咖啡 / 他没去北京） */
     if ((m = /^(.+?)(不|没|没有|未|别|不要)([\u4e00-\u9fa5]{1,4})$/.exec(raw))) {
       var subj9 = coreSubject([m[1]]);
@@ -13613,12 +18478,26 @@ var VecMT = (function () {
               supermarket: 1, zoo: 1, gym: 1, mountain: 1, river: 1, city: 1, village: 1,
               countryside: 1, town: 1, shop: 1, office: 1, factory: 1, farm: 1, hotel: 1,
               bookstore: 1, theatre: 1, theater: 1, college: 1, university: 1, square: 1,
-              garden: 1, kitchen: 1, classroom: 1, dormitory: 1 };
+              garden: 1, kitchen: 1, classroom: 1, dormitory: 1, company: 1,
+              venue: 1, club: 1, building: 1, hall: 1 };
             var GO_VERB = /^(go|comes?|came|walk|walked|arrive|arrived|drive|drove|fly|flew|move|moved|return|returned|run|ran)$/;
             // 用宾语的原形判断，此时 obEn 可能已经是「a seaside」了
             var bareOb = objA && VOCAB[objA] ? VOCAB[objA].en : '';
-            if (bareOb && PLACE_EN[bareOb] && (GO_VERB.test(v0) || /\bgo\b/.test(vA))) {
+            // 去 + 城市/国家：to Beijing（不加冠词，也不用 the）
+            if (bareOb && PROPER_PLACE[bareOb] && /^(go|goes|went|come|comes|came|fly|flies|flew|move|moves|moved|return|returns|returned|arrive|arrives|arrived)$/.test(v0.toLowerCase())) {
+              obEn = 'to ' + bareOb;
+            }
+            else if (bareOb && PLACE_EN[bareOb] && (GO_VERB.test(v0) || /\bgo\b/.test(vA))) {
               obEn = 'to the ' + bareOb;
+            }
+            // 来 / 去 / 到 + 场所：必须带 to the（comes the company → comes to the company）
+            else if (bareOb && PLACE_EN[bareOb] &&
+                     /^(come|comes|came|go|goes|went|arrive|arrives|arrived|return|returns|returned|drive|drives|drove|walk|walks|walked|move|moves|moved|fly|flies|flew|run|runs|ran)$/.test(v0.toLowerCase())) {
+              obEn = 'to the ' + bareOb;
+            }
+            // 其他不及物动词 + 场所：只说 at the（works the hospital → works at the hospital）
+            else if (bareOb && PLACE_EN[bareOb] && INTRANS[baseForm(v0.toLowerCase())]) {
+              obEn = 'at the ' + bareOb;
             }
           }
           var out;
@@ -13636,7 +18515,10 @@ var VecMT = (function () {
           } else {
             var useFT = ft;
             if (perf10) { useFT = { past: true }; }   // 「了」+ 数量词/过去时间 → 一般过去时
-            out = subjA.en + ' ' + tenseOf(v0, subjA.en, useFT);
+            // 复合主语（小明妈妈 / 王老师）的三单由 third 决定：
+            // "Xiaoming's mother" 结尾是 r，按英文尾巴判断会漏掉 -s
+            var ts = (subjA.third === true) ? 'He' : subjA.en;
+            out = subjA.en + ' ' + tenseOf(v0, ts, useFT);
             out += vA.slice(v0.length);
           }
           if (obEn) out += ' ' + obEn;
@@ -13654,7 +18536,7 @@ var VecMT = (function () {
   var POSSN2 = null;
 
   function timeTail(raw, ft) {
-    if (/今天/.test(raw)) return '';
+    if (/今天/.test(raw)) return ' today';
     if (/明天/.test(raw)) return ' tomorrow';
     if (/昨天/.test(raw)) return ' yesterday';
     if (/每天/.test(raw)) return ' every day';
@@ -13771,6 +18653,11 @@ var VecMT = (function () {
     tasty: 1, healthy: 1, sick: 1, ill: 1, tired: 1, hungry: 1, thirsty: 1,
     angry: 1, glad: 1, proud: 1, funny: 1, serious: 1, careful: 1, lazy: 1,
     honest: 1, kind: 1, brave: 1, shy: 1, quiet: 1, lucky: 1, safe: 1,
+    gentle: 1, pleasant: 1,
+    kindly: 1, amiable: 1, loving: 1, silent: 1, simple: 1,
+    earnest: 1, steady: 1, clever: 1, hearty: 1, bold: 1, frank: 1,
+    honest: 1, agile: 1, calm: 1, resourceful: 1, headstrong: 1,
+    irritable: 1, caustic: 1, thrifty: 1, extravagant: 1, filial: 1, sensible: 1,
     dangerous: 1, famous: 1, popular: 1, modern: 1, traditional: 1, natural: 1 };
   var FOOD_PL2 = { banana: 1, apple: 1, dumpling: 1, egg: 1, cake: 1, cookie: 1, noodle: 1,
     orange: 1, pear: 1, grape: 1, tomato: 1, potato: 1, sandwich: 1, hamburger: 1, candy: 1,
@@ -13806,9 +18693,118 @@ var VecMT = (function () {
 
 
   // 输出统一清理：重复词、首字母大写、多余空格
+  /* v11：译文里把被骨架压掉的专名补回来。
+     专名经向量层声明后，VOCAB[w].en 即其音译；骨架有时只取第一个词
+     （The lin ...），宾语位置的专名则可能整个丢失。这里做保守回填。 */
+  function restoreNames(en, tk, s) {
+    if (!en) return en;
+    var names = [], i, t, it;
+    for (i = 0; i < tk.length; i++) {
+      t = tk[i]; it = VOCAB[t.w];
+      if (it && it.name && it.en) names.push({ cn: t.w, en: it.en });
+    }
+    if (!names.length) return en;
+    /* v15：检索近邻常把 "The + 音译人名" 交出来（The Mo Qi Yong can come…）。
+       专名不是普通名词短语，不该带定冠词。 */
+    var escP = function (x) { return x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); };
+    for (i = 0; i < names.length; i++) {
+      var fp0 = String(names[i].en).split(' ')[0];
+      if (new RegExp('^The\\s+' + escP(fp0) + '\\b', 'i').test(en)) {
+        en = en.replace(/^The\s+/i, ''); break;
+      }
+    }
+    var own = {}, j;
+    for (j = 0; j < names.length; j++) own[names[j].en.toLowerCase()] = 1;
+    // 检索记忆可能带着别人的人名（我明天去见闫妮 → I will meet Yan Ni tomorrow.），
+    // 本句没有这个名字时先清掉，避免译文里冒出一个并不存在的人
+    for (var k in VOCAB) {
+      var it2 = VOCAB[k];
+      if (!it2.name || !it2.en || own[it2.en.toLowerCase()]) continue;
+      // 单词音译（Lin / Xiaoming）可能是本句多音译串的一部分，
+      // 参与清除会把 "Lin Yan's" 里的 Lin 挖出来，破坏所有格
+      if (it2.en.indexOf(' ') < 0) continue;
+      // 本句专名可能以该音译开头（Yi Yang / Yi Yang Yu Hua），参与清除会在专名内部重复替换
+      var isPrefix = false;
+      for (var z2 = 0; z2 < names.length; z2++) {
+        if (names[z2].en.toLowerCase().indexOf(it2.en.toLowerCase() + ' ') === 0) { isPrefix = true; break; }
+      }
+      if (isPrefix) continue;
+      var r2 = new RegExp('\\b' + it2.en.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i');
+      if (r2.test(en)) en = en.replace(r2, names[0].en);
+    }
+    // 句库记忆里的音译人名是普通英文串，VOCAB 未必登记过：
+    // 与本句专名不符的两词以上大写串一律清掉
+    var ownStr = names.map(function (x) { return x.en; });
+    en = en.replace(/\b([A-Z][a-z]+(?:\s+[A-Z][a-z]+)+)\b/g, function (mm) {
+      for (var z = 0; z < ownStr.length; z++) if (ownStr[z].toLowerCase() === mm.toLowerCase()) return mm;
+      // v15：长音译名的尾部音节（Wanyan A Gu Da 里的 Gu Da）也是两词大写串，
+      // 不能被当成句库近邻人名清掉，否则回填时会留下一个孤立的音节
+      for (var z3 = 0; z3 < ownStr.length; z3++) {
+        if ((' ' + ownStr[z3].toLowerCase() + ' ').indexOf(' ' + mm.toLowerCase() + ' ') >= 0) return mm;
+      }
+      if (/^(The|This|That|Please|Thank|I|We|You|My|His|Her|What|Where|When|Why|How|Is|Are|Was|Were|Do|Does|Did|Will|Can|Could|Would|Should|Let|No|Yes|Mr|Mrs|Ms|Dr)\b/.test(mm)) return mm;
+      return '';
+    }).replace(/\s+/g, ' ').replace(/\s+([,.?!])/g, '$1').trim();
+    var low = ' ' + String(en).toLowerCase() + ' ';
+    for (i = 0; i < names.length; i++) {
+      var e = names[i].en, parts = String(e).split(' '), first = parts[0].toLowerCase();
+      // 用带词边界的正则判断完整出现：'Yan Ni.' 末尾有标点，不能靠空格包围比较
+      var fullRe = new RegExp('\\b' + e.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i');
+      if (fullRe.test(en)) continue;
+      var re = new RegExp('\\b' + first.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b', 'i');
+      if (re.test(en) && parts.length > 1) {
+        en = en.replace(re, e);
+        low = ' ' + en.toLowerCase() + ' ';
+        continue;
+      }
+      var idx = String(s).indexOf(names[i].cn);
+      var prev = idx > 0 ? String(s).charAt(idx - 1) : '';
+      if (/[给见等找请和跟把向对被叫]/.test(prev)) {
+        var rep = en.replace(/\b(a friend|him|her|them|this book|the book|it)\b/i, e);
+        if (rep !== en) en = rep;
+        else en = en.replace(/([.!?])\s*$/, ' ' + e + '$1');
+      } else {
+        en = en.replace(/^([A-Za-z']+)(?=\s)/, e);
+      }
+      low = ' ' + en.toLowerCase() + ' ';
+    }
+    // 骨架偶尔把复姓拼音写成小写（murong Xue），按登记的音译归一大小写
+    var esc = function (x) { return x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); };
+    for (var k3 in VOCAB) {
+      var it3 = VOCAB[k3];
+      if (!it3.name || !it3.en) continue;
+      var strictRe = new RegExp('\\b' + esc(it3.en) + '\\b');
+      var looseRe = new RegExp('\\b' + esc(it3.en) + '\\b', 'i');
+      if (!strictRe.test(en) && looseRe.test(en)) en = en.replace(looseRe, it3.en);
+    }
+    /* v15：长专名主语 + 形容词谓语时，检索近邻骨架偶尔漏掉系动词
+       （Yi Yang Yu Hua very busy today.）。必须放在人名回填之后，
+       否则检查的还是近邻名字（Yan Ni …），定位不到本句主语。 */
+    if (!/\b(is|am|are|was|were|be|been|has|have|had|will|can|could|would|should|do|does|did)\b/i.test(en)) {
+      for (i = 0; i < names.length; i++) {
+        var nmx = new RegExp('^' + escP(names[i].en) + '\\s+([A-Za-z]+)', 'i').exec(en);
+        if (!nmx) continue;
+        var w2 = nmx[1].toLowerCase();
+        if (ADJ_EN[w2] || /^(very|too|so|quite|really|extremely|rather|pretty)$/.test(w2)) {
+          en = en.replace(new RegExp('^(' + escP(names[i].en) + '\\s+)', 'i'), '$1is ');
+          break;
+        }
+      }
+    }
+    return en.replace(/\s+/g, ' ').trim();
+  }
+
   function tidy(en) {
     if (!en) return en;
-    en = String(en).replace(/\b(\w+)(\s+\1)+\b/gi, '$1');
+    // v14：叠音名（欧阳娜娜 / 赫连勃勃）里的重复音节是合法音译，不能压成单音节
+    en = String(en).replace(/\b(\w+)(\s+\1)+\b/gi, function (mm, w) {
+      var dup = new RegExp('\\b' + w + '\\s+' + w + '\\b', 'i');
+      for (var kk in VOCAB) {
+        var ii = VOCAB[kk];
+        if (ii && ii.name && ii.en && dup.test(ii.en)) return mm;
+      }
+      return w;
+    });
     en = en.replace(/\bthis\s+this\s+weekend\b/gi, 'this weekend');
     en = en.replace(/\s+/g, ' ').replace(/\s+([.,?!])/g, '$1').trim();
     // ---- 冠词与介词的通用修补（模板拼接时最容易漏的几处）----
@@ -13818,6 +18814,17 @@ var VecMT = (function () {
     en = en.replace(/\ba\s+(?=(?:hour|honest|honor|apple|egg|orange|umbrella|idea|island|old|only|open|easy|early|evening|afternoon|answer|animal|apple|artist|actor|engineer|item|office|order)\b)/gi, 'an ');
     // at the in the park → in the park（介词短语被拼了两遍）
     en = en.replace(/\b(at|in|on|to)\s+(the\s+)?(in|on|at)\s+(the\s+)?/gi, '$3 $4');
+    // ---- 固定搭配：home / school 这类活动场所不加冠词 ----
+    // at the home → at home；want to go the school → want to go to school
+    en = en.replace(/\bat the (home|school|church|bed|work|class)\b/gi, function (a, n) { return 'at ' + n; });
+    en = en.replace(/\b(go|goes|went|going|get|gets|got)\s+the\s+(home|school|church|bed|work|class|park|library|hospital|station|airport|bank|cinema|restaurant|supermarket|zoo|gym|office|factory|farm|hotel|college|university|garden|kitchen|classroom|museum|market|beach|countryside|company)\b/gi,
+      function (a, v, n) { return v + ' to the ' + n; });
+    en = en.replace(/\b(go|goes|went|going)\s+(home|school|church|bed|work|class|park|library|hospital|station|airport|bank|cinema|restaurant|supermarket|zoo|gym|office|factory|farm|hotel|college|university|garden|kitchen|classroom|museum|market|beach|countryside|company)\b/gi,
+      function (a, v, n) {
+        if (/^home$/i.test(n)) return v + ' home';
+        if (/^(school|church|bed|work|class|college|university)$/i.test(n)) return v + ' to ' + n;
+        return v + ' to the ' + n;
+      });
     if (/^[a-z]/.test(en)) en = en.charAt(0).toUpperCase() + en.slice(1);
     return en;
   }
@@ -13829,7 +18836,7 @@ var VecMT = (function () {
     return /\b[a-z]{3,}\b(?:s|ed|ing)?\b/.test(sk) && !/\?\s*\(/.test(sk);
   }
 
-  function translate(s) {
+  function translateCore(s) {
     // 专名先写进词表，后面的分词 DP 才会把「王老师」切成一个词而不是「王/老师」
     scanNames(String(s));
     var tk = tokenize(s);
@@ -13857,6 +18864,21 @@ var VecMT = (function () {
 
     var best = ranked[0];
 
+    /* v10：句库精确命中优先（与英→中对称）。训练语料里记过的句子直接复用，
+       不再让骨架把专名、时态成分重新拆一遍。 */
+    var exactKey = String(s).replace(/[。？！，、,.!?\s]/g, '');
+    var exactPair = null;
+    for (var bi = 0; bi < BANK.length; bi++) {
+      if (BANK[bi].cn === exactKey) { exactPair = BANK[bi]; break; }
+    }
+    if (exactPair) {
+      return { input: s, tokens: tk, vec: enc.vec, parts: enc.parts, oov: oov, feat: ft,
+               ranked: ranked,
+               best: { cn: exactPair.cn, en: exactPair.en, score: 1, sem: 1,
+                       cov: 1, pat: 1, len: 1, exact: 1 },
+               subs: [], fixes: ['句库精确命中'], accepted: true, out: restoreNames(tidy(exactPair.en), tk, s) };
+    }
+
     // ① 复合主语 / 人名：骨架优先
     if (complexSubj) {
       var skPre = null;
@@ -13866,12 +18888,24 @@ var VecMT = (function () {
         return { input: s, tokens: tk, vec: enc.vec, parts: enc.parts, oov: oov, feat: ft,
                  ranked: ranked, best: { cn: '(骨架·主语)', en: skPre, score: 1, sem: best.sem,
                  cov: best.cov, pat: 1, len: 1, exact: 1 },
-                 subs: [], fixes: ['骨架成句'], accepted: true, out: tidy(skPre) };
+                 subs: [], fixes: ['骨架成句'], accepted: true, out: restoreNames(tidy(skPre), tk, s) };
       }
     }
 
     // 检索没把握时，用句式骨架兜底（骨架只处理常见句型，宁缺勿滥）
-    if (best.score < 0.995) {
+    // 例外：连动串（他起床洗脸刷牙）检索一定高分但语序全错，必须交给骨架
+    var VCHAIN = (function () {
+      var n = 0;
+      tk.forEach(function (t) {
+        if (t.w.length < 1) return;
+        var e = VOCAB[t.w] && VOCAB[t.w].en;
+        if (!e) return;
+        var b = String(e).split(' ')[0];
+        if (VERBSET[b.toLowerCase()]) n++;        // 构建期注入的动词表
+      });
+      return n >= 3;
+    })();
+    if (best.score < 0.995 || VCHAIN) {
       var sk = null;
       try { sk = imperativeNeg(tk) || skeleton(s, tk, ft); }
       catch (err) { sk = null; if (typeof console !== 'undefined' && console.warn) console.warn('骨架跳过:', s, err.message); }
@@ -13879,7 +18913,7 @@ var VecMT = (function () {
       if (looksEn(sk)) {
         best = { cn: '(骨架)', en: sk, score: SKEL_MIN, sem: best.sem, cov: best.cov, pat: 1, len: 1, exact: 1 };
         return { input: s, tokens: tk, vec: enc.vec, parts: enc.parts, oov: oov, feat: ft,
-                 ranked: ranked, best: best, subs: [], fixes: ['骨架成句'], accepted: true, out: tidy(sk) };
+                 ranked: ranked, best: best, subs: [], fixes: ['骨架成句'], accepted: true, out: restoreNames(tidy(sk), tk, s) };
       }
     }
 
@@ -13919,6 +18953,8 @@ var VecMT = (function () {
     }
 
   /* ---- 语气纠正：按原句的否定 / 疑问 / 时态重写译文的语法 ---- */
+    // 「别 / 不要」开头 = 祈使否定，无论后面是动词还是形容词都该是否定句
+    if (/^\s*(别|不要)/.test(String(s))) ft = Object.assign({}, ft, { neg: true });
     var gotNeg = hasNeg(en);
 
     // 1) 否定：译文已经是否定就不再动（避免 Don't walk → Don't does not walk）
@@ -13926,6 +18962,13 @@ var VecMT = (function () {
                   || hasNeg(en);
     if (ft.neg && !alreadyNeg) { en = negate(en, ft); fixes.push('补否定'); }
     else if (!ft.neg && gotNeg) { en = denegate(en); fixes.push('去否定'); }
+
+    // 疑问句里的 does/do 已经担了三单，后面动词要还原：
+    // Why does he walks → Why does he walk
+    en = en.replace(/\b(does|do|did)\s+([A-Za-z]+?)\s+(\w+?)(s|es|ed)\b/gi, function (mm, aux, subj, v, suf) {
+      if (/^(does|do|did)$/i.test(aux) && /^(walks|runs|eats|goes|comes|likes|reads|plays|works|studies)$/i.test(v + suf)) return aux + ' ' + subj + ' ' + baseForm(v);
+      return mm;
+    });
 
     // 2) 疑问：中文是疑问而译文是陈述 → 倒装；反过来 → 还原
     if (ft.q && !/\?\s*$/.test(en)) { en = questionize(en); fixes.push('改疑问'); }
@@ -13949,14 +18992,48 @@ var VecMT = (function () {
     // 4) 体貌：正在 / 已经
     if (ft.prog) { en = progressive(en, fixes); }
 
+    // 少量输出清理：修复规则链拼出的孤立片段
+    en = en.replace(/\bnot\s+[a-z]\b/gi, '');
+    en = en.replace(/\bin the (Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b/gi, 'on $1');
+    en = en.replace(/^(What time) (set off|start|begin|leave|open|close)\?$/i, '$1 does it $2?');
     en = en.replace(/\bHow much much\b/gi, 'How much').replace(/\bWhat what\b/gi, 'What');
     en = en.replace(/\s+/g, ' ').replace(/\s+([,.?!])/g, '$1').trim();
+
+    /* 检索硬凑的兜底：译文里若找不回输入实词，改用组合生成层，
+       而不是把最相近的一句记忆原样交出去。 */
+    /* v13：形容词谓语句的检索污染检查。
+       中文「很 + 形容词」若检索到另一句「很 + 别的形容词」，覆盖率仍可能达标，
+       例如「这杯茶很甜」交出 "This cup of tea is too hot."。
+       这时强制交给组合生成层，按输入形容词重新成句。 */
+    var adjMismatch = false;
+    var dm = /(很|非常|太|真|特别|有点)([\u4e00-\u9fa5]{1,3})$/.exec(
+      String(s).replace(/[。！？.!?，,]$/, ''));
+    if (dm && VOCAB[dm[2]] && VOCAB[dm[2]].en) {
+      var wantAdj = String(VOCAB[dm[2]].en).toLowerCase().split(' ')[0];
+      if (wantAdj && !new RegExp('\\b' + wantAdj + '\\b', 'i').test(en)) adjMismatch = true;
+    }
+    if (best.score < 0.80 || coverageCheck(en, srcContent) < 0.60 || adjMismatch) {
+      var gz = zhCompose(s, tk, ft);
+      if (gz && gz.en) {
+        ranked.unshift({ cn: '(组合生成)', en: gz.en, sem: gz.score,
+                         cov: 1, fwd: 1, bwd: 1, pat: 1, len: 1, tens: 1,
+                         exact: 0, score: Math.min(0.95, 0.55 + 0.4 * gz.score) });
+        return {
+          input: s, tokens: tk, vec: enc.vec, parts: enc.parts, oov: oov, feat: ft,
+          ranked: ranked,
+          best: { cn: '(组合生成)', en: gz.en, sem: gz.score, cov: best.cov,
+                  pat: 1, len: 1, tens: 1, exact: 0,
+                  score: Math.min(0.95, 0.55 + 0.4 * gz.score) },
+          subs: [], fixes: ['组合生成'], accepted: true, out: restoreNames(tidy(gz.en), tk, s)
+        };
+      }
+    }
 
     return {
       input: s, tokens: tk, vec: enc.vec, parts: enc.parts, oov: oov, feat: ft,
       ranked: ranked, best: best, subs: comp.subs, fixes: fixes,
       accepted: best.score >= ACCEPT,
-      out: tidy(en)
+      out: restoreNames(tidy(en), tk, s)
     };
   }
 
@@ -13988,6 +19065,105 @@ var VecMT = (function () {
       return want[0] + t2;
     }
     return en;
+  }
+
+  /* ===========================================================
+     v16：输出层统一校正（将来时 / 数量词）
+     -----------------------------------------------------------
+     句库里存着一批 "I go … tomorrow." 式的旧译文，而精确命中分支会直接返回，
+     绕开 fixTense；fixTense 又只对非三单主语补 will。数量词同理：骨架把
+     「两块牛排」压成 "a steak"，组合生成层给出 "Two steak."（缺复数）。
+     两者都不是某一层独有的错，所以在所有返回出口之上做一次幂等校正。
+     =========================================================== */
+  function escRe(s) { return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+
+  function futureWill(en, ft) {
+    if (!en || !ft || !ft.future || ft.past) return en;
+    if (/\b(will|won't|would|shall|going to)\b/i.test(en)) return en;   // 幂等
+    if (/\?\s*$/.test(en)) return en;                                    // 疑问句交给原规则
+    if (/\b(can|could|may|might|must|should)\b/i.test(en)) return en;
+    if (/\byesterday\b|\blast\s+(night|week|year|month)\b/i.test(en)) return en;
+    if (hasNeg(en)) return en;                                           // 否定式不动
+    // 「Tomorrow is Monday.」这类时间词作主语的系表句，本身就在说将来，不必再加 will
+    if (/^(Tomorrow|Today|Yesterday|Tonight)\b/i.test(en) && /\b(is|are|was|were)\b/i.test(en)) return en;
+    // 系动词 + 表语：It is very cold tomorrow. → It will be very cold tomorrow.
+    var bm = /^(I|You|We|They|He|She|It|The|This|That|There|[A-Z][\w'’]*)\s+(am|is|are|was|were)\b/i.exec(en);
+    if (bm) return en.replace(new RegExp('\\b' + bm[2] + '\\b', 'i'), 'will be');
+    var c = splitClause(en);
+    if (!c) return en;
+    var v = c.verb.toLowerCase(), base = baseForm(v);
+    if (!VERBS[base] || base === 'be') return en;
+    var pv = IRREG[base] ? IRREG[base][1] : forms(base)[1];
+    if (v === pv || /ed$/.test(v)) return en;                            // 已是过去时不动
+    return c.subj + ' will ' + base + c.rest;
+  }
+
+  var CARD_CN = { '一': 'a', '二': 'two', '两': 'two', '三': 'three', '四': 'four',
+    '五': 'five', '六': 'six', '七': 'seven', '八': 'eight', '九': 'nine', '十': 'ten' };
+  var QTY_UNIT = { '杯': 'cup of', '碗': 'bowl of', '瓶': 'bottle of', '份': 'portion of',
+    '张': 'piece of', '件': 'piece of', '双': 'pair of', '套': 'set of', '袋': 'bag of',
+    '盒': 'box of', '包': 'pack of', '桶': 'bucket of', '片': 'slice of', '块': 'piece of',
+    '盘': 'plate of', '勺': 'spoon of', '杯': 'cup of' };
+  var QTY_DET = 'a|an|one|two|three|four|five|six|seven|eight|nine|ten|some|many|the';
+  var QTY_UNITS = 'cup of|cups of|bowl of|bowls of|bottle of|bottles of|piece of|pieces of|slice of|slices of|portion of|portions of|pair of|pairs of|plate of|plates of|glass of|glasses of';
+
+  /* 从原句里读出「数词 + 量词 + 名词」。
+     只认「量词后整段恰好是词表里的一个名词」这种紧结构（两块牛排 / 三本书 / 一杯咖啡）；
+     「一件新衣服」「两块牛排很好吃」这类带形容词或后续谓语的交给原有规则，避免误改。 */
+  function qtyInfo(raw) {
+    var m = /([一两二三四五六七八九十]+)([个本只张杯碗瓶件条块辆台份位名双套间座群种篇首幅句次天年月口根支颗片袋盒包桶把])([\u4e00-\u9fa5]{1,6})/.exec(raw);
+    if (!m) return null;
+    var card = CARD_CN[m[1]];
+    if (!card) return null;
+    var it = VOCAB[m[3]];
+    if (!it || !it.en || /^[（(]/.test(it.en)) return null;
+    var noun = String(it.en).toLowerCase().trim();
+    if (!noun || /\s/.test(noun) || ADJ_EN[noun] || PRED_ADJ[noun]) return null;
+    return { card: card, num: m[1], meas: m[2], noun: noun };
+  }
+  function qtyPhrase(q) {
+    var n = q.noun, unit = QTY_UNIT[q.meas], unc = !!UNCOUNT[n];
+    if (q.card === 'a') return (unit && unc) ? 'a ' + unit + ' ' + n : art(n) + n;
+    if (unit && unc) return q.card + ' ' + unit.replace(/ of$/, 's of') + ' ' + n;
+    return q.card + ' ' + pluralOf(n);      // 两块牛排 → two steaks
+  }
+  /* 把译文里被压成单数/错数的名词短语换成正确数量短语 */
+  function fixQuantity(raw, en) {
+    if (!en) return en;
+    var q = qtyInfo(String(raw).replace(/[\s，。！？、,.!?；;：:"'（）()]/g, ''));
+    if (!q) return en;
+    var want = qtyPhrase(q), n = q.noun, pl = pluralOf(n);
+    if (new RegExp('\\b' + escRe(want) + '\\b', 'i').test(en)) return en;   // 已正确
+    // 骨架/组合层把数词当成主语（The three is book. / San Ben is book. / The together is steak.）
+    // → 译文整句不可信，直接给数量短语，不要在上面做局部替换。
+    var ws0 = en.replace(/[^A-Za-z' ]/g, ' ').split(/\s+/), lexVerb = false;
+    for (var wi = 0; wi < ws0.length; wi++) {
+      var w0 = ws0[wi].toLowerCase(), b0 = baseForm(w0);
+      if (VERBS[b0] && b0 !== 'be' && !/^(am|is|are|was|were)$/.test(w0)) lexVerb = true;
+    }
+    if (/\btogether\b|\(yuan\)/i.test(en) ||
+        (!lexVerb && /\b(is|are|was|were)\b/i.test(en))) {
+      return cap(want) + (/\?\s*$/.test(en) ? '?' : '.');
+    }
+    // det 与后面的空格绑定，避免把「bought new」里的空格吃掉造成 boughta
+    var re = new RegExp('\\b(?:(?:' + QTY_DET + ')\\s+)?(?:(?:' + QTY_UNITS + ')\\s+)?(' + escRe(n) + '|' + escRe(pl) + ')\\b', 'i');
+    if (!re.test(en)) return en;
+    return en.replace(re, want).replace(/\s+/g, ' ')
+             .replace(/\s+([,.?!])/g, '$1')
+             .replace(/^./, function (c0) { return c0.toUpperCase(); });
+  }
+
+  /* 所有翻译出口之上的统一校正 */
+  function translate(s) {
+    var r = translateCore(s);
+    if (r && r.out) {
+      var e = fixQuantity(s, futureWill(String(r.out), r.feat));
+      if (e !== r.out) {
+        r.out = e;
+        if (r.fixes) r.fixes.push('输出层校正');
+      }
+    }
+    return r;
   }
 
   /* 时态校正 */
@@ -14092,12 +19268,788 @@ var VecMT = (function () {
   var N_PARAMS = 0;
   (function () { for (var k in VOCAB) N_PARAMS += VOCAB[k].v.length; })();
 
+  /* ---- 英 → 中 ---------------------------------------------------------
+     词向量是中文词的，英文没有向量。所以反方向改从句库的 en 一侧做检索：
+     英文输入按词覆盖 + 词序 LCS + 长度接近度打分，取最像的那一句，
+     把它对应的 cn 当作译文。这仍然只是"查句库"，没有生成能力。
+     --------------------------------------------------------------------- */
+
+  /* ==================================================================
+     组合生成层：让句库之外的日常句也能翻
+     检索只能复现已见过的句子。这一层把 VOCAB 的英文释义当作词级双语词典，
+     再用一组显式的语序与形态规则拼出译文：词典仍来自那 20 维词表，
+     规则不训练、不引入新权重，每一步都可以在页面上追到来源。
+     ================================================================== */
+
+  // 多词短语优先于逐词查表；kind 决定它落在哪个槽位
+  var PHRASE = {
+    'good morning': {cn:'早上好', kind:'fixed'},
+    'good afternoon': {cn:'下午好', kind:'fixed'},
+    'good evening': {cn:'晚上好', kind:'fixed'},
+    'good night': {cn:'晚安', kind:'fixed'},
+    'thank you': {cn:'谢谢', kind:'fixed'},
+    'thanks a lot': {cn:'非常感谢', kind:'fixed'},
+    'excuse me': {cn:'不好意思', kind:'fixed'},
+    'you are welcome': {cn:'不客气', kind:'fixed'},
+    'no problem': {cn:'没问题', kind:'fixed'},
+    'of course': {cn:'当然', kind:'fixed'},
+    'long time no see': {cn:'好久不见', kind:'fixed'},
+    'nice to meet you': {cn:'很高兴认识你', kind:'fixed'},
+    'see you tomorrow': {cn:'明天见', kind:'fixed'},
+    'i am sorry': {cn:'对不起', kind:'fixed'},
+    "i don't know": {cn:'我不知道', kind:'content'},
+    'i would like': {cn:'我想', kind:'fixed'},
+    "i'd like": {cn:'我想', kind:'fixed'},
+    'would like': {cn:'想', kind:'content'},
+    'how much': {cn:'多少钱', kind:'qw_tail'},
+    'how many': {cn:'多少', kind:'qw_tail'},
+    'what time': {cn:'几点', kind:'qw_mid'},
+    'what date': {cn:'几号', kind:'qw_mid'},
+    'what day': {cn:'星期几', kind:'qw_mid'},
+    'how long': {cn:'多久', kind:'qw_mid'},
+    'last night': {cn:'昨晚', kind:'time'},
+    'last year': {cn:'去年', kind:'time'},
+    'last week': {cn:'上周', kind:'time'},
+    'last month': {cn:'上个月', kind:'time'},
+    'next week': {cn:'下周', kind:'time'},
+    'next month': {cn:'下个月', kind:'time'},
+    'next monday': {cn:'下周一', kind:'time'},
+    'this morning': {cn:'今天早上', kind:'time'},
+    'this afternoon': {cn:'今天下午', kind:'time'},
+    'every day': {cn:'每天', kind:'time'},
+    'every morning': {cn:'每天早上', kind:'time'},
+    'on weekends': {cn:'周末', kind:'time'},
+    'at home': {cn:'在家', kind:'place'},
+    'at school': {cn:'在学校', kind:'place'},
+    'at the hospital': {cn:'在医院', kind:'place'},
+    'in the park': {cn:'在公园', kind:'place'},
+    'at six': {cn:'六点', kind:'time'},
+    'a cup of': {cn:'一杯', kind:'content'},
+    'a lot of': {cn:'很多', kind:'content'},
+    'a little': {cn:'一点', kind:'content'},
+    'a bit': {cn:'有点', kind:'content'},
+    'get up': {cn:'起床', kind:'content'},
+    'take a walk': {cn:'散步', kind:'content'},
+    'go to bed': {cn:'睡觉', kind:'content'},
+    'turn off': {cn:'关掉', kind:'content'},
+    'turn on': {cn:'打开', kind:'content'},
+    'listen to': {cn:'听', kind:'content'},
+    'look for': {cn:'找', kind:'content'},
+    'wait for': {cn:'等', kind:'content'},
+    'talk about': {cn:'谈论', kind:'content'},
+    'get to': {cn:'到', kind:'content'},
+    'turn down': {cn:'调小', kind:'content'},
+    'turn up': {cn:'调大', kind:'content'},
+    'air conditioner': {cn:'空调', kind:'content'},
+    'write down': {cn:'写下', kind:'content'},
+    'subway station': {cn:'地铁站', kind:'content'},
+    'by the window': {cn:'靠窗', kind:'content'},
+    'at the gate': {cn:'在门口', kind:'place'},
+    'at three': {cn:'三点', kind:'time'},
+    'let us': {cn:'让我们', kind:'fixed'},
+    'work overtime': {cn:'加班', kind:'content'},
+    'having breakfast': {cn:'吃早饭', kind:'content'},
+    'is learning': {cn:'在学', kind:'content'},
+    'did not come': {cn:'没来', kind:'content'},
+    'do not like': {cn:'不喜欢', kind:'content'},
+    'nearest subway station': {cn:'最近的地铁站', kind:'content'},
+    'seat by the window': {cn:'靠窗的座位', kind:'content'},
+    'raining outside': {cn:'外面在下雨', kind:'content'}
+  };
+
+    var EN_PRON = {i:'我',you:'你',he:'他',she:'她',it:'它',we:'我们',they:'他们',
+                 me:'我',him:'他',us:'我们',them:'他们',my:'我的',your:'你的',
+                 his:'他的',her:'她的',our:'我们的',their:'他们的',mine:'我的',yours:'你的',
+                 "i'm":'我',"it's":'它',"he's":'他',"she's":'她',"that's":'那是',
+                 "there's":'有',"let's":'让我们'};
+  var EN_DET  = {the:'',a:'',an:'',this:'这',that:'那',these:'这些',those:'那些',
+                 some:'一些',any:'任何',every:'每',each:'每',another:'另一个'};
+  var EN_BE   = {am:1,is:1,are:1,was:1,were:1,be:1,been:1,being:1,
+                 "'m":1,"'s":1,"'re":1};
+  var EN_NEG  = {not:'不',no:'没',never:'从不',"don't":'不',"doesn't":'不',
+                 "didn't":'没',"can't":'不能',"cannot":'不能',"won't":'不会',
+                 "isn't":'不是',"aren't":'不是',"wasn't":'不是',"weren't":'不是',
+                 "haven't":'没有',"hasn't":'没有',"shouldn't":'不应该'};
+  var EN_QW   = {what:'什么',where:'在哪里',when:'什么时候',who:'谁',why:'为什么',
+                 which:'哪个',whose:'谁的',whom:'谁'};
+  var EN_MODAL= {can:'能',could:'能',will:'将',would:'会',should:'应该',must:'必须',
+                 may:'可以',might:'可能',shall:'将',need:'需要'};
+  var EN_PREP = {in:'在',at:'在',on:'在',to:'',from:'从',with:'和',for:'为',
+                 by:'被',of:'的',about:'关于',near:'在附近',under:'在下面',
+                 before:'在之前',after:'在之后',into:'进入',over:'在上方',
+                 between:'在之间',around:'在周围'};
+  var EN_TIME = {today:'今天',tomorrow:'明天',yesterday:'昨天',now:'现在',
+                 morning:'早上',afternoon:'下午',evening:'晚上',night:'晚上',
+                 monday:'周一',tuesday:'周二',wednesday:'周三',thursday:'周四',
+                 friday:'周五',saturday:'周六',sunday:'周日',week:'周',month:'月',
+                 year:'年',summer:'夏天',winter:'冬天',spring:'春天',autumn:'秋天',
+                 soon:'很快',later:'稍后',already:'已经',yet:'还',still:'仍然'};
+  /* v10 专名层：英文称谓 + 姓氏、常见英文/拼音人名 → 中文专名
+     enSegments 已把标点去掉并小写，故键用 mr / dr 而非 Mr. / Dr. */
+  var EN_SURNAME = {
+    zhang:'张', wang:'王', li:'李', zhao:'赵', liu:'刘', chen:'陈', yang:'杨',
+    huang:'黄', zhou:'周', wu:'吴', xu:'徐', sun:'孙', ma:'马', zhu:'朱',
+    hu:'胡', guo:'郭', he:'何', gao:'高', lin:'林', luo:'罗', zheng:'郑',
+    liang:'梁', xie:'谢', song:'宋', tang:'唐', han:'韩', feng:'冯', deng:'邓',
+    cao:'曹', peng:'彭', zeng:'曾', xiao:'肖', tian:'田', dong:'董', yuan:'袁',
+    pan:'潘', jiang:'蒋', cai:'蔡', du:'杜', ye:'叶', cheng:'程', su:'苏',
+    wei:'魏', ding:'丁', ren:'任', shen:'沈', yao:'姚', lu:'卢', cui:'崔',
+    zhong:'钟', tan:'谭', fan:'范', jin:'金', shi:'石', liao:'廖',
+    jia:'贾', xia:'夏', fang:'方', bai:'白', zou:'邹', meng:'孟', qin:'秦',
+    qiu:'邱', yin:'尹', xue:'薛', duan:'段', lei:'雷', hou:'侯', long:'龙',
+    tao:'陶', gu:'顾', mao:'毛', hao:'郝', gong:'龚', shao:'邵', wan:'万',
+    qian:'钱', yan:'严', dai:'戴', kong:'孔', niu:'牛', xiang:'向',
+    chang:'常', wen:'温', ouyang:'欧阳', sima:'司马', zhuge:'诸葛',
+    shangguan:'上官', linghu:'令狐', murong:'慕容', situ:'司徒',
+    dongfang:'东方', nangong:'南宫', xiahou:'夏侯', huangfu:'皇甫',
+    gongsun:'公孙', zhangsun:'长孙', yuwen:'宇文',
+    // v11：常见英文姓氏，配合 EN_TITLE 识别 Dr. Smith / Professor Lin
+    smith:'史密斯', johnson:'约翰逊', williams:'威廉姆斯', jones:'琼斯',
+    brown:'布朗', davis:'戴维斯', miller:'米勒', wilson:'威尔逊',
+    moore:'摩尔', taylor:'泰勒', anderson:'安德森', thomas:'托马斯',
+    jackson:'杰克逊', white:'怀特', harris:'哈里斯', martin:'马丁',
+    thompson:'汤普森', garcia:'加西亚', martinez:'马丁内斯', robinson:'罗宾逊',
+    clark:'克拉克', rodriguez:'罗德里格斯', lewis:'刘易斯', lee:'李',
+    walker:'沃克', hall:'霍尔', allen:'艾伦', young:'杨', king:'金',
+    wright:'赖特', scott:'斯科特', green:'格林', baker:'贝克',
+    adams:'亚当斯', nelson:'纳尔逊', hill:'希尔', campbell:'坎贝尔',
+    mitchell:'米切尔', roberts:'罗伯茨', carter:'卡特', phillips:'菲利普斯',
+    evans:'埃文斯', turner:'特纳', torres:'托雷斯', parker:'帕克',
+    collins:'柯林斯', edwards:'爱德华兹', stewart:'斯图尔特', morris:'莫里斯',
+    murphy:'墨菲', cook:'库克', rogers:'罗杰斯', morgan:'摩根',
+    peterson:'彼得森', cooper:'库珀', bailey:'贝利', reed:'里德',
+    kelly:'凯利', howard:'霍华德', ward:'沃德', cox:'考克斯',
+    richardson:'理查森', watson:'沃森', brooks:'布鲁克斯', wood:'伍德',
+    james:'詹姆斯', bennett:'贝内特', gray:'格雷', hughes:'休斯',
+    price:'普赖斯', myers:'迈尔斯', long:'朗', ross:'罗斯',
+    foster:'福斯特', kim:'金', patel:'帕特尔', sanders:'桑德斯'
+  };
+  var EN_TITLE = {
+    mr:'先生', mrs:'女士', ms:'女士', miss:'小姐', dr:'博士',
+    professor:'教授', teacher:'老师', doctor:'医生', coach:'教练',
+    manager:'经理', director:'主任', principal:'校长', dean:'院长',
+    captain:'队长', engineer:'工程师', nurse:'护士', lawyer:'律师',
+    master:'师傅', boss:'老板'
+  };
+  var EN_GIVEN = {
+    john:'约翰', mary:'玛丽', tom:'汤姆', jerry:'杰瑞', jack:'杰克',
+    mike:'迈克', jim:'吉姆', bob:'鲍勃', alice:'爱丽丝', anna:'安娜',
+    lily:'莉莉', lucy:'露西', peter:'彼得', paul:'保罗', david:'大卫',
+    emma:'艾玛', sophia:'索菲亚', helen:'海伦', sam:'山姆', bill:'比尔',
+    george:'乔治', henry:'亨利', kate:'凯特', jane:'简', rose:'罗丝',
+    xiaoming:'小明', xiaohong:'小红', xiaoli:'小丽', xiaowei:'小伟',
+    'zhang wei':'张伟', 'li hua':'李华', 'li lei':'李雷',
+    'han meimei':'韩梅梅', 'wang fang':'王芳', 'li na':'李娜',
+    'liu yang':'刘洋', 'chen jing':'陈静', 'yang guang':'杨光',
+    'zhao lei':'赵磊', 'zhou jie':'周杰', 'wu min':'吴敏',
+    'xu li':'徐丽', 'sun hao':'孙浩', 'ma chao':'马超', 'zhu ting':'朱婷'
+  };
+  // 不规则过去分词：完成时里按动词译，避免 left → 左边 / saw → 看见
+  var EN_PARTICIPLE = {
+    left:'离开', gone:'走', done:'做完', finished:'完成', eaten:'吃',
+    seen:'看见', written:'写', read:'读', arrived:'到达', started:'开始',
+    bought:'买', brought:'带来', taught:'教', met:'见面', told:'告诉',
+    sent:'发送', found:'找到', made:'做', took:'拿', given:'给', got:'得到',
+    become:'成为', come:'来', won:'赢', lost:'丢失', paid:'付款', slept:'睡觉'
+  };
+  var EN_ADV  = {very:'很',really:'很',too:'太',quite:'很',also:'也',only:'只',
+                 always:'总是',often:'经常',sometimes:'有时',usually:'通常',
+                 again:'再',here:'这里',there:'那里',slowly:'慢地',quickly:'快地',
+                 early:'早',late:'晚',together:'一起',hard:'努力地',well:'好',
+                 better:'更好',best:'最好',more:'更',less:'更少的',almost:'几乎'};
+  var EN_CONJ = {and:'和',or:'或者',but:'但是',because:'因为',so:'所以',
+                 if:'如果',although:'虽然',then:'然后',while:'当'};
+  var EN_ADJ  = {nice:1,good:1,bad:1,cold:1,hot:1,tired:1,hungry:1,thirsty:1,
+                 expensive:1,cheap:1,busy:1,delicious:1,great:1,fine:1,sure:1,
+                 sorry:1,late:1,windy:1,rainy:1,sunny:1,clear:1,spicy:1,full:1,
+                 stable:1,short:1,tall:1,long:1,near:1,far:1,new:1,old:1,
+                 young:1,important:1,difficult:1,easy:1,happy:1,sad:1,ready:1,
+                 correct:1,wrong:1,slow:1,fast:1,comfortable:1,common:1};
+  // 手工补充的高频词，优先级高于自动反查
+  var EN_EXTRA = {
+    hello:'你好',hi:'你好',goodbye:'再见',please:'请',sorry:'对不起',
+    thanks:'谢谢',yes:'是的',ok:'好',okay:'好',
+    weather:'天气',coffee:'咖啡',tea:'茶',water:'水',rice:'米饭',
+    homework:'作业',meeting:'会议',train:'火车',station:'车站',airport:'机场',
+    park:'公园',pen:'笔',book:'书',movie:'电影',door:'门',window:'窗户',
+    phone:'手机',network:'网络',system:'系统',data:'数据',file:'文件',
+    report:'报告',meeting_room:'会议室',teacher:'老师',student:'学生',
+    child:'孩子',children:'孩子们',people:'人们',family:'家庭',
+    school:'学校',hospital:'医院',lab:'实验室',research:'研究',
+    english:'英语',chinese:'中文',music:'音乐',fruit:'水果',
+    help:'帮助',work:'工作',study:'学习',rest:'休息',sleep:'睡觉',
+    smoke:'吸烟',rain:'下雨',snow:'下雪',walk:'散步',cook:'做饭',
+    leave:'离开',arrive:'到达',start:'开始',finish:'完成',open:'打开',
+    close:'关',check:'检查',send:'发送',reply:'回复',save:'保存',
+    buy:'买',sell:'卖',pay:'付款',book_ticket:'订票',order:'点',
+    eat:'吃',drink:'喝',like:'喜欢',love:'爱',want:'想要',need:'需要',
+    know:'知道',think:'认为',say:'说',tell:'告诉',ask:'问',answer:'回答',
+    speak:'说',read:'读',write:'写',watch:'看',listen:'听',
+    feel:'感觉',find:'找到',give:'给',take:'拿',make:'做',use:'使用',
+    go:'去',come:'来',get:'得到',put:'放',run:'跑',play:'玩',
+    move:'搬',travel:'旅行',visit:'拜访',wait:'等',call:'打电话',
+    beijing:'北京',shanghai:'上海',china:'中国',
+    six:'六',seven:'七',eight:'八',nine:'九',ten:'十',one:'一',two:'二',
+    three:'三',four:'四',five:'五',hundred:'百',thousand:'千',
+    expensive_thing:'东西',ticket:'票',key:'钥匙',light:'灯',battery:'电池',
+    result:'结果',word:'词',question:'问题',address:'地址',road:'路',
+    subway:'地铁',bus:'公交车',forecast:'预报',holiday:'假期',
+    volume:'音量',nearest:'最近的',overtime:'加班',conditioner:'空调',
+    once:'一次',twice:'两次',gate:'门口',still:'仍然',later:'稍后',
+    breakfast:'早饭',lunch:'午饭',dinner:'晚饭',dish:'菜',
+    price:'价格',credit:'信用卡',store:'商店',meeting_start:'开始'
+  };
+
+  // 自动反查：只收 gloss 为单个英文词的条目，功能词交给上面的表
+  var EN2CN_MAP = null;
+  function en2cn() {
+    if (EN2CN_MAP) return EN2CN_MAP;
+    var m = {}, skip = {}, k;
+    [EN_PRON, EN_DET, EN_BE, EN_NEG, EN_QW, EN_MODAL, EN_PREP, EN_TIME,
+     EN_ADV, EN_CONJ, EN_ADJ].forEach(function (t) { for (k in t) skip[k] = 1; });
+    for (k in VOCAB) {
+      var e = VOCAB[k].en;
+      if (!e) continue;
+      var w = String(e).toLowerCase().trim();
+      if (/\s/.test(w) || !/^[a-z][a-z'-]*$/.test(w) || w.length < 2) continue;
+      if (!m[w]) m[w] = k;
+    }
+    // 手工功能词/常用词表优先覆盖自动反查（生成时功能槽仍先于查表判定）
+    [EN_PRON, EN_DET, EN_NEG, EN_QW, EN_MODAL, EN_PREP, EN_TIME,
+     EN_ADV, EN_CONJ, EN_EXTRA].forEach(function (t) {
+       for (var a in t) if (t[a]) m[a] = t[a];
+     });
+    for (k in EN_BE) m[k] = '是';
+    var ADJ_CN = {nice:'好',good:'好',bad:'坏',cold:'冷',hot:'热',tired:'累',
+      hungry:'饿',thirsty:'渴',expensive:'贵',cheap:'便宜',busy:'忙',
+      delicious:'好吃',great:'好',fine:'好',sure:'确定',sorry:'抱歉',late:'晚',
+      windy:'风大',rainy:'下雨',sunny:'晴',clear:'清楚',spicy:'辣',full:'饱',
+      stable:'稳定',short:'短',tall:'高',long:'长',far:'远',new:'新',old:'旧',
+      young:'年轻',important:'重要',difficult:'难',easy:'容易',happy:'高兴',
+      sad:'难过',ready:'准备好',correct:'对',wrong:'错',slow:'慢',fast:'快',
+      comfortable:'舒服',common:'常见',
+      cute:'可爱',beautiful:'漂亮',pretty:'漂亮',smart:'聪明',clever:'聪明',
+      gentle:'温柔',pleasant:'好听',interesting:'有趣',boring:'无聊',sweet:'甜',
+      glad:'高兴',angry:'生气',lovely:'可爱',handsome:'英俊',kind:'善良',
+      kindly:'慈祥',amiable:'和蔼',loving:'慈爱',silent:'沉默',simple:'简朴',
+      earnest:'诚恳',steady:'沉稳',clever:'机灵',hearty:'爽朗',bold:'豪爽',
+      frank:'直率',honest:'厚道',agile:'机敏',calm:'淡定',resourceful:'机智',
+      headstrong:'倔强',irritable:'暴躁',caustic:'刻薄',thrifty:'节俭',
+      extravagant:'奢侈',filial:'孝顺',sensible:'懂事'};
+    for (k in ADJ_CN) m[k] = ADJ_CN[k];
+    // 名词复数形式也指回同一个中文词
+    for (k in m) {
+      if (/s$/.test(k) || /[^aeiou]y$/.test(k)) continue;
+      var pl = /[^aeiou]y$/.test(k) ? k.slice(0, -1) + 'ies' : k + 's';
+      if (!m[pl] && !skip[pl]) m[pl] = m[k];
+      var past = /e$/.test(k) ? k + 'd' : k + 'ed';
+      if (!m[past] && !skip[past]) m[past] = m[k];
+      var ing = /e$/.test(k) ? k.slice(0, -1) + 'ing' : k + 'ing';
+      if (!m[ing] && !skip[ing]) m[ing] = m[k];
+    }
+    EN2CN_MAP = m;
+    return m;
+  }
+
+  // 英文词形还原候选（不规则动词表复用 baseForm / IRREG）
+  function enLemmas(w) {
+    var out = [w], b = baseForm(w), st;
+    if (b !== w) out.push(b);
+    if (/ies$/.test(w)) out.push(w.slice(0, -3) + 'y');
+    else if (/(ches|shes|sses|xes)$/.test(w)) out.push(w.slice(0, -2));
+    else if (/s$/.test(w) && !/ss$|us$|is$/.test(w)) out.push(w.slice(0, -1));
+    if (/ied$/.test(w)) out.push(w.slice(0, -3) + 'y');
+    else if (/ed$/.test(w)) { out.push(w.slice(0, -2)); out.push(w.slice(0, -1)); }
+    if (/ing$/.test(w)) {
+      st = w.slice(0, -3);
+      out.push(st, st + 'e');
+      if (/([bcdfghjklmnpqrstvz])\1$/.test(st)) out.push(st.slice(0, -1));
+      if (b !== w) out.push(b);
+    }
+    return out;
+  }
+
+  // 先把多词短语切成段，再逐词处理
+  function enSegments(raw) {
+    var low = String(raw).toLowerCase().replace(/[.,!?;:]/g, ' ')
+              .replace(/\s+/g, ' ').trim();
+    var toks = low.split(' ').filter(Boolean), seg = [], i = 0;
+    while (i < toks.length) {
+      var hit = null, n = 0, L, key;
+      for (L = Math.min(4, toks.length - i); L >= 2; L--) {
+        key = toks.slice(i, i + L).join(' ');
+        if (PHRASE[key]) { hit = PHRASE[key]; n = L; break; }
+      }
+      if (hit) { seg.push({phrase: true, cn: hit.cn, kind: hit.kind}); i += n; }
+      else { seg.push({w: toks[i]}); i++; }
+    }
+    return seg;
+  }
+
+  /* 英 → 中 的组合生成：词级对齐 + 状语前移 + 疑问/否定处理 */
+  function enCompose(raw) {
+    var s = String(raw).trim(), isQ = /\?\s*$/.test(s);
+    var segs = enSegments(s), m = en2cn();
+    var time = [], place = [], head = [], body = [], tail = [];
+    var qfront = '', qmid = '', qwLate = false;
+    var neg = '', modal = '', adv = '', be = false, auxDo = false;
+    var covered = 0, total = 0, oov = [], fixes = [], adjPred = false;
+    var seenHead = false, i;
+    var aspect = '', pastMark = false;   // v10：进行/完成体标记、过去式标记
+
+    for (i = 0; i < segs.length; i++) {
+      var sg = segs[i];
+      if (sg.phrase) {
+        if (sg.kind === 'time') time.push(sg.cn);
+        else if (sg.kind === 'place') place.push(sg.cn);
+        else if (sg.kind === 'qw_front') qfront = qfront || sg.cn;
+        else if (sg.kind === 'qw_mid') qmid = qmid || sg.cn;
+        else if (sg.kind === 'qw_tail') tail.push(sg.cn);
+        else { if (!seenHead) { head.push(sg.cn); seenHead = true; } else body.push(sg.cn); }
+        covered++; total++; fixes.push('短语:' + sg.cn);
+        continue;
+      }
+      var w = sg.w, cands = enLemmas(w), j, key = null, cn = null;
+      total++;
+      /* v10 专名层：称谓 + 姓、双词拼音姓名、常见英文人名 */
+      var nxW = segs[i + 1] && !segs[i + 1].phrase ? segs[i + 1].w : null;
+      var two = nxW ? w + ' ' + nxW : '';
+      if (two && EN_GIVEN[two]) {
+        if (!seenHead) { head.push(EN_GIVEN[two]); seenHead = true; } else body.push(EN_GIVEN[two]);
+        covered += 2; total++; i++; fixes.push('拼音姓名'); continue;
+      }
+      if (EN_TITLE[w] && nxW && EN_SURNAME[nxW]) {
+        var full = EN_SURNAME[nxW] + EN_TITLE[w];
+        if (!seenHead) { head.push(full); seenHead = true; } else body.push(full);
+        covered += 2; total++; i++; fixes.push('称谓+姓氏'); continue;
+      }
+      if (EN_GIVEN[w]) {
+        if (!seenHead) { head.push(EN_GIVEN[w]); seenHead = true; } else body.push(EN_GIVEN[w]);
+        covered++; fixes.push('英文人名'); continue;
+      }
+      // 功能槽优先
+      if (EN_NEG[w]) { neg = EN_NEG[w]; covered++; continue; }
+      if (EN_QW[w]) {
+        if (w === 'where' || w === '哪儿') { qwLate = i > 0; tail.unshift(EN_QW[w]); }
+        else if (i > 0) { qwLate = true; tail.unshift(EN_QW[w]); }
+        else qfront = qfront || EN_QW[w];
+        covered++; continue;
+      }
+      if (EN_PRON[w]) {
+        if (!seenHead) { head.push(EN_PRON[w]); seenHead = true; } else body.push(EN_PRON[w]);
+        covered++; continue;
+      }
+      if (EN_MODAL[w]) { modal = modal || EN_MODAL[w]; covered++; continue; }
+      if (EN_BE[w]) {
+        be = true;
+        if (nxW && /ing$/.test(nxW) && !ADJ_EN[nxW]) aspect = aspect || '正在';
+        covered++; continue;
+      }
+      if (w === 'do' || w === 'does' || w === 'did') { auxDo = true; covered++; continue; }
+      if (w === 'have' || w === 'has' || w === 'had') {
+        var nx = segs[i + 1] && segs[i + 1].w;
+        var realHave = nx && !EN_TIME[nx] && !EN_ADV[nx] &&
+                       (EN_DET[nx] !== undefined || EN_PRON[nx] ||
+                       (m[enLemmas(nx)[0]] && !/(ed|en|ing)$/.test(nx)));
+        if (realHave) { body.push('有'); fixes.push('实义 have'); }
+        else { aspect = aspect || '已经'; fixes.push('完成体'); }
+        covered++; continue;
+      }
+      if (EN_DET[w] !== undefined) {
+        if (EN_DET[w]) {
+          // this / that / these 已占住主语位，必须置 seenHead，
+          // 否则后面的名词还会被当成主语，谓语为空就补不出系动词「是」
+          if (!seenHead) { head.push(EN_DET[w]); seenHead = true; }
+          else body.push(EN_DET[w]);
+        }
+        covered++; continue;
+      }
+      if (EN_TIME[w]) { time.push(EN_TIME[w]); covered++; continue; }
+      if (EN_ADV[w]) { adv = adv || EN_ADV[w]; covered++; continue; }
+      if (EN_CONJ[w]) { body.push(EN_CONJ[w]); covered++; continue; }
+      if (EN_PREP[w] !== undefined) {
+        // 介词短语：把紧随其后的名词收进来，组成「在/到 + 名词」
+        var np = [], k = i + 1;
+        while (k < segs.length && !segs[k].phrase) {
+          var nw = segs[k].w, nc = null;
+          // v10：时间/否定/疑问词不属于名词短语，留给主循环处理
+          if (EN_TIME[nw] || EN_NEG[nw] || EN_QW[nw] || EN_MODAL[nw]) break;
+          if (EN_DET[nw] !== undefined || EN_PRON[nw]) { k++; continue; }
+          var cs2 = enLemmas(nw);
+          for (j = 0; j < cs2.length; j++) if (m[cs2[j]]) { nc = m[cs2[j]]; break; }
+          if (!nc) break;
+          np.push(nc); k++;
+        }
+        if (np.length) {
+          var p = EN_PREP[w] + np.join('');
+          // 「在」短语是状语，前移；「到/从」等是动词补足语，留在原位置
+          if (EN_PREP[w] === '在') place.push(p);
+          else body.push(EN_PREP[w] === '到' && body.length && /去|到$/.test(body[body.length - 1]) ? np.join('') : p);
+          i = k - 1; covered++; fixes.push('介词短语');
+        } else { body.push(EN_PREP[w]); covered++; }
+        continue;
+      }
+      // v10：完成时里的不规则过去分词按动词译
+      if (aspect === '已经' && EN_PARTICIPLE[w]) {
+        body.push(EN_PARTICIPLE[w]); covered++; fixes.push('过去分词'); continue;
+      }
+      if (/ed$/.test(w) || (baseForm(w) !== w && !/s$/.test(w))) pastMark = true;
+      // 词典查词
+      for (j = 0; j < cands.length; j++) if (m[cands[j]]) { key = cands[j]; cn = m[cands[j]]; break; }
+      if (cn) {
+        // v13：ADJ_EN 是词表级形容词总表，覆盖 cute / beautiful / smart 等；
+        // 旧版只认 EN_ADJ，这些词被当成体词性谓语，于是补「是」得到「猫是可爱」。
+        if (EN_ADJ[key] || EN_ADJ[w] || ADJ_EN[key] || ADJ_EN[baseForm(w)]) adjPred = true;
+        // this/that 已占住主语位，但 be 之前的名词仍是主语的一部分
+        // （This flower is beautiful. → 这朵花很漂亮，而不是「这是花美」）
+        if (!seenHead) { head.push(cn); seenHead = true; }
+        else if (!be && /^(这|那|这些|那些)$/.test(head.join(''))) head.push(cn);
+        else body.push(cn);
+        covered++;
+      } else { oov.push(w); }
+    }
+
+    // be + 形容词谓语：中文用「很 + 形容词」；be + 体词性谓语：补「是」。
+    // 旧判据只认「单个双字名词」，遇到「我的朋友」「这本书」这类多词谓语就漏掉系动词，
+    // 输出成「约翰我的朋友」。改为按谓语性质判断，排除进行/完成体与介词短语。
+    if (be && adjPred) adv = adv || '很';
+    else if (be && !aspect && !modal && body.length && !qwLate &&
+             !/^(是|在|有|到|给|跟|对|把|被)/.test(body[0])) {
+      body.unshift('是');
+    }
+    var pred = body.join('');
+    var parts = [].concat(time, qfront ? [qfront] : [], head, place,
+                          qmid ? [qmid] : [], neg ? [neg] : [],
+                          modal ? [modal] : [], aspect ? [aspect] : [],
+                          adv ? [adv] : [],
+                          pred ? [pred] : [], tail);
+    var cnOut = parts.join('').replace(/很好很/g, '很').replace(/是是/g, '是');
+    if (pastMark && !aspect && !/了$/.test(cnOut)) cnOut += '了';
+    if (!cnOut) return {cn:'', score:0, covered:0, total:total, oov:oov, fixes:fixes};
+    var qmark;
+    if (qwLate) qmark = '。';
+    else if (isQ || (auxDo && !neg) || qfront || qmid || tail.length) {
+      qmark = '？';
+      if (!qfront && !qmid && !tail.length) cnOut += '吗';
+    } else qmark = '。';
+    cnOut = cnOut.replace(/吃吗/g, '吃饭吗').replace(/喝吗/g, '喝东西吗')
+                 .replace(/阅读书/g, '看书').replace(/阅读一本书/g, '看书')
+                 .replace(/是是/g, '是');
+    var score = total ? covered / total : 0;
+    return {cn: cnOut + qmark, score: score, covered: covered, total: total,
+            oov: oov, fixes: fixes, auxDo: auxDo, qfront: qfront};
+  }
+
+
+
+  /* ------------------------------------------------------------------
+     中 → 英 的组合生成：检索与骨架都不可信时的兜底
+     同样只用 VOCAB 的英文释义 + 显式形态规则，不引入新参数。
+     ------------------------------------------------------------------ */
+  var ZH_TIME = {'今天':'today','明天':'tomorrow','昨天':'yesterday','现在':'now',
+                 '早上':'in the morning','晚上':'in the evening','下午':'in the afternoon',
+                 '下周':'next week','下个月':'next month','去年':'last year',
+                 '上周':'last week','上个月':'last month','周末':'on weekends',
+                 '每天':'every day','每天早上':'every morning','刚才':'just now',
+                 '以前':'before','以后':'later','明年':'next year'};
+  var ZH_QW   = {'什么':'What','多少':'How much','谁':'Who','哪里':'Where','哪儿':'Where',
+                 '几点':'What time','为什么':'Why','怎么':'How','什么时候':'When',
+                 '哪个':'Which','哪种':'Which'};
+  var ZH_NEG  = {'不':'not','没':'not','没有':'not','无':'not','别':'do not','不要':'do not'};
+  var ZH_MODAL= {'会':'can','能':'can','可以':'can','应该':'should','必须':'must',
+                 '要':'need to','想':'want to'};
+  var ZH_DEG  = {'很':'very','非常':'very','太':'too','真':'very','特别':'very','有点':'a little'};
+  var ZH_DET  = {'这':'this','这个':'this','这些':'these','那':'that','那个':'that',
+                 '那些':'those','一':'a','一个':'a','一杯':'a cup of','一本':'a',
+                 '很多':'many','一些':'some','一点':'a little','两':'two','几':'some'};
+  var ZH_PREP = {'在':'at','到':'to','给':'to','从':'from','跟':'with','对':'to',
+                 '把':'','被':'by'};
+  var ZH_CONJ = {'和':'and','但是':'but','因为':'because','所以':'so','然后':'then',
+                 '还是':'or','虽然':'although'};
+  var ZH_SKIP = {'的':1,'了':1,'着':1,'过':1,'吗':1,'呢':1,'吧':1,'啊':1,'呀':1,
+                 '们':1,'是':1,'比':1,'也':1,'都':1,'只':1,'已经':1,'正在':1};
+
+  /* v13：形容词谓语单独成槽。
+     中文「很 + 形容词」是形容词谓语句，英文要用 be + (very) + 形容词。
+     旧版把形容词落进 verb 槽，zhVerb 按第三人称单数变形后得到
+     cutes / gentles / pleasants，又把限定词 this 当成句尾宾语。
+     这里把「表语形容词 / 名词前修饰语 / 实义动词」三类分开。 */
+  var PRED_ADJ = { gentle:1, pleasant:1, well:1, fine:1, sorry:1,
+    ready:1, afraid:1, asleep:1, awake:1, alike:1, alone:1 };
+  var ZH_MEASURE = { '只':1,'朵':1,'条':1,'张':1,'本':1,'个':1,'件':1,'杯':1,'瓶':1,
+    '双':1,'套':1,'份':1,'位':1,'名':1,'块':1,'片':1,'根':1,'支':1,'颗':1,'袋':1,
+    '盒':1,'包':1,'桶':1,'把':1,'辆':1,'台':1,'间':1,'座':1,'种':1,'篇':1,'首':1,
+    '幅':1,'句':1,'次':1,'层':1,'排':1,'行':1,'列':1,'队':1,'场':1,'顿':1,'盘':1,
+    '锅':1,'勺':1,'部':1,'艘':1,'架':1,'尊':1,'栋':1,'所':1,'封':1,'道':1,'粒':1,
+    '滴':1,'束':1,'串':1,'堆':1,'捆':1,'叠':1,'摞':1,'扎':1 };
+
+  function zhVerb(base, ft, subj, neg, modal) {
+    var v = String(base).toLowerCase().split(' ')[0];
+    if (!v) return '';
+    if (modal) return v;
+    if (ft.prog) return (/^I$/i.test(subj) ? 'am ' : (isThird(subj) ? 'is ' : 'are ')) + ingOf(v);
+    if (ft.future) return 'will ' + v;
+    if (ft.past) return IRREG[v] ? IRREG[v][1] : forms(v)[1];
+    if (ft.perfect) return (isThird(subj) ? 'has ' : 'have ') +
+                           (IRREG[v] ? IRREG[v][2] : forms(v)[2]);
+    if (neg) return v;
+    return isThird(subj) ? (IRREG[v] ? IRREG[v][0] : forms(v)[0]) : v;
+  }
+  function zhNoun(en) {
+    var w = String(en).toLowerCase().trim();
+    if (!w || UNCOUNT[w] || /s$/.test(w) || /\s/.test(w)) return w;
+    if (/[^aeiou]y$/.test(w)) return w.slice(0, -1) + 'ies';
+    if (/(s|ch|sh|x|z|o)$/.test(w)) return w + 'es';
+    return w + 's';
+  }
+
+  function zhCompose(s, tk, ft) {
+    var words = tk.map(function (t) { return t.w; });
+    var subjNoun = '', verb = '', mods = [], adj = [], obj = [], tail = [],
+        qw = '', neg = false, modal = '', deg = '', det = '', imper = false, conj = '';
+    var covered = 0, total = 0, oov = [];
+    var seenVerb = false, degSeen = false, i;
+
+    for (i = 0; i < words.length; i++) {
+      var w = words[i], it = VOCAB[w];
+      total++;
+      if (!it) { oov.push(w); continue; }
+      if (ZH_SKIP[w]) { covered++; continue; }
+      if (ZH_QW[w]) { qw = qw || ZH_QW[w]; covered++; continue; }
+      if (ZH_NEG[w]) { neg = true; covered++; continue; }
+      if (ZH_MODAL[w]) { modal = modal || ZH_MODAL[w]; covered++; continue; }
+      if (ZH_DEG[w]) { deg = deg || ZH_DEG[w]; degSeen = true; covered++; continue; }
+      if (ZH_DET[w]) { det = det || ZH_DET[w]; covered++; continue; }
+      // 限定词后面的量词不进英文（这朵花 → this flower）
+      if (det && ZH_MEASURE[w] && !degSeen) { covered++; continue; }
+      if (ZH_TIME[w]) { tail.push(ZH_TIME[w]); covered++; continue; }
+      if (ZH_CONJ[w]) { conj = ZH_CONJ[w]; covered++; continue; }
+      if (ZH_PREP[w] !== undefined) {
+        var np = [], k = i + 1;
+        while (k < words.length && VOCAB[words[k]] && VOCAB[words[k]].en &&
+               !ZH_TIME[words[k]] && !ZH_QW[words[k]] && !ZH_NEG[words[k]]) {
+          if (FUNC[words[k]] != null && !ZH_DET[words[k]]) break;
+          np.push(String(VOCAB[words[k]].en).toLowerCase().split(' ')[0]); k++;
+        }
+        if (np.length) { tail.push(ZH_PREP[w] + ' ' + np.join(' ')); i = k - 1; }
+        else if (ZH_PREP[w]) tail.push(ZH_PREP[w]);
+        covered++; continue;
+      }
+      var en = it.en || '';
+      if (!en || /^[（(]/.test(en)) { covered++; continue; }
+      var base = String(en).toLowerCase().split(' ')[0];
+      var pos = posOf(w);
+      var isAdj = !!ADJ_EN[base] || !!PRED_ADJ[base] ||
+                  (degSeen && pos === 'A' && !VERBS[base]);
+      if (isAdj) {
+        if (degSeen) adj.push(base); else mods.push(base);
+        covered++; continue;
+      }
+      if (!seenVerb && (pos === 'V' || VERBS[base])) {
+        verb = base; seenVerb = true; covered++; continue;
+      }
+      if (!subjNoun) {
+        subjNoun = /^(i|you|he|she|it|we|they)$/i.test(base)
+                 ? base.charAt(0).toUpperCase() + base.slice(1) : base;
+        covered++; continue;
+      }
+      obj.push(base); covered++;
+    }
+    if (qw) ft = Object.assign({}, ft, { q: true });
+    if (!subjNoun && words.length && /^(请|别|不要)/.test(words[0])) imper = true;
+
+    // 主语短语：限定词 + 修饰语 + 核心名词；无名词时用限定词充当主语（这很可爱 → This is …）
+    var pron = /^(I|You|He|She|It|We|They)$/.test(subjNoun);
+    var subj = '';
+    if (subjNoun) {
+      if (pron) subj = subjNoun;
+      else subj = cap((det || 'the') + (mods.length ? ' ' + mods.join(' ') : '') + ' ' + subjNoun);
+    } else if (det) subj = cap(det);
+    else if (mods.length) subj = cap('the ' + mods.join(' '));
+
+    var v = verb ? zhVerb(verb, ft, subj, neg || imper, modal) : '';
+    var objStr = adj.length ? (det ? '' : '') + adj.join(' ')
+               : (obj.length ? (det ? '' : '') + obj.join(' ') : '');
+    var seg = [];
+    if (qw) seg.push(qw);
+    if (!imper && subj) seg.push(subj);
+    if (modal) seg.push(modal);
+    if (neg || imper) {
+      if (imper) seg.push('do not');
+      else if (ft.q) seg.push(isThird(subj) ? 'Does' : 'Do');
+      else seg.push(isThird(subj) ? 'does not' : 'do not');
+      if (!v && verb) v = verb;
+    }
+    // 形容词谓语句用 be（按主语的人称/数取 am/is/are），不再按动词变形
+    if (!v && (adj.length || deg || obj.length)) v = beOf(subj || 'It', ft);
+    if (v) seg.push(v);
+    if (deg) seg.push(deg);
+    if (objStr) seg.push(objStr);
+    if (conj) seg.push(conj);
+    seg = seg.concat(tail);
+    var out = seg.join(' ').replace(/\s+/g, ' ').trim();
+    if (!out) return null;
+    out = out.charAt(0).toUpperCase() + out.slice(1);
+    if (ft.q || qw) out = out.replace(/[.!]?$/, '?').replace(/\?$/, '?');
+    else out = out.replace(/[.?!]?$/, '.');
+    if (words[0] === '请' && imper) out = 'Please ' + out.charAt(0).toLowerCase() + out.slice(1);
+    return {en: out, score: total ? covered / total : 0, oov: oov};
+  }
+
+  /* 词级覆盖检查：译文里能不能找回输入实词，用来识别"检索硬凑" */
+  function coverageCheck(enOut, srcContent) {
+    if (!srcContent.length) return 1;
+    var m = en2cn(), hit = 0;
+    var outWords = enWords(enOut), outCn = [];
+    outWords.forEach(function (w) {
+      var cs = enLemmas(w), j;
+      for (j = 0; j < cs.length; j++) if (m[cs[j]]) { outCn.push(m[cs[j]]); break; }
+    });
+    if (!outCn.length) return 0;
+    srcContent.forEach(function (a) {
+      if (!VOCAB[a]) return;
+      var best = outCn.indexOf(a) >= 0 ? 1 : 0, j;
+      if (!best) for (j = 0; j < outCn.length; j++) {
+        if (VOCAB[outCn[j]] && cos(VOCAB[a].v, VOCAB[outCn[j]].v) > best)
+          best = cos(VOCAB[a].v, VOCAB[outCn[j]].v);
+      }
+      if (best > 0.62) hit++;
+    });
+    return hit / srcContent.length;
+  }
+
+
+  var EN_ACCEPT = 0.52;
+  var EN2CN = null;
+
+  function enWords(s) {
+    return String(s).toLowerCase().replace(/[^a-z0-9'\s]/g, ' ').split(/\s+/).filter(Boolean);
+  }
+  function enLCS(a, b) {
+    var m = a.length, n = b.length, i, j, prev = [], cur;
+    for (j = 0; j <= n; j++) prev.push(0);
+    for (i = 1; i <= m; i++) {
+      cur = [0];
+      for (j = 1; j <= n; j++) {
+        cur.push(a[i - 1] === b[j - 1] ? prev[j - 1] + 1 : Math.max(prev[j], cur[j - 1]));
+      }
+      prev = cur;
+    }
+    return (m && n) ? prev[n] / Math.max(m, n) : 0;
+  }
+  function glossEn(s) {
+    if (!EN2CN) {
+      EN2CN = {};
+      for (var k in VOCAB) {
+        var e = VOCAB[k].en;
+        if (!e) continue;
+        var w = String(e).toLowerCase().split(' ')[0];
+        if (!EN2CN[w]) EN2CN[w] = k;
+      }
+    }
+    var seq = enWords(s).map(function (w) {
+      var c = EN2CN[w];
+      return { src: w, en: c || null, oov: !c, func: false };
+    });
+    return { seq: seq, text: seq.map(function (x) { return x.en || '?'; }).join(' ') };
+  }
+  // 句库句对常不带句末标点，统一按输入的语气补齐
+  function finishCn(cn, s) {
+    cn = String(cn).trim();
+    if (/[。？！]$/.test(cn)) return cn;
+    return cn + (/\?\s*$/.test(s) ? '？' : '。');
+  }
+
+  function translateEn(s) {
+    var q = enWords(s), qset = {};
+    q.forEach(function (w) { qset[w] = 1; });
+    var ranked = BANK.map(function (b) {
+      var bw = enWords(b.en), inter = 0;
+      bw.forEach(function (w) { if (qset[w]) inter++; });
+      var cover = q.length ? inter / q.length : 0;
+      var order = enLCS(q, bw);
+      var len = 1 - Math.min(1, Math.abs(q.length - bw.length) / Math.max(q.length, bw.length, 1));
+      var score = 0.55 * cover + 0.30 * order + 0.15 * len;
+      return { cn: b.cn, en: b.en, sem: cover, cov: order, score: score, exact: 0 };
+    }).sort(function (x, y) { return y.score - x.score; });
+    var best = ranked[0];
+    var exact = BANK.filter(function (b) {
+      return enWords(b.en).join(' ') === q.join(' ');
+    })[0];
+
+    /* ① 句库里本来就有这句，或近邻置信度很高 → 直接复用记忆
+       近邻不能改变语气：输入是陈述句时，不复用带「吗 / ？」的疑问句记忆。 */
+    var qIn = /\?\s*$/.test(s);
+    var qCn = /吗\s*$|[？]$/.test(best.cn);
+    if (exact || (best.score >= 0.90 && !(qCn && !qIn))) {
+      var pick = exact || { cn: best.cn, en: best.en };
+      var outCn = finishCn(pick.cn, s);
+      return {
+        input: s, tokens: [], vec: null, parts: [], oov: [], feat: null,
+        ranked: ranked,
+        best: { cn: pick.cn, en: pick.en, score: exact ? 1 : best.score,
+                sem: best.sem, cov: best.cov, pat: 1, len: 1, exact: exact ? 1 : 0 },
+        subs: [], fixes: exact ? ['句库精确命中'] : ['句库近邻'],
+        accepted: true, out: outCn, source: '句库'
+      };
+    }
+
+    /* ② 句库没见过 → 交给组合生成层：词级对齐 + 状语前移 + 疑问/否定 */
+    var g = enCompose(s);
+    if (g.cn && g.score >= 0.58) {
+      var conf = Math.min(0.95, 0.52 + 0.42 * g.score);
+      ranked.unshift({ cn: g.cn, en: s, sem: g.score, cov: 1, score: conf, exact: 0 });
+      return {
+        input: s, tokens: [], vec: null, parts: [], oov: g.oov, feat: null,
+        ranked: ranked,
+        best: { cn: g.cn, en: s, score: conf, sem: g.score, cov: 1,
+                pat: 1, len: 1, exact: 0 },
+        subs: g.fixes.slice(0, 3), fixes: ['组合生成'],
+        accepted: true, out: g.cn, source: '组合生成'
+      };
+    }
+
+    /* ③ 词典覆盖率太低 → 明确拒答，不再拿最近的句子硬凑 */
+    return {
+      input: s, tokens: [], vec: null, parts: [], oov: g.oov, feat: null,
+      ranked: ranked,
+      best: { cn: best.cn, en: best.en, score: best.score, sem: best.sem,
+              cov: best.cov, pat: 1, len: 1, exact: 0 },
+      subs: [], fixes: [], accepted: false,
+      out: '（词表覆盖不足，拒绝作答）', source: '拒答'
+    };
+  }
+
   return {
     DIMS: DIMS, VOCAB: VOCAB, BANK: BANK, ACCEPT: ACCEPT, FUNC: FUNC,
     N_WORDS: N_WORDS, N_BANK: N_BANK, N_PARAMS: N_PARAMS,
     cos: cos, tokenize: tokenize, encode: encode, translate: translate,
+    translateEn: translateEn, glossEn: glossEn, EN_ACCEPT: EN_ACCEPT,
     gloss: gloss, attention: attention, project: project, posOf: posOf,
-    features: features,
+    features: features, enCompose: enCompose, zhCompose: zhCompose,
+    coverageCheck: coverageCheck, en2cn: en2cn,
+    // v11：向量专名判别的证据接口，供阐述与验证使用
+    NAME_PROTO: NAME_PROTO, DIMS_PERSON: 0, DIMS_PROPER: 10,
+    vecNameScore: vecNameScore, nameSignature: nameSignature, pinyinOf: pinyinOf,
+    nameProbe: function (s) {
+      s = String(s);
+      scanNames(s);
+      var out = [], i, L, cand, ev, v;
+      for (i = 0; i < s.length; i++) {
+        for (L = Math.min(MAX_NAME_LEN, s.length - i); L >= 2; L--) {
+          cand = s.substr(i, L);
+          if (!/^[\u4e00-\u9fa5]+$/.test(cand)) continue;
+          ev = vecNameScore(cand, s, i);
+          v = nameSignature(cand);
+          out.push({ cand: cand, at: i, sim: +ev.sim.toFixed(3), purity: +ev.purity.toFixed(3),
+                     sparsity: +ev.sparsity.toFixed(3), ctx: +ev.ctx.toFixed(3),
+                     score: +ev.score.toFixed(3), dims: v.map(function (x) { return +x.toFixed(2); }),
+                     verdict: ev.reason,
+                     translit: pinyinOf(cand) });
+        }
+      }
+      return out;
+    },
     // 调试入口：构建脚本和测试台需要单独看分词/骨架的输出
     _dbg: function (x) {
       var t = tokenize(x);
